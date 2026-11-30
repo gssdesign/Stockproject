@@ -80,7 +80,65 @@ window.PICKS = {
               "Yahoo Finance – The S&P 500 needs a huge Monday to avoid its worst November since 2008",
               "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 369.94,
+            "date": "2026-11-27",
+            "researchPrice": 369.94,
+            "researchDate": "2026-11-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $644M (min $50M), price $369.94"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $368.96"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+38.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.26% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.26,
+            "sma20": 368.96,
+            "sma50": 345.82,
+            "sma200": 327.11,
+            "rs1m": 11.58,
+            "rs3m": 20.31,
+            "fromHigh52": -2.99,
+            "fromLow52": 38.46,
+            "avgValue20": 644218409,
+            "extAtr": 0.12
+          }
         },
         {
           "market": "US",
@@ -136,7 +194,65 @@ window.PICKS = {
               "Yahoo Finance – The S&P 500 needs a huge Monday to avoid its worst November since 2008",
               "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 291.88,
+            "date": "2026-11-27",
+            "researchPrice": 291.88,
+            "researchDate": "2026-11-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,666M (min $50M), price $291.88"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $291.7"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +7.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+53.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.44% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.44,
+            "sma20": 291.7,
+            "sma50": 281.48,
+            "sma200": 243.88,
+            "rs1m": 7.83,
+            "rs3m": 19.62,
+            "fromHigh52": -3.66,
+            "fromLow52": 53.02,
+            "avgValue20": 1666377191,
+            "extAtr": 0.03
+          }
         },
         {
           "market": "US",
@@ -192,7 +308,65 @@ window.PICKS = {
               "Yahoo Finance – The S&P 500 needs a huge Monday to avoid its worst November since 2008",
               "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 76.89,
+            "date": "2026-11-27",
+            "researchPrice": 76.89,
+            "researchDate": "2026-11-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $658M (min $50M), price $76.89"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $76.7"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+40.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.3% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.51 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.3,
+            "sma20": 76.7,
+            "sma50": 73.41,
+            "sma200": 70.17,
+            "rs1m": 11.11,
+            "rs3m": 17.37,
+            "fromHigh52": -3.85,
+            "fromLow52": 40.57,
+            "avgValue20": 657992267,
+            "extAtr": 0.11
+          }
         },
         {
           "market": "IN",
@@ -240,7 +414,65 @@ window.PICKS = {
               "Yahoo Finance – Laurus Labs (LAURUSLABS.NS) quote",
               "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 2504.4,
+            "date": "2026-11-27",
+            "researchPrice": 2504.4,
+            "researchDate": "2026-11-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹740 cr (min ₹100 cr), price ₹2,504.4"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹2367.93"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +4.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+172.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.8 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.09% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.09,
+            "sma20": 2367.93,
+            "sma50": 2158.55,
+            "sma200": 1570.74,
+            "rs1m": 4.36,
+            "rs3m": 28.97,
+            "fromHigh52": -1.09,
+            "fromLow52": 172.83,
+            "avgValue20": 7404831119,
+            "extAtr": 1.76
+          }
         },
         {
           "market": "IN",
@@ -288,7 +520,65 @@ window.PICKS = {
               "Yahoo Finance – Divi's Laboratories (DIVISLAB.NS) quote",
               "https://finance.yahoo.com/quote/DIVISLAB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 11560.0,
+            "date": "2026-11-27",
+            "researchPrice": 11560.0,
+            "researchDate": "2026-11-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹915 cr (min ₹100 cr), price ₹11,560.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹10877.98"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +9.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+104.7% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.62% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.62,
+            "sma20": 10877.98,
+            "sma50": 9943.79,
+            "sma200": 7744.37,
+            "rs1m": 9.05,
+            "rs3m": 26.97,
+            "fromHigh52": -2.23,
+            "fromLow52": 104.69,
+            "avgValue20": 9150474477,
+            "extAtr": 2.25
+          }
         },
         {
           "market": "IN",
@@ -336,7 +626,65 @@ window.PICKS = {
               "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
               "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1222.15,
+            "date": "2026-11-27",
+            "researchPrice": 1222.15,
+            "researchDate": "2026-11-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹205 cr (min ₹100 cr), price ₹1,222.15"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1142.89"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +13.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+98.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.8 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.71% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.71,
+            "sma20": 1142.89,
+            "sma50": 1063.41,
+            "sma200": 905.96,
+            "rs1m": 13.56,
+            "rs3m": 15.6,
+            "fromHigh52": -4.36,
+            "fromLow52": 98.76,
+            "avgValue20": 2052884698,
+            "extAtr": 1.75
+          }
         }
       ],
       "marketSources": [

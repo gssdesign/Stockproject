@@ -4,6 +4,43 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-11-30-weekly",
+      "horizon": "weekly",
+      "date": "2026-11-30",
+      "horizonDays": 7,
+      "expires": "2026-12-07",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7297.49,
+          "summary": "Risk-off: the S&P 500 closed at 7,297.49 on 2026-11-27, below its 50-day average (7,596), after a week of hot PCE inflation data, new tariffs and chip-stock swings. No weekly pick this week: the screen's leaders had no dated, stock-specific catalyst from the last 7 days that we could confirm from fresh sources. Costco's November sales report (early December) was the closest candidate, but its supporting sources are older than 7 days, and this week's earnings (Dollar General, Ulta and others) are binary events. The list is not padded; see the daily and monthly lists."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25607.2,
+          "summary": "Risk-on: the Nifty 50 closed at 25,607.20 on 2026-11-27, above its rising 50-day (23,660) and 200-day (24,003) averages. No weekly pick this week: results season is over, no fresh broker upgrade or order win in the screen could be confirmed, and the two scheduled events in the window (the Q2 GDP release and the RBI policy decision in early December) cut both ways for banks, the largest group in the screen. The list is not padded; see the daily and monthly lists."
+        }
+      },
+      "picks": [],
+      "marketSources": [
+        [
+          "Yahoo Finance – How major US stock indexes fared Wednesday 11/25/2026",
+          "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211718440.html"
+        ],
+        [
+          "Entrepreneur India – RBI's December policy on a knife-edge",
+          "https://india.entrepreneur.com/news-and-trends/rbis-december-policy-on-a-knife-edge-as-emkay-flags/500317"
+        ],
+        [
+          "Business Today – India's Q2 GDP seen at 7.5%",
+          "https://www.businesstoday.in/india/story/indias-growth-engine-holds-firm-q2-gdp-seen-at-7-5-567277-2026-11-13"
+        ]
+      ]
+    },
+    {
       "id": "2026-11-27-daily",
       "horizon": "daily",
       "date": "2026-11-27",

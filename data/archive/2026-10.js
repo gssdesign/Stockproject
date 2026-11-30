@@ -4,6 +4,530 @@ window.ARCHIVE = window.ARCHIVE || {};
 window.ARCHIVE["2026-10"] = {
   "batches": [
     {
+      "id": "2026-10-15-daily",
+      "horizon": "daily",
+      "date": "2026-10-15",
+      "horizonDays": 1,
+      "expires": "2026-10-15",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7718.94,
+          "summary": "Risk-on: the S&P 500 closed at 7,718.94 on 2026-10-14 (−1.1%), still above its 50- and 200-day averages. One standard pick, Trane Technologies, after Goldman Sachs's upgrade on 14 Oct; the other 14 Oct calls were on stocks that fail the daily checks or are outside the data universe (Albemarle, Dell, Brinker), so the list isn't padded. The CPI report is due this week."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22622.7,
+          "summary": "Risk-off: the Nifty 50 closed at 22,622.70 on 2026-10-14 (−0.44%), below its 50- and 200-day averages. One standard pick, BHEL, on its Q2 profit beat; Tech Mahindra and Wipro report on 15 Oct, so they are excluded, and no other screen stock had a fresh, dated catalyst (Plan B applies only when a market has no standard pick)."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "TT",
+          "yahoo": "TT",
+          "name": "Trane Technologies",
+          "sector": "Industrials / HVAC",
+          "currency": "USD",
+          "refPrice": 471.29,
+          "refDate": "2026-10-14",
+          "buyLow": 466.7,
+          "buyHigh": 473.59,
+          "target": 484.49,
+          "stop": 461.53,
+          "risk": "Medium",
+          "thesis": "Goldman Sachs upgraded Trane to Buy from Neutral on 14 Oct (target $565 from $548), expecting faster organic growth after three straight quarters of 20%+ order growth; the stock dipped 1.4% with the market, giving a calmer entry.",
+          "reasons": [
+            "Goldman Sachs analyst Joe Ritchie upgraded Trane Technologies to Buy on 14 Oct 2026 with a $565 target, citing orders up more than 20% for three straight quarters and 2027–28 EPS estimates 3.7% and 5.5% above consensus.",
+            "Goldman notes the shares de-rated about 10% over six months and trade at roughly a one-turn discount to their three-year average multiple.",
+            "It passes every daily check: up 11.5% in a month (9.7 pts ahead of the S&P 500), above its 20-day average ($456.22) and only 1.3 ATR above it after a 1.41% dip to $471.29 on a down day (S&P −1.1%)."
+          ],
+          "data": [
+            [
+              "Close (10/14)",
+              "$471.29"
+            ],
+            [
+              "1-month vs index",
+              "+9.7 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+1.3 ATR"
+            ],
+            [
+              "ATR",
+              "2.44% of price"
+            ]
+          ],
+          "watch": "The S&P 500 fell 1.1% on 14 Oct and this week's CPI report could add volatility; the stock still trades around 36 times earnings. Its 3-month return trails the index. Q3 results come later in October, not today. Skip it if it opens outside $466.70–473.59.",
+          "sources": [
+            [
+              "StreetInsider – Goldman Sachs upgrades Trane Technologies (TT) to Buy",
+              "https://www.streetinsider.com/Analyst+Comments/Goldman+Sachs+Upgrades+Trane+Technologies+(TT)+to+Buy/27182556.html"
+            ],
+            [
+              "Investing.com – Goldman Sachs upgrades Trane Technologies stock rating on growth outlook",
+              "https://in.investing.com/news/stock-market-news/goldman-sachs-upgrades-trane-technologies-stock-rating-on-growth-outlook-93CH-5632152"
+            ],
+            [
+              "CNBC – Here are Wednesday's biggest analyst calls: SpaceX, Nvidia, Apple, Meta, Brinker, Kontoor Brands & more (Oct 14, 2026)",
+              "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 471.29,
+            "date": "2026-10-14",
+            "researchPrice": 471.29,
+            "researchDate": "2026-10-14",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $568M (min $50M), price $471.29"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $456.22"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +9.7 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+35.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.44% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.44,
+            "sma20": 456.22,
+            "sma50": 455.99,
+            "sma200": 451.03,
+            "rs1m": 9.73,
+            "rs3m": -3.24,
+            "fromHigh52": -6.84,
+            "fromLow52": 35.4,
+            "avgValue20": 568041714,
+            "extAtr": 1.31
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "BHEL",
+          "yahoo": "BHEL.NS",
+          "name": "Bharat Heavy Electricals",
+          "sector": "Capital Goods / Power Equipment",
+          "currency": "INR",
+          "refPrice": 464.0,
+          "refDate": "2026-10-14",
+          "buyLow": 458.15,
+          "buyHigh": 466.9,
+          "target": 480.8,
+          "stop": 451.55,
+          "risk": "Medium",
+          "thesis": "BHEL's Q2 FY27 profit more than doubled (reported 14 Oct), well ahead of estimates, and the stock closed at a record ₹464 (+4.9%); post-earnings drift favours follow-through.",
+          "reasons": [
+            "Q2 FY27 (14 Oct 2026): standalone net profit rose about 120% year on year to ₹810 crore on revenue up 24% to about ₹9,300 crore, beating pre-results estimates of roughly ₹607–654 crore.",
+            "The order book reached ₹2,57,571 crore at 30 Sep 2026, up 17.3% from a year earlier, giving years of revenue visibility; first-half profit was ₹1,192 crore against a loss a year ago.",
+            "The stock closed at an all-time high of ₹464 (+4.89%) on 14 Oct while the Nifty fell 0.44%; it is 10.9 pts ahead of the Nifty over a month and 2.3 ATR above its 20-day average."
+          ],
+          "data": [
+            [
+              "Close (10/14)",
+              "₹464.00"
+            ],
+            [
+              "1-month vs index",
+              "+10.9 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.3 ATR"
+            ],
+            [
+              "ATR",
+              "3.15% of price"
+            ]
+          ],
+          "watch": "After a near-5% jump to a record and a 100% gain in a year, profit-taking is likely; margin figures differ between reports, so check the official release. Public-sector stocks swing with government-order news, and the market is in a downtrend. Skip it if it opens outside ₹458.15–466.90.",
+          "sources": [
+            [
+              "Business Standard – BHEL gains 5%, hits new high post Q2 results; stock up 100% in one year (Oct 14, 2026)",
+              "https://www.business-standard.com/amp/markets/news/bhel-gains-5-hits-new-high-post-q2-results-stock-up-100-in-one-year-126101400694_1.html"
+            ],
+            [
+              "HDFC Sky – BHEL Q2 results: Profit jumps 120%; shares rise 4.44%",
+              "https://hdfcsky.com/news/bhel-q2-profit-jumps-120-percent-shares-rise-4-44-percent"
+            ],
+            [
+              "BusinessToday – BHEL Q2 results today: Check preview, key expectations, growth, monitorables & price targets (Oct 14, 2026)",
+              "https://www.businesstoday.in/markets/trending-stocks/story/bhel-q2-results-today-check-preview-key-expectations-growth-monitorables-price-targets-561424-2026-10-14"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 464.0,
+            "date": "2026-10-14",
+            "researchPrice": 464.0,
+            "researchDate": "2026-10-14",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹475 cr (min ₹100 cr), price ₹464.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹429.85"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.0 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+102.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.15% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.15,
+            "sma20": 429.85,
+            "sma50": 424.69,
+            "sma200": 352.77,
+            "rs1m": 10.97,
+            "rs3m": 17.07,
+            "fromHigh52": 0.0,
+            "fromLow52": 102.14,
+            "avgValue20": 4751368499,
+            "extAtr": 2.34
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "CNBC – Thursday's big stock stories: What's likely to move the market in the next trading session (Oct 14, 2026)",
+          "https://www.cnbc.com/2026/10/14/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+        ],
+        [
+          "CNBC – Here are Wednesday's biggest analyst calls: SpaceX, Nvidia, Apple, Meta, Brinker, Kontoor Brands & more (Oct 14, 2026)",
+          "https://www.cnbc.com/2026/10/14/wednesday-top-analyst-calls-on-wall-street-like-spacex.html"
+        ],
+        [
+          "Business Standard – BHEL gains 5%, hits new high post Q2 results; stock up 100% in one year (Oct 14, 2026)",
+          "https://www.business-standard.com/amp/markets/news/bhel-gains-5-hits-new-high-post-q2-results-stock-up-100-in-one-year-126101400694_1.html"
+        ]
+      ]
+    },
+    {
+      "id": "2026-10-14-daily",
+      "horizon": "daily",
+      "date": "2026-10-14",
+      "horizonDays": 1,
+      "expires": "2026-10-14",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7805.45,
+          "summary": "Risk-on: the S&P 500 closed at 7,805.45 on 2026-10-13, flat, as big-bank earnings disappointed (Citigroup −5.6%, Wells Fargo −3.1%) and Johnson & Johnson fell 5.7%. One standard pick, American Electric Power, after KeyBanc's upgrade on 13 Oct; the banks, J&J and most other names in 13 Oct's analyst calls fail the daily checks, and a reported Linde initiation couldn't be confirmed, so the list isn't padded. CPI is due this week."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22721.95,
+          "summary": "Risk-off: the Nifty 50 closed at 22,721.95 on 2026-10-13 (+1.60%), led by IT stocks after HCLTech's results, but it is still below its 50- and 200-day averages. One standard pick, HCLTech, on its Q2 beat and guidance raise; no other screen stock had a fresh, dated catalyst, so the list isn't padded (Plan B applies only when a market has no standard pick). BHEL, ICICI Lombard and Tech Mahindra report this week."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "AEP",
+          "yahoo": "AEP",
+          "name": "American Electric Power",
+          "sector": "Utilities / Electric",
+          "currency": "USD",
+          "refPrice": 125.65,
+          "refDate": "2026-10-13",
+          "buyLow": 124.86,
+          "buyHigh": 126.05,
+          "target": 127.93,
+          "stop": 123.96,
+          "risk": "Low–Medium",
+          "thesis": "KeyBanc upgraded AEP to Overweight from Sector Weight on 13 Oct with a $133 target, citing transmission investment (the Piketon project), and the stock rose 1.1% while the S&P 500 was flat.",
+          "reasons": [
+            "KeyBanc analyst Sophie Karp upgraded American Electric Power to Overweight on 13 Oct 2026 with a $133 target, expecting a constructive Q3 update and upside to its capital plan and earnings growth from transmission investment.",
+            "The stock rose 1.14% to $125.65 on 13 Oct while the S&P 500 slipped 0.02% and bank stocks fell after earnings.",
+            "It passes every daily check: above its 20-day average ($120.54), 2.8% up in a month, and with a low ATR (1.58%) that keeps the stop tight."
+          ],
+          "data": [
+            [
+              "Close (10/13)",
+              "$125.65"
+            ],
+            [
+              "1-month vs index",
+              "+0.4 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.6 ATR"
+            ],
+            [
+              "ATR",
+              "1.58% of price"
+            ]
+          ],
+          "watch": "Utilities are sensitive to bond yields (the 10-year is near 5.35%), and this week's CPI report could push yields higher. It's 2.6 ATR above its 20-day average and still below its 200-day ($127.32), which may cap gains near the $127.93 target; Barclays recently cut its target to $120. Q3 results are later in October, not today. Skip it if it opens outside $124.86–126.05.",
+          "sources": [
+            [
+              "GuruFocus – American Electric Power (AEP) stock rises 1.2% after KeyBanc upgrade to Overweight",
+              "https://www.gurufocus.com/news/9121539/american-electric-power-aep-stock-rises-12-after-keybanc-upgrade-to-overweight"
+            ],
+            [
+              "Seeking Alpha – Utilities American Electric Power, Exelon upgraded at KeyBanc (Oct 13, 2026)",
+              "https://seekingalpha.com/news/4652614-utilities-american-electric-power-exelon-upgraded-at-keybanc?feed_item_type=news"
+            ],
+            [
+              "Benzinga – This Exelon analyst is no longer bearish; here are top 5 upgrades for Tuesday (Oct 13, 2026)",
+              "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/10/62323641/this-exelon-analyst-is-no-longer-bearish-here-are-top-5-upgrades-for-tuesday"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 125.65,
+            "date": "2026-10-13",
+            "researchPrice": 125.65,
+            "researchDate": "2026-10-13",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $489M (min $50M), price $125.65"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $120.54"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +0.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+11.7% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 1.58% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 1.58,
+            "sma20": 120.54,
+            "sma50": 122.71,
+            "sma200": 127.32,
+            "rs1m": 0.37,
+            "rs3m": -8.25,
+            "fromHigh52": -10.62,
+            "fromLow52": 11.65,
+            "avgValue20": 489156103,
+            "extAtr": 2.57
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "HCLTECH",
+          "yahoo": "HCLTECH.NS",
+          "name": "HCL Technologies",
+          "sector": "Information Technology / IT Services",
+          "currency": "INR",
+          "refPrice": 1326.0,
+          "refDate": "2026-10-13",
+          "buyLow": 1310.1,
+          "buyHigh": 1333.95,
+          "target": 1371.65,
+          "stop": 1292.25,
+          "risk": "Medium",
+          "thesis": "HCLTech beat on profit and margins in Q2 FY27 (reported 12 Oct), raised the low end of its FY27 revenue guidance, and the stock jumped 8.4% on 13 Oct; post-earnings drift favours follow-through.",
+          "reasons": [
+            "Q2 FY27 (reported 12 Oct 2026): net profit rose 21.2% year on year to ₹5,132 crore and revenue 11.5% to ₹35,620 crore; EBIT margin widened to 18.2%, and advanced-AI revenue grew 78% to $219 million.",
+            "It raised the low end of FY27 constant-currency revenue growth guidance to 2.5–4% (from 1–4%), reported record first-half deal bookings, and declared a ₹12 dividend (record date 16 Oct).",
+            "The stock closed up 8.42% at ₹1,326 on 13 Oct, leading an IT rally that lifted the Nifty 1.6%; it is 14.4 pts ahead of the Nifty over a month and 2.2 ATR above its 20-day average."
+          ],
+          "data": [
+            [
+              "Close (10/13)",
+              "₹1,326.00"
+            ],
+            [
+              "1-month vs index",
+              "+14.4 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.2 ATR"
+            ],
+            [
+              "ATR",
+              "2.99% of price"
+            ]
+          ],
+          "watch": "After an 8.4% jump some profit-taking is likely, and brokerages are split: Nomura's target is ₹1,330 and Goldman Sachs (Neutral) cut to ₹1,200, both near or below the current price, so the ₹1,371.65 target needs follow-through buying. Revenue was a bit below some estimates. Tech Mahindra and Wipro report this week and can move IT stocks. Skip it if it opens outside ₹1,310.10–1,333.95.",
+          "sources": [
+            [
+              "BusinessToday – HCLTech Q2 results: Profit up 21% at Rs 5,132 crore; announces Rs 12 per share dividend (Oct 12, 2026)",
+              "https://www.businesstoday.in/markets/stocks/story/hcltech-q2-results-profit-up-21-at-rs-5132-crore-announces-rs-12-per-share-dividend-561080-2026-10-12"
+            ],
+            [
+              "Business Standard – HCL Tech shares gain over 4% after Q2 results; brokerages remain mixed (Oct 13, 2026)",
+              "https://www.business-standard.com/amp/markets/news/hcl-tech-shares-gain-over-4-after-q2-results-brokerages-remain-mixed-126101300164_1.html"
+            ],
+            [
+              "BusinessToday – HCL Tech share price: Targets suggest limited upside; what JPMorgan, Jefferies, Citi say (Oct 13, 2026)",
+              "https://www.businesstoday.in/markets/stocks/story/hcl-tech-share-price-targets-suggest-limited-upside-what-jpmorgan-jefferies-citi-say-561157-2026-10-13"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1326.0,
+            "date": "2026-10-13",
+            "researchPrice": 1326.0,
+            "researchDate": "2026-10-13",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹474 cr (min ₹100 cr), price ₹1,326.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1240.28"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +14.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+28.7% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.99% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.99,
+            "sma20": 1240.28,
+            "sma50": 1286.51,
+            "sma200": 1340.08,
+            "rs1m": 14.42,
+            "rs3m": 21.28,
+            "fromHigh52": -25.51,
+            "fromLow52": 28.74,
+            "avgValue20": 4743227515,
+            "extAtr": 2.16
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "CNBC – Bank earnings October 2026: JPMorgan, Goldman, Wells Fargo, Citigroup (Oct 13, 2026)",
+          "https://www.cnbc.com/2026/10/13/bank-earnings-live-updates.html"
+        ],
+        [
+          "CNBC – Here are Tuesday's biggest analyst calls: Nvidia, Apple, Netflix, Meta, Galaxy, SoFi, Viking, AT&T & more (Oct 13, 2026)",
+          "https://www.cnbc.com/2026/10/13/tuesday-big-wall-street-analyst-calls-like-nvidia.html"
+        ],
+        [
+          "Business Standard – HCL Tech shares gain over 4% after Q2 results; brokerages remain mixed (Oct 13, 2026)",
+          "https://www.business-standard.com/amp/markets/news/hcl-tech-shares-gain-over-4-after-q2-results-brokerages-remain-mixed-126101300164_1.html"
+        ]
+      ]
+    },
+    {
       "id": "2026-10-13-daily",
       "horizon": "daily",
       "date": "2026-10-13",
@@ -7488,6 +8012,86 @@ window.ARCHIVE["2026-10"] = {
       "^NSEI": {
         "markPrice": 22721.95,
         "returnPct": 1.6
+      }
+    },
+    "2026-10-15-daily": {
+      "TT": {
+        "status": "Stopped out",
+        "exitPrice": 461.53,
+        "exitDate": "2026-10-15",
+        "maxHigh": 470.0,
+        "minLow": 447.1499938964844,
+        "markPrice": 461.53,
+        "returnPct": -2.07,
+        "periodClose": 457.36,
+        "periodCloseDate": "2026-10-15",
+        "periodFinal": true,
+        "closeReturnPct": -2.96,
+        "targetHit": false,
+        "stopHit": true
+      },
+      "BHEL.NS": {
+        "status": "Stopped out",
+        "exitPrice": 451.55,
+        "exitDate": "2026-10-15",
+        "maxHigh": 452.75,
+        "minLow": 433.1000061035156,
+        "markPrice": 451.55,
+        "returnPct": -2.68,
+        "periodClose": 434.25,
+        "periodCloseDate": "2026-10-15",
+        "periodFinal": true,
+        "closeReturnPct": -6.41,
+        "targetHit": false,
+        "stopHit": true
+      },
+      "^GSPC": {
+        "markPrice": 7744.06,
+        "returnPct": 0.33
+      },
+      "^NSEI": {
+        "markPrice": 22997.35,
+        "returnPct": 1.66
+      }
+    },
+    "2026-10-14-daily": {
+      "AEP": {
+        "status": "Expired",
+        "exitPrice": 126.12999725341797,
+        "exitDate": "2026-10-14",
+        "maxHigh": 126.76000213623047,
+        "minLow": 125.25,
+        "markPrice": 126.13,
+        "returnPct": 0.38,
+        "periodClose": 126.13,
+        "periodCloseDate": "2026-10-14",
+        "periodFinal": true,
+        "closeReturnPct": 0.38,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "HCLTECH.NS": {
+        "status": "Expired",
+        "exitPrice": 1327.0,
+        "exitDate": "2026-10-14",
+        "maxHigh": 1353.699951171875,
+        "minLow": 1319.0,
+        "markPrice": 1327.0,
+        "returnPct": 0.08,
+        "periodClose": 1327.0,
+        "periodCloseDate": "2026-10-14",
+        "periodFinal": true,
+        "closeReturnPct": 0.08,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7718.94,
+        "returnPct": -1.11
+      },
+      "^NSEI": {
+        "markPrice": 22622.7,
+        "returnPct": -0.44
       }
     }
   }

@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-11-30-daily",
+      "horizon": "daily",
+      "date": "2026-11-30",
+      "horizonDays": 1,
+      "expires": "2026-11-30",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7297.49,
+          "summary": "Risk-off: the S&P 500 closed at 7,297.49 on 2026-11-27 (+1.6% in the Black Friday half-session), still below its 50-day average (7,596) and in a technical correction. This is a Plan B list: no screen stock had a fresh catalyst for today, so these are leaders resting on their 20-day averages ('setup' basis), max 3 in risk-off. The learned daily US target (1.12 ATR) is in force."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25607.2,
+          "summary": "Risk-on: the Nifty 50 closed at 25,607.20 on 2026-11-27, above its rising 50-day (23,660) and 200-day (24,003) averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and only 1 met the Plan B setup limits (at least 3 are needed), so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site. Q2 GDP data is due today.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "HLT",
+          "yahoo": "HLT",
+          "name": "Hilton Worldwide",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 369.94,
+          "refDate": "2026-11-27",
+          "buyLow": 366.59,
+          "buyHigh": 371.62,
+          "target": 378.53,
+          "stop": 362.82,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a hotel leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 20.3 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $369.94 on 2026-11-27, 0.1 ATR above its 20-day average ($368.96).",
+            "Rose 1.0% on 27 Nov as the S&P 500 gained 1.6% in the Black Friday half-session; holiday travel demand is a seasonal tailwind."
+          ],
+          "data": [
+            [
+              "Close (11/27)",
+              "$369.94"
+            ],
+            [
+              "3-month vs index",
+              "+20.3 pts"
+            ],
+            [
+              "20-day avg",
+              "$368.96"
+            ],
+            [
+              "27/11 move",
+              "+1.0%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Today is the last trading day of November; month-end flows can add volatility.",
+          "sources": [
+            [
+              "Yahoo Finance – Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound (27 Nov 2026)",
+              "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+            ],
+            [
+              "Yahoo Finance – Stock Market Today, Nov. 27: S&P 500 posts best week in 19 months",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+            ],
+            [
+              "Yahoo Finance – The S&P 500 needs a huge Monday to avoid its worst November since 2008",
+              "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "ABBV",
+          "yahoo": "ABBV",
+          "name": "AbbVie",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 291.88,
+          "refDate": "2026-11-27",
+          "buyLow": 289.04,
+          "buyHigh": 293.3,
+          "target": 299.17,
+          "stop": 285.84,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a large pharma leader resting on its 20-day average.",
+          "reasons": [
+            "Up 19.6 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $291.88 on 2026-11-27, 0.0 ATR above its 20-day average ($291.70).",
+            "A defensive drug maker that held its 20-day average through the late-November swings (-0.9% on 27 Nov)."
+          ],
+          "data": [
+            [
+              "Close (11/27)",
+              "$291.88"
+            ],
+            [
+              "3-month vs index",
+              "+19.6 pts"
+            ],
+            [
+              "20-day avg",
+              "$291.70"
+            ],
+            [
+              "27/11 move",
+              "-0.9%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Today is the last trading day of November; month-end flows can add volatility.",
+          "sources": [
+            [
+              "Yahoo Finance – Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound (27 Nov 2026)",
+              "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+            ],
+            [
+              "Yahoo Finance – Stock Market Today, Nov. 27: S&P 500 posts best week in 19 months",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+            ],
+            [
+              "Yahoo Finance – The S&P 500 needs a huge Monday to avoid its worst November since 2008",
+              "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "MO",
+          "yahoo": "MO",
+          "name": "Altria",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 76.89,
+          "refDate": "2026-11-27",
+          "buyLow": 76.18,
+          "buyHigh": 77.24,
+          "target": 78.7,
+          "stop": 75.39,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a low-volatility consumer-staples leader just above its 20-day average.",
+          "reasons": [
+            "Up 17.4 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $76.89 on 2026-11-27, 0.1 ATR above its 20-day average ($76.70).",
+            "Rose 0.8% on 27 Nov; a steady, high-dividend name that suits a risk-off market."
+          ],
+          "data": [
+            [
+              "Close (11/27)",
+              "$76.89"
+            ],
+            [
+              "3-month vs index",
+              "+17.4 pts"
+            ],
+            [
+              "20-day avg",
+              "$76.70"
+            ],
+            [
+              "27/11 move",
+              "+0.8%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Today is the last trading day of November; month-end flows can add volatility.",
+          "sources": [
+            [
+              "Yahoo Finance – Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound (27 Nov 2026)",
+              "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+            ],
+            [
+              "Yahoo Finance – Stock Market Today, Nov. 27: S&P 500 posts best week in 19 months",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+            ],
+            [
+              "Yahoo Finance – The S&P 500 needs a huge Monday to avoid its worst November since 2008",
+              "https://finance.yahoo.com/markets/stocks/articles/one-day-left-p-500-123839098.html"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "LAURUSLABS",
+          "yahoo": "LAURUSLABS.NS",
+          "name": "Laurus Labs",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 2504.4,
+          "refDate": "2026-11-27",
+          "buyLow": 2473.4,
+          "buyHigh": 2519.9,
+          "target": 2593.55,
+          "stop": 2438.5,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 29 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹2,504.40 on 2026-11-27, above a rising 50-day average (₹2,158.55).",
+            "Relative strength: +29.0 pts vs the Nifty 50 over 3 months and +4.4 pts over 1 month.",
+            "Position: 1.8 ATR above its 20-day average (₹2,367.93), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (11/27)",
+              "₹2,504.40"
+            ],
+            [
+              "3-month vs index",
+              "+29.0 pts"
+            ],
+            [
+              "1-month vs index",
+              "+4.4 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.8 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Laurus Labs (LAURUSLABS.NS) quote",
+              "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 11560.0,
+          "refDate": "2026-11-27",
+          "buyLow": 11439.0,
+          "buyHigh": 11620.5,
+          "target": 11907.85,
+          "stop": 11302.9,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 27 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹11,560.00 on 2026-11-27, above a rising 50-day average (₹9,943.79).",
+            "Relative strength: +27.0 pts vs the Nifty 50 over 3 months and +9.1 pts over 1 month.",
+            "Position: 2.2 ATR above its 20-day average (₹10,877.98), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (11/27)",
+              "₹11,560.00"
+            ],
+            [
+              "3-month vs index",
+              "+27.0 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.1 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MOTILALOFS",
+          "yahoo": "MOTILALOFS.NS",
+          "name": "Motilal Oswal Financial Services",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1222.15,
+          "refDate": "2026-11-27",
+          "buyLow": 1204.05,
+          "buyHigh": 1231.2,
+          "target": 1274.25,
+          "stop": 1183.65,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 16 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹1,222.15 on 2026-11-27, above a rising 50-day average (₹1,063.41).",
+            "Relative strength: +15.6 pts vs the Nifty 50 over 3 months and +13.6 pts over 1 month.",
+            "Position: 1.8 ATR above its 20-day average (₹1,142.89), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (11/27)",
+              "₹1,222.15"
+            ],
+            [
+              "3-month vs index",
+              "+15.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+13.6 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.8 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
+              "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound (27 Nov 2026)",
+          "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+        ],
+        [
+          "Yahoo Finance – Stock Market Today, Nov. 27: S&P 500 posts best week in 19 months",
+          "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-11-30-weekly",
       "horizon": "weekly",
       "date": "2026-11-30",

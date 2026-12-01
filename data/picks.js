@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-01-daily",
+      "horizon": "daily",
+      "date": "2026-12-01",
+      "horizonDays": 1,
+      "expires": "2026-12-01",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7344.73,
+          "summary": "Risk-off: the S&P 500 closed at 7,344.73 on 2026-11-30 (+0.65% on the last day of November, which still ended down about 3%), below its 50-day average. This is a Plan B list: no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis), max 3 in risk-off. The learned daily US target (1.12 ATR) is in force. November jobs data is due Friday."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 26150.55,
+          "summary": "Risk-on: the Nifty 50 closed at 26,150.55 on 2026-11-30, above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "IDXX",
+          "yahoo": "IDXX",
+          "name": "Idexx Laboratories",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 709.23,
+          "refDate": "2026-11-30",
+          "buyLow": 700.3,
+          "buyHigh": 713.7,
+          "target": 732.11,
+          "stop": 690.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a pet-diagnostics leader holding its post-earnings gains, resting near its 20-day average.",
+          "reasons": [
+            "Up 31.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $709.23 on 2026-11-30, 0.7 ATR above its 20-day average ($694.47).",
+            "Background: jumped about 22% on 2 Nov after beating Q3 estimates and raising its 2026 outlook for the third time."
+          ],
+          "data": [
+            [
+              "Close (11/30)",
+              "$709.23"
+            ],
+            [
+              "3-month vs index",
+              "+31.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$694.47"
+            ],
+            [
+              "30/11 move",
+              "-1.4%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Idexx Laboratories (IDXX) quote",
+              "https://finance.yahoo.com/quote/IDXX/"
+            ],
+            [
+              "IDEXX Laboratories – Third quarter 2026 results (investor relations)",
+              "https://ir.idexx.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "REGN",
+          "yahoo": "REGN",
+          "name": "Regeneron Pharmaceuticals",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 969.6,
+          "refDate": "2026-11-30",
+          "buyLow": 957.52,
+          "buyHigh": 975.64,
+          "target": 1000.55,
+          "stop": 943.93,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a biotech leader after a strong Q3, pulling back toward its 20-day average.",
+          "reasons": [
+            "Up 25.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $969.60 on 2026-11-30, 0.7 ATR above its 20-day average ($947.36).",
+            "Background: Q3 2026 revenue rose 36% to $5.1B (reported 30 Oct); EU approved Libtayo extended dosing on 17 Nov."
+          ],
+          "data": [
+            [
+              "Close (11/30)",
+              "$969.60"
+            ],
+            [
+              "3-month vs index",
+              "+25.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$947.36"
+            ],
+            [
+              "30/11 move",
+              "-2.3%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Regeneron (REGN) quote",
+              "https://finance.yahoo.com/quote/REGN/"
+            ],
+            [
+              "Regeneron – Libtayo approved in the EU for extended dosing (17 Nov 2026)",
+              "https://investor.regeneron.com/news-releases/news-release-details/libtayor-cemiplimab-approved-european-union-eu-extended-dosing"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "VLTO",
+          "yahoo": "VLTO",
+          "name": "Veralto",
+          "sector": "Industrials",
+          "currency": "USD",
+          "refPrice": 119.09,
+          "refDate": "2026-11-30",
+          "buyLow": 118.13,
+          "buyHigh": 119.57,
+          "target": 121.54,
+          "stop": 117.05,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a water-quality leader near its 52-week high, sitting just above its 20-day average.",
+          "reasons": [
+            "Up 25.3 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $119.09 on 2026-11-30, 0.5 ATR above its 20-day average ($117.94).",
+            "Background: beat Q3 estimates on 29 Oct (adjusted EPS $1.18 vs $1.09) and raised full-year EPS guidance to $4.49–$4.52."
+          ],
+          "data": [
+            [
+              "Close (11/30)",
+              "$119.09"
+            ],
+            [
+              "3-month vs index",
+              "+25.3 pts"
+            ],
+            [
+              "20-day avg",
+              "$117.94"
+            ],
+            [
+              "30/11 move",
+              "-0.8%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Veralto (VLTO) quote",
+              "https://finance.yahoo.com/quote/VLTO/"
+            ],
+            [
+              "Veralto – Reports third quarter 2026 results (29 Oct 2026)",
+              "https://www.placera.se/pressmeddelanden/veralto-veralto-reports-third-quarter-2026-results-20261029"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "LAURUSLABS",
+          "yahoo": "LAURUSLABS.NS",
+          "name": "Laurus Labs Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 2573.7,
+          "refDate": "2026-11-30",
+          "buyLow": 2541.9,
+          "buyHigh": 2589.6,
+          "target": 2665.15,
+          "stop": 2506.1,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 28 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹2,573.70 on 2026-11-30, above a rising 50-day average (₹2,171.49).",
+            "Relative strength: +28.4 pts vs the Nifty 50 over 3 months and +2.8 pts over 1 month.",
+            "Position: 2.4 ATR above its 20-day average (₹2,384.41), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (11/30)",
+              "₹2,573.70"
+            ],
+            [
+              "3-month vs index",
+              "+28.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+2.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Laurus Labs Ltd. (LAURUSLABS.NS) quote",
+              "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 149.5,
+          "refDate": "2026-11-30",
+          "buyLow": 147.75,
+          "buyHigh": 150.4,
+          "target": 154.55,
+          "stop": 145.75,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 20 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹149.50 on 2026-11-30, above a rising 50-day average (₹126.10).",
+            "Relative strength: +20.1 pts vs the Nifty 50 over 3 months and +9.1 pts over 1 month.",
+            "Position: 2.2 ATR above its 20-day average (₹139.67), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (11/30)",
+              "₹149.50"
+            ],
+            [
+              "3-month vs index",
+              "+20.1 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.1 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MOTILALOFS",
+          "yahoo": "MOTILALOFS.NS",
+          "name": "Motilal Oswal Financial Services",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1219.2,
+          "refDate": "2026-11-30",
+          "buyLow": 1201.35,
+          "buyHigh": 1228.1,
+          "target": 1270.45,
+          "stop": 1181.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 9 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹1,219.20 on 2026-11-30, above a rising 50-day average (₹1,067.98).",
+            "Relative strength: +9.2 pts vs the Nifty 50 over 3 months and +10.7 pts over 1 month.",
+            "Position: 1.4 ATR above its 20-day average (₹1,154.55), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (11/30)",
+              "₹1,219.20"
+            ],
+            [
+              "3-month vs index",
+              "+9.2 pts"
+            ],
+            [
+              "1-month vs index",
+              "+10.7 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
+              "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Laurus Labs (LAURUSLABS.NS) quote",
+          "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-11-30-daily",
       "horizon": "daily",
       "date": "2026-11-30",

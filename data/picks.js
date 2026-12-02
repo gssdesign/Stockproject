@@ -626,7 +626,65 @@ window.PICKS = {
               "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
               "https://finance.yahoo.com/quote/MEESHO.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 263.6,
+            "date": "2026-12-01",
+            "researchPrice": 263.6,
+            "researchDate": "2026-12-01",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹751 cr (min ₹100 cr), price ₹263.6"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹247.56"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +4.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+109.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.77% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.77,
+            "sma20": 247.56,
+            "sma50": 234.34,
+            "sma200": 192.28,
+            "rs1m": 4.38,
+            "rs3m": 19.47,
+            "fromHigh52": -4.33,
+            "fromLow52": 109.94,
+            "avgValue20": 7507291045,
+            "extAtr": 1.61
+          }
         }
       ],
       "marketSources": [

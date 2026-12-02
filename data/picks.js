@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-02-daily",
+      "horizon": "daily",
+      "date": "2026-12-02",
+      "horizonDays": 1,
+      "expires": "2026-12-02",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7404.2,
+          "summary": "Neutral: the S&P 500 closed at 7,404.20 on 2026-12-01 (+0.8%), back above its 200-day average but still below its 50-day. This is a Plan B list: no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). The learned daily US target (1.12 ATR) is in force. November jobs data is due Friday."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25893.25,
+          "summary": "Risk-on: the Nifty 50 closed at 25,893.25 on 2026-12-01 (−1.0%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "CLX",
+          "yahoo": "CLX",
+          "name": "Clorox",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 108.91,
+          "refDate": "2026-12-01",
+          "buyLow": 107.59,
+          "buyHigh": 109.57,
+          "target": 112.28,
+          "stop": 106.11,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a defensive consumer-staples leader resting just above its 20-day average.",
+          "reasons": [
+            "Up 17.7 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $108.91 on 2026-12-01, 0.9 ATR above its 20-day average ($105.89).",
+            "Fell 2.5% on 1 Dec while the S&P 500 gained 0.8% to 7,404.20, pulling back to its 20-day average; staples leadership has held up through November's sell-off."
+          ],
+          "data": [
+            [
+              "Close (12/01)",
+              "$108.91"
+            ],
+            [
+              "3-month vs index",
+              "+17.7 pts"
+            ],
+            [
+              "20-day avg",
+              "$105.89"
+            ],
+            [
+              "01/12 move",
+              "-2.5%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Clorox (CLX) quote",
+              "https://finance.yahoo.com/quote/CLX/"
+            ],
+            [
+              "Clorox – Investor relations",
+              "https://investors.thecloroxcompany.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "MAR",
+          "yahoo": "MAR",
+          "name": "Marriott International",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 427.64,
+          "refDate": "2026-12-01",
+          "buyLow": 423.96,
+          "buyHigh": 429.48,
+          "target": 437.06,
+          "stop": 419.83,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a hotel leader near its 20-day average after a 3-month run.",
+          "reasons": [
+            "Up 30.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $427.64 on 2026-12-01, 0.8 ATR above its 20-day average ($420.48).",
+            "Rose 1.6% on 1 Dec as the S&P 500 gained 0.8% to 7,404.20; holiday travel demand is a seasonal tailwind."
+          ],
+          "data": [
+            [
+              "Close (12/01)",
+              "$427.64"
+            ],
+            [
+              "3-month vs index",
+              "+30.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$420.48"
+            ],
+            [
+              "01/12 move",
+              "+1.6%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Marriott International (MAR) quote",
+              "https://finance.yahoo.com/quote/MAR/"
+            ],
+            [
+              "Marriott International – Investor relations",
+              "https://marriott.gcs-web.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "LUV",
+          "yahoo": "LUV",
+          "name": "Southwest Airlines",
+          "sector": "Industrials",
+          "currency": "USD",
+          "refPrice": 46.27,
+          "refDate": "2026-12-01",
+          "buyLow": 45.62,
+          "buyHigh": 46.6,
+          "target": 47.94,
+          "stop": 44.89,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): an airline leader sitting close to its 20-day average.",
+          "reasons": [
+            "Up 25.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $46.27 on 2026-12-01, 0.3 ATR above its 20-day average ($45.70).",
+            "Fell 0.5% on 1 Dec while the S&P 500 gained 0.8% to 7,404.20; the holiday travel season is under way."
+          ],
+          "data": [
+            [
+              "Close (12/01)",
+              "$46.27"
+            ],
+            [
+              "3-month vs index",
+              "+25.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$45.70"
+            ],
+            [
+              "01/12 move",
+              "-0.5%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Southwest Airlines (LUV) quote",
+              "https://finance.yahoo.com/quote/LUV/"
+            ],
+            [
+              "Southwest Airlines – Investor relations",
+              "https://www.southwestairlinesinvestorrelations.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 150.14,
+          "refDate": "2026-12-01",
+          "buyLow": 148.4,
+          "buyHigh": 151.0,
+          "target": 155.15,
+          "stop": 146.45,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 23 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹150.14 on 2026-12-01, above a rising 50-day average (₹126.77).",
+            "Relative strength: +22.6 pts vs the Nifty 50 over 3 months and +8.3 pts over 1 month.",
+            "Position: 2.1 ATR above its 20-day average (₹141.03), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/01)",
+              "₹150.14"
+            ],
+            [
+              "3-month vs index",
+              "+22.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+8.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.1 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MOTILALOFS",
+          "yahoo": "MOTILALOFS.NS",
+          "name": "Motilal Oswal Financial Services",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1224.9,
+          "refDate": "2026-12-01",
+          "buyLow": 1207.15,
+          "buyHigh": 1233.8,
+          "target": 1275.95,
+          "stop": 1187.15,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 11 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹1,224.90 on 2026-12-01, above a rising 50-day average (₹1,072.95).",
+            "Relative strength: +10.5 pts vs the Nifty 50 over 3 months and +11.3 pts over 1 month.",
+            "Position: 1.3 ATR above its 20-day average (₹1,168.69), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/01)",
+              "₹1,224.90"
+            ],
+            [
+              "3-month vs index",
+              "+10.5 pts"
+            ],
+            [
+              "1-month vs index",
+              "+11.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
+              "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MEESHO",
+          "yahoo": "MEESHO.NS",
+          "name": "Meesho Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 263.6,
+          "refDate": "2026-12-01",
+          "buyLow": 259.65,
+          "buyHigh": 265.6,
+          "target": 275.0,
+          "stop": 255.15,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 19 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹263.60 on 2026-12-01, above a rising 50-day average (₹234.34).",
+            "Relative strength: +19.5 pts vs the Nifty 50 over 3 months and +4.4 pts over 1 month.",
+            "Position: 1.6 ATR above its 20-day average (₹247.56), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/01)",
+              "₹263.60"
+            ],
+            [
+              "3-month vs index",
+              "+19.5 pts"
+            ],
+            [
+              "1-month vs index",
+              "+4.4 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.6 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
+              "https://finance.yahoo.com/quote/MEESHO.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-01-daily",
       "horizon": "daily",
       "date": "2026-12-01",

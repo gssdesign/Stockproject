@@ -414,7 +414,65 @@ window.PICKS = {
               "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
               "https://finance.yahoo.com/quote/PNB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 150.14,
+            "date": "2026-12-01",
+            "researchPrice": 150.14,
+            "researchDate": "2026-12-01",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹571 cr (min ₹100 cr), price ₹150.14"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹141.03"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +8.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+52.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.91% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.68 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.91,
+            "sma20": 141.03,
+            "sma50": 126.77,
+            "sma200": 115.77,
+            "rs1m": 8.29,
+            "rs3m": 22.62,
+            "fromHigh52": -4.06,
+            "fromLow52": 52.43,
+            "avgValue20": 5710689773,
+            "extAtr": 2.08
+          }
         },
         {
           "market": "IN",
@@ -462,7 +520,65 @@ window.PICKS = {
               "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
               "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1224.9,
+            "date": "2026-12-01",
+            "researchPrice": 1224.9,
+            "researchDate": "2026-12-01",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹204 cr (min ₹100 cr), price ₹1,224.9"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1168.69"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+99.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.63% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.63,
+            "sma20": 1168.69,
+            "sma50": 1072.95,
+            "sma200": 910.39,
+            "rs1m": 11.33,
+            "rs3m": 10.51,
+            "fromHigh52": -4.14,
+            "fromLow52": 99.2,
+            "avgValue20": 2043350316,
+            "extAtr": 1.27
+          }
         },
         {
           "market": "IN",

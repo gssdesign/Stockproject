@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-03-daily",
+      "horizon": "daily",
+      "date": "2026-12-03",
+      "horizonDays": 1,
+      "expires": "2026-12-03",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7401.26,
+          "summary": "Neutral: the S&P 500 closed at 7,401.26 on 2026-12-02 (flat), above its 200-day average (7,362) but below its 50-day (7,575). This is a Plan B list: no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). The learned daily US target (1.12 ATR) is in force. November jobs data is due Friday."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25670.0,
+          "summary": "Risk-on: the Nifty 50 closed at 25,670.00 on 2026-12-02 (−0.9%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "PTC",
+          "yahoo": "PTC",
+          "name": "PTC Inc.",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 196.88,
+          "refDate": "2026-12-02",
+          "buyLow": 196.36,
+          "buyHigh": 197.14,
+          "target": 199.7,
+          "stop": 194.78,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a design-software leader holding close to its 20-day average.",
+          "reasons": [
+            "Up 35.5 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $196.88 on 2026-12-02, 0.7 ATR above its 20-day average ($195.94).",
+            "Rose 0.3% on 2 Dec while the S&P 500 was flat at 7,401.26; it has been one of the strongest software names over 3 months."
+          ],
+          "data": [
+            [
+              "Close (12/02)",
+              "$196.88"
+            ],
+            [
+              "3-month vs index",
+              "+35.5 pts"
+            ],
+            [
+              "20-day avg",
+              "$195.94"
+            ],
+            [
+              "02/12 move",
+              "+0.3%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – PTC Inc. (PTC) quote",
+              "https://finance.yahoo.com/quote/PTC/"
+            ],
+            [
+              "PTC – Investor relations",
+              "https://investor.ptc.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "EW",
+          "yahoo": "EW",
+          "name": "Edwards Lifesciences",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 104.91,
+          "refDate": "2026-12-02",
+          "buyLow": 103.85,
+          "buyHigh": 105.44,
+          "target": 107.64,
+          "stop": 102.65,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a heart-valve leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 19.0 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $104.91 on 2026-12-02, 0.1 ATR above its 20-day average ($104.54).",
+            "Rose 0.8% on 2 Dec while the S&P 500 was flat at 7,401.26; health care has led the market since mid-October."
+          ],
+          "data": [
+            [
+              "Close (12/02)",
+              "$104.91"
+            ],
+            [
+              "3-month vs index",
+              "+19.0 pts"
+            ],
+            [
+              "20-day avg",
+              "$104.54"
+            ],
+            [
+              "02/12 move",
+              "+0.8%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Edwards Lifesciences (EW) quote",
+              "https://finance.yahoo.com/quote/EW/"
+            ],
+            [
+              "Edwards Lifesciences – Investor relations",
+              "https://ir.edwards.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "BBY",
+          "yahoo": "BBY",
+          "name": "Best Buy",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 103.82,
+          "refDate": "2026-12-02",
+          "buyLow": 102.35,
+          "buyHigh": 104.55,
+          "target": 107.59,
+          "stop": 100.7,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): an electronics retailer near its 20-day average after reporting its quarter in late November.",
+          "reasons": [
+            "Up 22.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $103.82 on 2026-12-02, 0.6 ATR above its 20-day average ($101.81).",
+            "Rose 0.2% on 2 Dec while the S&P 500 was flat at 7,401.26; the holiday shopping season is under way."
+          ],
+          "data": [
+            [
+              "Close (12/02)",
+              "$103.82"
+            ],
+            [
+              "3-month vs index",
+              "+22.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$101.81"
+            ],
+            [
+              "02/12 move",
+              "+0.2%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Best Buy (BBY) quote",
+              "https://finance.yahoo.com/quote/BBY/"
+            ],
+            [
+              "Best Buy – Investor relations",
+              "https://investors.bestbuy.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 149.83,
+          "refDate": "2026-12-02",
+          "buyLow": 148.1,
+          "buyHigh": 150.7,
+          "target": 154.8,
+          "stop": 146.15,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 24 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹149.83 on 2026-12-02, above a rising 50-day average (₹127.44).",
+            "Relative strength: +23.7 pts vs the Nifty 50 over 3 months and +10.6 pts over 1 month.",
+            "Position: 1.7 ATR above its 20-day average (₹142.37), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/02)",
+              "₹149.83"
+            ],
+            [
+              "3-month vs index",
+              "+23.7 pts"
+            ],
+            [
+              "1-month vs index",
+              "+10.6 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.7 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MOTILALOFS",
+          "yahoo": "MOTILALOFS.NS",
+          "name": "Motilal Oswal Financial Services",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1218.8,
+          "refDate": "2026-12-02",
+          "buyLow": 1201.65,
+          "buyHigh": 1227.35,
+          "target": 1268.1,
+          "stop": 1182.35,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 11 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹1,218.80 on 2026-12-02, above a rising 50-day average (₹1,077.55).",
+            "Relative strength: +11.2 pts vs the Nifty 50 over 3 months and +18.0 pts over 1 month.",
+            "Position: 0.9 ATR above its 20-day average (₹1,181.41), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/02)",
+              "₹1,218.80"
+            ],
+            [
+              "3-month vs index",
+              "+11.2 pts"
+            ],
+            [
+              "1-month vs index",
+              "+18.0 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.9 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
+              "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "INDHOTEL",
+          "yahoo": "INDHOTEL.NS",
+          "name": "Indian Hotels Co. Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 921.0,
+          "refDate": "2026-12-02",
+          "buyLow": 912.35,
+          "buyHigh": 925.35,
+          "target": 945.85,
+          "stop": 902.6,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 24 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹921.00 on 2026-12-02, above a rising 50-day average (₹805.56).",
+            "Relative strength: +24.2 pts vs the Nifty 50 over 3 months and +2.1 pts over 1 month.",
+            "Position: 1.5 ATR above its 20-day average (₹888.19), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/02)",
+              "₹921.00"
+            ],
+            [
+              "3-month vs index",
+              "+24.2 pts"
+            ],
+            [
+              "1-month vs index",
+              "+2.1 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.5 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Indian Hotels Co. Ltd. (INDHOTEL.NS) quote",
+              "https://finance.yahoo.com/quote/INDHOTEL.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-02-daily",
       "horizon": "daily",
       "date": "2026-12-02",

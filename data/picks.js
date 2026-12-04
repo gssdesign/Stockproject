@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-04-daily",
+      "horizon": "daily",
+      "date": "2026-12-04",
+      "horizonDays": 1,
+      "expires": "2026-12-04",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7405.98,
+          "summary": "Neutral: the S&P 500 closed at 7,405.98 on 2026-12-03 (+0.1%), above its 200-day average (7,365) but below its 50-day (7,569). This is a Plan B list: no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). The learned daily US target (1.12 ATR) is in force. The November jobs report comes out before today's open."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25648.5,
+          "summary": "Risk-on: the Nifty 50 closed at 25,648.50 on 2026-12-03 (−0.1%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site. The RBI announces its policy decision at about 10 a.m. IST today (repo rate 5.50% after October's hike), which can move banks and financials sharply.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "TSN",
+          "yahoo": "TSN",
+          "name": "Tyson Foods",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 62.68,
+          "refDate": "2026-12-03",
+          "buyLow": 62.02,
+          "buyHigh": 63.01,
+          "target": 64.37,
+          "stop": 61.28,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a food-producer leader resting just above its 20-day average.",
+          "reasons": [
+            "Up 25.5 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $62.68 on 2026-12-03, 0.4 ATR above its 20-day average ($62.09).",
+            "Fell 0.3% on 3 Dec while the S&P 500 was flat at 7,405.98; staples have held up while the index stalled."
+          ],
+          "data": [
+            [
+              "Close (12/03)",
+              "$62.68"
+            ],
+            [
+              "3-month vs index",
+              "+25.5 pts"
+            ],
+            [
+              "20-day avg",
+              "$62.09"
+            ],
+            [
+              "03/12 move",
+              "-0.3%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The November jobs report is due at 8:30 a.m. ET today, before the open, so expect a jumpy start.",
+          "sources": [
+            [
+              "Yahoo Finance – Tyson Foods (TSN) quote",
+              "https://finance.yahoo.com/quote/TSN/"
+            ],
+            [
+              "Tyson Foods – Investor relations",
+              "https://ir.tyson.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "CCL",
+          "yahoo": "CCL",
+          "name": "Carnival Corporation",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 29.4,
+          "refDate": "2026-12-03",
+          "buyLow": 28.96,
+          "buyHigh": 29.62,
+          "target": 30.52,
+          "stop": 28.47,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a cruise-line leader near its 20-day average after a strong 3 months.",
+          "reasons": [
+            "Up 29.6 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $29.40 on 2026-12-03, 0.4 ATR above its 20-day average ($28.99).",
+            "Rose 0.7% on 3 Dec while the S&P 500 was flat at 7,405.98; cruise demand has been one of the market's strongest travel themes."
+          ],
+          "data": [
+            [
+              "Close (12/03)",
+              "$29.40"
+            ],
+            [
+              "3-month vs index",
+              "+29.6 pts"
+            ],
+            [
+              "20-day avg",
+              "$28.99"
+            ],
+            [
+              "03/12 move",
+              "+0.7%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The November jobs report is due at 8:30 a.m. ET today, before the open, so expect a jumpy start. Carnival reports its quarter later in December.",
+          "sources": [
+            [
+              "Yahoo Finance – Carnival Corporation (CCL) quote",
+              "https://finance.yahoo.com/quote/CCL/"
+            ],
+            [
+              "Carnival Corporation – Investor relations",
+              "https://www.carnivalcorp.com/investors/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "MAS",
+          "yahoo": "MAS",
+          "name": "Masco",
+          "sector": "Industrials",
+          "currency": "USD",
+          "refPrice": 87.01,
+          "refDate": "2026-12-03",
+          "buyLow": 86.09,
+          "buyHigh": 87.47,
+          "target": 89.37,
+          "stop": 85.05,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a home-products leader sitting within 1 ATR of its 20-day average.",
+          "reasons": [
+            "Up 26.2 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $87.01 on 2026-12-03, 0.9 ATR above its 20-day average ($84.93).",
+            "Rose 0.7% on 3 Dec while the S&P 500 was flat at 7,405.98; home-improvement names have led over 3 months."
+          ],
+          "data": [
+            [
+              "Close (12/03)",
+              "$87.01"
+            ],
+            [
+              "3-month vs index",
+              "+26.2 pts"
+            ],
+            [
+              "20-day avg",
+              "$84.93"
+            ],
+            [
+              "03/12 move",
+              "+0.7%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The November jobs report is due at 8:30 a.m. ET today, before the open, so expect a jumpy start.",
+          "sources": [
+            [
+              "Yahoo Finance – Masco (MAS) quote",
+              "https://finance.yahoo.com/quote/MAS/"
+            ],
+            [
+              "Masco – Investor relations",
+              "https://investor.masco.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MOTILALOFS",
+          "yahoo": "MOTILALOFS.NS",
+          "name": "Motilal Oswal Financial Services",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1248.0,
+          "refDate": "2026-12-03",
+          "buyLow": 1231.05,
+          "buyHigh": 1256.45,
+          "target": 1296.7,
+          "stop": 1212.0,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 13 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹1,248.00 on 2026-12-03, above a rising 50-day average (₹1,082.31).",
+            "Relative strength: +13.2 pts vs the Nifty 50 over 3 months and +20.0 pts over 1 month.",
+            "Position: 1.3 ATR above its 20-day average (₹1,193.31), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/03)",
+              "₹1,248.00"
+            ],
+            [
+              "3-month vs index",
+              "+13.2 pts"
+            ],
+            [
+              "1-month vs index",
+              "+20.0 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone. The RBI policy decision is due around 10 a.m. IST; consider waiting until after it.",
+          "sources": [
+            [
+              "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
+              "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MEESHO",
+          "yahoo": "MEESHO.NS",
+          "name": "Meesho Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 264.8,
+          "refDate": "2026-12-03",
+          "buyLow": 260.6,
+          "buyHigh": 266.9,
+          "target": 276.85,
+          "stop": 255.9,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 22 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹264.80 on 2026-12-03, above a rising 50-day average (₹236.38).",
+            "Relative strength: +22.4 pts vs the Nifty 50 over 3 months and +9.8 pts over 1 month.",
+            "Position: 1.3 ATR above its 20-day average (₹251.48), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/03)",
+              "₹264.80"
+            ],
+            [
+              "3-month vs index",
+              "+22.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone. The RBI policy decision is due around 10 a.m. IST; consider waiting until after it.",
+          "sources": [
+            [
+              "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
+              "https://finance.yahoo.com/quote/MEESHO.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 145.7,
+          "refDate": "2026-12-03",
+          "buyLow": 143.95,
+          "buyHigh": 146.55,
+          "target": 150.7,
+          "stop": 142.0,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 21 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹145.70 on 2026-12-03, above a rising 50-day average (₹128.00).",
+            "Relative strength: +21.0 pts vs the Nifty 50 over 3 months and +9.0 pts over 1 month.",
+            "Position: 0.5 ATR above its 20-day average (₹143.61), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/03)",
+              "₹145.70"
+            ],
+            [
+              "3-month vs index",
+              "+21.0 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.0 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.5 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone. The RBI policy decision is due around 10 a.m. IST; consider waiting until after it.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-03-daily",
       "horizon": "daily",
       "date": "2026-12-03",

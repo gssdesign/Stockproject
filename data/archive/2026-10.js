@@ -4,6 +4,268 @@ window.ARCHIVE = window.ARCHIVE || {};
 window.ARCHIVE["2026-10"] = {
   "batches": [
     {
+      "id": "2026-10-19-daily",
+      "horizon": "daily",
+      "date": "2026-10-19",
+      "horizonDays": 1,
+      "expires": "2026-10-19",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7659.44,
+          "summary": "Neutral: the S&P 500 closed at 7,659.44 on 2026-10-16 (−1.09%), ending its worst week since June. One standard pick, Travelers, which beat estimates on 16 Oct and closed higher after an early drop; Friday's other analyst calls were on stocks that fail the daily checks (Nvidia, Tesla, JPMorgan, Workday) or are outside the data universe, so the list isn't padded."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 23146.15,
+          "summary": "Risk-off: the Nifty 50 closed at 23,146.15 on 2026-10-16 (+0.65%), still below its 50- and 200-day averages. One standard pick, ICICI Bank, on Saturday's Q2 beat; HDFC Bank, Federal Bank and Reliance fail the daily checks, LTM and Persistent fell on their results, and NSE is shut on 20 Oct, so the list isn't padded."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "TRV",
+          "yahoo": "TRV",
+          "name": "The Travelers Companies",
+          "sector": "Financials / Property & Casualty Insurance",
+          "currency": "USD",
+          "refPrice": 389.54,
+          "refDate": "2026-10-16",
+          "buyLow": 386.41,
+          "buyHigh": 391.1,
+          "target": 398.53,
+          "stop": 382.9,
+          "risk": "Medium",
+          "thesis": "Travelers beat Q3 estimates by more than 20% on 16 Oct and the stock reversed an early drop to close up 1.47% near its high, a setup where post-earnings drift favours follow-through.",
+          "reasons": [
+            "Q3 2026 (16 Oct): core income was $9.18 a share against a Zacks consensus of $7.07, and net income rose to $1.917 billion ($9.04 a share) from $1.888 billion, helped by $234 million of favourable reserve development and record net investment income of $1.098 billion.",
+            "Shares fell about 4.4% before the open on higher catastrophe losses ($538 million vs $402 million a year ago), then recovered to close up 1.47% at $389.54 while the S&P 500 fell 1.09%.",
+            "It's 2.4 pts ahead of the S&P 500 over a month, above its 20-, 50- and 200-day averages, 2.3% below its 52-week high of $398.70, and returned $1.769 billion to shareholders in the quarter."
+          ],
+          "data": [
+            [
+              "Close (10/16)",
+              "$389.54"
+            ],
+            [
+              "1-month vs index",
+              "+2.4 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.9 ATR"
+            ],
+            [
+              "ATR",
+              "2.01% of price"
+            ]
+          ],
+          "watch": "It's 2.9 ATR above its 20-day average, close to the stretch limit, and much of the beat came from reserve releases rather than underwriting; a weak open in a nervous market could undo Friday's reversal. Skip it if it opens outside $386.41–391.10.",
+          "sources": [
+            [
+              "SEC EDGAR – The Travelers Companies, Form 8-K Exhibit 99.1: third-quarter 2026 results (Oct 16, 2026)",
+              "https://www.sec.gov/Archives/edgar/data/0000086312/000008631226000180/a991pressrelease93026.htm"
+            ],
+            [
+              "Yahoo Finance – TRV Q3 earnings beat on reserve gains and investment income (Oct 16, 2026)",
+              "https://finance.yahoo.com/markets/stocks/articles/trv-q3-earnings-beat-gains-142600561.html"
+            ],
+            [
+              "Investing.com – Travelers beats estimates but shares slip on catastrophe losses (Oct 16, 2026)",
+              "https://www.investing.com/news/earnings/travelers-beats-estimates-but-shares-slip-on-catastrophe-losses-4953755"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 389.54,
+            "date": "2026-10-16",
+            "researchPrice": 389.54,
+            "researchDate": "2026-10-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $459M (min $50M), price $389.54"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $367.05"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +2.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+54.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.9 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.01% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.01,
+            "sma20": 367.05,
+            "sma50": 369.29,
+            "sma200": 324.11,
+            "rs1m": 2.37,
+            "rs3m": 2.81,
+            "fromHigh52": -2.3,
+            "fromLow52": 54.42,
+            "avgValue20": 458885500,
+            "extAtr": 2.88
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "ICICIBANK",
+          "yahoo": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "sector": "Financial Services / Private Bank",
+          "currency": "INR",
+          "refPrice": 1397.0,
+          "refDate": "2026-10-16",
+          "buyLow": 1387.15,
+          "buyHigh": 1401.95,
+          "target": 1425.35,
+          "stop": 1376.05,
+          "risk": "Medium",
+          "thesis": "ICICI Bank's Q2 FY27 (17 Oct) beat estimates with 20% profit growth, 30% loan growth and better asset quality, and Monday is the first session to price it in.",
+          "reasons": [
+            "Q2 FY27 (17 Oct 2026): standalone net profit rose 20.1% to ₹14,843 crore, ahead of the Bloomberg survey average of ₹14,365 crore; net interest income rose about 17.7% to ₹25,339 crore.",
+            "Loans grew 30% year on year and deposits 27.1%; the gross NPA ratio improved to 1.20% from 1.38% a quarter earlier, and consolidated profit rose to ₹16,333 crore from ₹13,357 crore.",
+            "The stock closed at ₹1,397 on 16 Oct (+0.55%), 3.1 pts ahead of the Nifty over a month, above its 20-, 50- and 200-day averages and 2.3 ATR above its 20-day average (₹1,340.64)."
+          ],
+          "data": [
+            [
+              "Close (10/16)",
+              "₹1,397.00"
+            ],
+            [
+              "1-month vs index",
+              "+3.1 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.3 ATR"
+            ],
+            [
+              "ATR",
+              "1.76% of price"
+            ]
+          ],
+          "watch": "The net interest margin slipped to 4.18% from 4.36% and management expects it to dip again in Q3, which could cap the reaction; the Nifty is risk-off and the market is closed on 20 Oct, so there's no follow-through day. Skip it if it opens outside ₹1,387.15–1,401.95.",
+          "sources": [
+            [
+              "Bloomberg – ICICI Bank profit beats estimates as lending growth accelerates (Oct 17, 2026)",
+              "https://www.bloomberg.com/news/articles/2026-10-17/icici-bank-profit-beats-estimates-as-lending-growth-accelerates"
+            ],
+            [
+              "BusinessToday – ICICI Bank Q2 results: net profit jumps 20% to Rs 14,843 crore; NIM contracts (Oct 17, 2026)",
+              "https://www.businesstoday.in/markets/stocks/story/icici-bank-q2-results-net-profit-jumps-20-to-rs-14843-crore-nim-contracts-562250-2026-10-17"
+            ],
+            [
+              "Investing.com – ICICI Bank Q2 profit beats estimates on strong loan growth (Oct 17, 2026)",
+              "https://ca.investing.com/news/earnings/icici-bank-q2-profit-beats-estimates-on-strong-loan-growth-4886426"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1397.0,
+            "date": "2026-10-16",
+            "researchPrice": 1397,
+            "researchDate": "2026-10-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹1,372 cr (min ₹100 cr), price ₹1,397.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1340.64"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +3.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+17.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 1.76% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 1.76,
+            "sma20": 1340.64,
+            "sma50": 1384.22,
+            "sma200": 1353.74,
+            "rs1m": 3.12,
+            "rs3m": 1.61,
+            "fromHigh52": -5.61,
+            "fromLow52": 17.63,
+            "avgValue20": 13715218501,
+            "extAtr": 2.29
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "SEC EDGAR – The Travelers Companies, Form 8-K Exhibit 99.1: third-quarter 2026 results (Oct 16, 2026)",
+          "https://www.sec.gov/Archives/edgar/data/0000086312/000008631226000180/a991pressrelease93026.htm"
+        ],
+        [
+          "Yahoo Finance – TRV Q3 earnings beat on reserve gains and investment income (Oct 16, 2026)",
+          "https://finance.yahoo.com/markets/stocks/articles/trv-q3-earnings-beat-gains-142600561.html"
+        ],
+        [
+          "Bloomberg – ICICI Bank profit beats estimates as lending growth accelerates (Oct 17, 2026)",
+          "https://www.bloomberg.com/news/articles/2026-10-17/icici-bank-profit-beats-estimates-as-lending-growth-accelerates"
+        ]
+      ]
+    },
+    {
       "id": "2026-10-16-daily",
       "horizon": "daily",
       "date": "2026-10-16",
@@ -1390,6 +1652,604 @@ window.ARCHIVE["2026-10"] = {
         [
           "Upstox News – Upcoming Q2 FY27 results this week: HCLTech, Nestle, Wipro, BHEL, Tech Mahindra, HDFC Bank and more",
           "https://upstox.com/news/market-news/stocks/upcoming-q2-fy-27-results-this-week-hcl-tech-nestle-wipro-bhel-tech-mahindra-hdfc-bank-and-more-check-list/article-201629/"
+        ]
+      ]
+    },
+    {
+      "id": "2026-10-12-weekly",
+      "horizon": "weekly",
+      "date": "2026-10-12",
+      "horizonDays": 7,
+      "expires": "2026-10-19",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7811.54,
+          "summary": "Risk-on: the S&P 500 closed at 7,811.54 on 2026-10-09, near its record despite oil above $100 and the 10-year Treasury yield near 5.35%. Three picks with fresh analyst catalysts from the past week (CrowdStrike, Microsoft, Marathon Petroleum). This week brings big-bank earnings (JPMorgan, Goldman, Citi, Wells Fargo on 13 Oct) and the September CPI report; none of the picks reports inside the window. Last week's list had 2 targets hit and 3 stops, so entries stay disciplined."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22520.45,
+          "summary": "Risk-off: the Nifty 50 closed at 22,520.45 on 2026-10-09, below its 50- and 200-day averages after the RBI's rate hike to 5.50% and oil above $100. Two picks (the risk-off maximum is 3) with strong Q2 business updates and results after this window: Kotak Mahindra Bank and Nykaa. Q2 earnings season continues this week."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "CRWD",
+          "yahoo": "CRWD",
+          "name": "CrowdStrike",
+          "sector": "Information Technology / Cybersecurity",
+          "currency": "USD",
+          "refPrice": 275.04,
+          "refDate": "2026-10-09",
+          "buyLow": 269.27,
+          "buyHigh": 277.93,
+          "target": 299.58,
+          "stop": 259.16,
+          "risk": "Medium",
+          "thesis": "Three broker target raises in the week of 5 Oct (BMO to $295, Needham to $310, StoneX to $325) on a cybersecurity leader that held up while AI stocks sold off.",
+          "reasons": [
+            "BMO Capital raised its target to $295 from $235 after meeting senior management (shares rose on 8 Oct), and Needham ($310 from $250) and StoneX ($325 from $250) followed the same week.",
+            "The stock rose 4.57% to $275.04 on 9 Oct, 4.2% below its 52-week high, after the latest quarter showed revenue up 26% to $1.47B with $377M of free cash flow.",
+            "It's a strong leader: up 46.4% in 3 months (42.4 pts ahead of the S&P 500), above a rising 50-day average ($228.70), and only 1.5 ATR above its 20-day average."
+          ],
+          "data": [
+            [
+              "Close (10/09)",
+              "$275.04"
+            ],
+            [
+              "3-month vs index",
+              "+42.4 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+1.5 ATR"
+            ],
+            [
+              "ATR",
+              "4.2% of price"
+            ]
+          ],
+          "watch": "Volatile (ATR 4.2% of price): a hot US CPI print this week or another AI sell-off could hit high-valuation software hard. Next earnings are in early December, outside this window. Skip it if it opens well above $277.93; don't chase.",
+          "sources": [
+            [
+              "Stocktwits News – CRWD stock's new target implies 18% upside: Needham cites growth from CrowdStrike's Flex model (Oct 9, 2026)",
+              "https://stocktwits.com/news-articles/markets/equity/crwd-stock-price-target-hike-crowdstrike-flex-model-growth/cZD6oq9RBnb"
+            ],
+            [
+              "Benzinga – CrowdStrike stock rises amid tech turbulence: what's going on? (Oct 8, 2026)",
+              "https://www.benzinga.com/trading-ideas/movers/26/10/62255125/crowdstrike-stock-rises-amid-tech-turbulence-whats-going-on"
+            ],
+            [
+              "Yahoo Finance – Stock Market Today, Oct. 8: Tech stocks slide as Treasury yields and oil prices surge",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-oct-8-212502041.html"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 275.04,
+            "date": "2026-10-09",
+            "researchPrice": 275.04,
+            "researchDate": "2026-10-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $2,700M (min $50M), price $275.04"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $228.7, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +42.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+221.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.5 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 4.2% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 4.2,
+            "sma20": 257.71,
+            "sma50": 228.7,
+            "sma200": 157.32,
+            "rs1m": 28.79,
+            "rs3m": 42.43,
+            "fromHigh52": -4.16,
+            "fromLow52": 221.01,
+            "avgValue20": 2700486138,
+            "extAtr": 1.5
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "MSFT",
+          "yahoo": "MSFT",
+          "name": "Microsoft",
+          "sector": "Information Technology / Software",
+          "currency": "USD",
+          "refPrice": 535.07,
+          "refDate": "2026-10-09",
+          "buyLow": 529.15,
+          "buyHigh": 538.03,
+          "target": 560.23,
+          "stop": 518.79,
+          "risk": "Low–Medium",
+          "thesis": "An upgrade to Buy at Melius Research on 5 Oct ($665 target) and a reiterated Overweight at Morgan Stanley on 8 Oct, on a steady mega-cap leader near its high.",
+          "reasons": [
+            "Melius Research upgraded Microsoft to Buy from Hold on 5 Oct 2026 with a $665 target, arguing enterprises will favour its software and security stack for lower-risk AI; Morgan Stanley reiterated Overweight on 8 Oct, calling it a key AI winner.",
+            "The stock closed the week at $535.07 (+2.38% on 9 Oct), up 8.7% in a month and 3.4% below its 52-week high of $553.72.",
+            "It's a steady leader: up 36.9% in 3 months (32.9 pts ahead of the S&P 500), above a rising 50-day average ($500.45), with a low ATR (2.2%) that keeps the stop tight."
+          ],
+          "data": [
+            [
+              "Close (10/09)",
+              "$535.07"
+            ],
+            [
+              "3-month vs index",
+              "+32.9 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.1 ATR"
+            ],
+            [
+              "ATR",
+              "2.21% of price"
+            ]
+          ],
+          "watch": "Rising Treasury yields (10-year near 5.35%) and this week's CPI report are the main risks for mega-cap tech. Fiscal Q1 results are due in late October, after this window. Skip it if it opens well above $538.03.",
+          "sources": [
+            [
+              "Yahoo Finance – Melius Research upgrades Microsoft stock to Buy, $665 target (Oct 5, 2026)",
+              "https://finance.yahoo.com/markets/stocks/articles/melius-research-upgrades-microsoft-stock-173111124.html"
+            ],
+            [
+              "CNBC – Here are Thursday's biggest analyst calls: Nvidia, Apple, SpaceX, Palantir, Microsoft, Generac, Netflix & more (Oct 8, 2026)",
+              "https://www.cnbc.com/2026/10/08/thursday-top-wall-street-analyst-calls.html"
+            ],
+            [
+              "Investing.com – Melius upgrades Microsoft stock rating on AI security demand",
+              "https://www.investing.com/news/analyst-ratings/melius-upgrades-microsoft-stock-rating-on-ai-security-demand-93CH-4931593"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 535.07,
+            "date": "2026-10-09",
+            "researchPrice": 535.07,
+            "researchDate": "2026-10-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $11,417M (min $50M), price $535.07"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $500.45, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +32.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+53.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.21% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.21,
+            "sma20": 510.1,
+            "sma50": 500.45,
+            "sma200": 434.0,
+            "rs1m": 5.76,
+            "rs3m": 32.91,
+            "fromHigh52": -3.37,
+            "fromLow52": 53.23,
+            "avgValue20": 11417449868,
+            "extAtr": 2.11
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "MPC",
+          "yahoo": "MPC",
+          "name": "Marathon Petroleum",
+          "sector": "Energy / Refining",
+          "currency": "USD",
+          "refPrice": 455.03,
+          "refDate": "2026-10-09",
+          "buyLow": 447.05,
+          "buyHigh": 459.02,
+          "target": 488.95,
+          "stop": 433.08,
+          "risk": "Medium",
+          "thesis": "UBS raised its target to $510 from $450 on 9 Oct as refining margins stay near records with oil above $100.",
+          "reasons": [
+            "UBS raised its Marathon Petroleum target to $510 from $450 (Buy) on 9 Oct 2026, citing refining margins; Mizuho lifted its refiner targets by about 40% on 'higher and longer-lasting' crack-spread assumptions.",
+            "Oil jumped more than 5% on 8 Oct after new tanker attacks in the Persian Gulf, keeping fuel margins elevated for refiners.",
+            "It's the strongest large refiner: up 53.3% in 3 months (49.3 pts ahead of the S&P 500), above a rising 50-day average ($378.97), and 3.2% below its 52-week high; it dipped 1.8% on 9 Oct, giving a calmer entry."
+          ],
+          "data": [
+            [
+              "Close (10/09)",
+              "$455.03"
+            ],
+            [
+              "3-month vs index",
+              "+49.3 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.6 ATR"
+            ],
+            [
+              "ATR",
+              "3.51% of price"
+            ]
+          ],
+          "watch": "Refiners move with oil headlines: a ceasefire or a drop in crack spreads could reverse the rally fast, and Jefferies downgraded MPC to Hold. This is also on the October monthly list (whose target was already hit). Q3 results come in early November. Skip it if it opens well above $459.02.",
+          "sources": [
+            [
+              "Investing.com – UBS raises Marathon Petroleum stock price target on refining margins (Oct 9, 2026)",
+              "https://www.investing.com/news/analyst-ratings/ubs-raises-marathon-petroleum-stock-price-target-on-refining-margins-93CH-4941356"
+            ],
+            [
+              "Investing.com – Mizuho cuts Phillips 66, Delek, Par Pacific as refiner rally prices in gains",
+              "https://in.investing.com/news/stock-market-news/mizuho-cuts-phillips-66-delek-par-pacific-as-refiner-rally-prices-in-gains-5624012"
+            ],
+            [
+              "Yahoo Finance – Stock Market Today, Oct. 8: Tech stocks slide as Treasury yields and oil prices surge",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-oct-8-212502041.html"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 455.03,
+            "date": "2026-10-09",
+            "researchPrice": 455.03,
+            "researchDate": "2026-10-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,240M (min $50M), price $455.03"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $378.97, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +49.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+181.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.51% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.51,
+            "sma20": 413.94,
+            "sma50": 378.97,
+            "sma200": 268.59,
+            "rs1m": 13.05,
+            "rs3m": 49.33,
+            "fromHigh52": -3.19,
+            "fromLow52": 181.0,
+            "avgValue20": 1239738863,
+            "extAtr": 2.57
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "KOTAKBANK",
+          "yahoo": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank",
+          "sector": "Financial Services / Banks",
+          "currency": "INR",
+          "refPrice": 441.0,
+          "refDate": "2026-10-09",
+          "buyLow": 436.05,
+          "buyHigh": 443.45,
+          "target": 461.95,
+          "stop": 427.45,
+          "risk": "Medium",
+          "thesis": "A strong Q2 business update on 6 Oct (net advances +24.7%, deposits +23.2%) that the stock has held all week, with full results not until 24 Oct.",
+          "reasons": [
+            "Kotak's provisional Q2 FY27 update showed standalone net advances up 24.7% year on year to ₹5,77,094 crore and total deposits up 23.2% to ₹6,51,491 crore; the stock rose 3.8% on 6 Oct.",
+            "It kept rising through a rough week for the Nifty, closing at ₹441 on 9 Oct (+1.38%), 2.7% below its 52-week high of ₹453.20.",
+            "It's a leader: up 16.8% in 3 months (24.0 pts ahead of the Nifty 50), above a rising 50-day average (₹409.47); Q2 results are due on 24 Oct, after this window."
+          ],
+          "data": [
+            [
+              "Close (10/09)",
+              "₹441.00"
+            ],
+            [
+              "3-month vs index",
+              "+24.0 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+2.4 ATR"
+            ],
+            [
+              "ATR",
+              "2.23% of price"
+            ]
+          ],
+          "watch": "Banks are sensitive to the RBI's tightening (repo raised to 5.50% on 7 Oct) and to foreign selling; CASA growth (11.3%) lagged loan growth. The market is in a downtrend, so keep size modest. Skip it if it opens well above ₹443.45.",
+          "sources": [
+            [
+              "Moneycontrol (via TradingView) – Bank Nifty rises for 5th day to reclaim 56,000 mark on strong Q2 biz updates from HDFC, Kotak Mahindra Bank",
+              "https://ru.tradingview.com/news/moneycontrol:19e31c63e094b:0-bank-nifty-rises-for-5th-day-to-reclaim-56-000-mark-on-strong-q2-biz-updates-from-hdfc-kotak-mahindra-bank"
+            ],
+            [
+              "PSU Connect – Kotak Mahindra Bank board meeting on Oct 24 for Q2 results",
+              "https://www.psuconnect.in/bank-news/kotak-mahindra-bank-board-meeting-on-oct-24-for-q2-results"
+            ],
+            [
+              "Upstox News – Top gainers and losers, Oct 6: Trent rallies 13%, BSE, Kotak Bank shares jump 4%",
+              "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-oct-6-trent-rallies-13-bse-kotak-bank-shares-jump-4-coal-india-falls-3-check-list/article-201378/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 441.0,
+            "date": "2026-10-09",
+            "researchPrice": 441.0,
+            "researchDate": "2026-10-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹919 cr (min ₹100 cr), price ₹441.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg ₹409.47, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +23.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+27.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.4 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.23% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.23,
+            "sma20": 417.29,
+            "sma50": 409.47,
+            "sma200": 399.95,
+            "rs1m": 9.91,
+            "rs3m": 23.76,
+            "fromHigh52": -2.69,
+            "fromLow52": 27.64,
+            "avgValue20": 9194820663,
+            "extAtr": 2.41
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "NYKAA",
+          "yahoo": "NYKAA.NS",
+          "name": "FSN E-Commerce Ventures (Nykaa)",
+          "sector": "Consumer Services / E-commerce",
+          "currency": "INR",
+          "refPrice": 343.0,
+          "refDate": "2026-10-09",
+          "buyLow": 338.1,
+          "buyHigh": 345.45,
+          "target": 363.9,
+          "stop": 329.5,
+          "risk": "Medium",
+          "thesis": "A strong Q2 update on 5 Oct (GMV growth near 30%, fashion accelerating) that Morgan Stanley said beat its estimates, with the stock now 1.9% from its 52-week high.",
+          "reasons": [
+            "Nykaa's Q2 FY27 update (5 Oct 2026) guided consolidated GMV growth close to 30% and net revenue growth in the late twenties; Morgan Stanley kept Overweight (₹356 target), saying growth tracked ahead of its estimates.",
+            "The stock held its gains through the market's sell-off and closed the week at ₹343 (+3.22% on 9 Oct), 1.9% below its 52-week high of ₹349.55.",
+            "It sits only 0.9 ATR above its 20-day average (₹333.78), above a rising 50-day average, and beats the Nifty by 11.1 pts over 3 months; the festive season (Diwali in early November) supports demand."
+          ],
+          "data": [
+            [
+              "Close (10/09)",
+              "₹343.00"
+            ],
+            [
+              "3-month vs index",
+              "+11.1 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.9 ATR"
+            ],
+            [
+              "ATR",
+              "2.87% of price"
+            ]
+          ],
+          "watch": "The 52-week high near ₹349.55 may act as resistance on the way to the target, and the broad market is in a downtrend. Full Q2 results come in November, after this window. Skip it if it opens well above ₹345.45.",
+          "sources": [
+            [
+              "BusinessToday – Nykaa stock gains 6% post Q2 update, Morgan Stanley shares target price (Oct 5, 2026)",
+              "https://www.businesstoday.in/amp/markets/trending-stocks/story/nykaa-stock-gains-6-post-q2-update-morgan-stanley-shares-target-price-559456-2026-10-05"
+            ],
+            [
+              "Business Standard – Nykaa Q2 update: JM sees 'excellent trends' in BPC & Fashion; stock up 5% (Oct 5, 2026)",
+              "https://www.business-standard.com/markets/news/nykaa-q2-update-jm-sees-excellent-trends-in-bpc-fashion-stock-up-5-126100500310_1.html"
+            ],
+            [
+              "Entrackr – Nykaa expects around 30% GMV growth in Q2 FY27",
+              "https://entrackr.com/news/nykaa-expects-around-30-gmv-growth-in-q2-fy27-12623169"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 343.0,
+            "date": "2026-10-09",
+            "researchPrice": 343.0,
+            "researchDate": "2026-10-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹163 cr (min ₹100 cr), price ₹343.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg ₹333.89, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +10.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+47.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.9 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.87% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.87,
+            "sma20": 333.78,
+            "sma50": 333.89,
+            "sma200": 286.41,
+            "rs1m": 5.31,
+            "rs3m": 10.88,
+            "fromHigh52": -1.87,
+            "fromLow52": 47.84,
+            "avgValue20": 1632782311,
+            "extAtr": 0.94
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "Stocktwits News – What to expect in markets this week: JPM, GS, C bank earnings, CPI report and more (Oct 10, 2026)",
+          "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-oct-10-2026/cZxdPFCRBF5"
+        ],
+        [
+          "Yahoo Finance – Stock Market Today, Oct. 8: Tech stocks slide as Treasury yields and oil prices surge",
+          "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-oct-8-212502041.html"
+        ],
+        [
+          "Business Standard – Stock Market Close: Sensex tanks 1,045 pts, Nifty ends at 22,232 as oil tops $104; VIX jumps 10% (Oct 8, 2026)",
+          "https://www.business-standard.com/amp/markets/news/stock-market-live-october-8-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-repo-rate-hike-ipo-today-126100800108_1.html"
         ]
       ]
     },
@@ -8394,6 +9254,131 @@ window.ARCHIVE["2026-10"] = {
       "^NSEI": {
         "markPrice": 23146.15,
         "returnPct": 0.65
+      }
+    },
+    "2026-10-19-daily": {
+      "TRV": {
+        "status": "Expired",
+        "exitPrice": 385.45001220703125,
+        "exitDate": "2026-10-19",
+        "maxHigh": 389.94000244140625,
+        "minLow": 383.6000061035156,
+        "markPrice": 385.45,
+        "returnPct": -1.05,
+        "periodClose": 385.45,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": -1.05,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "ICICIBANK.NS": {
+        "status": "Expired",
+        "exitPrice": 1381.0,
+        "exitDate": "2026-10-19",
+        "maxHigh": 1411.800048828125,
+        "minLow": 1377.9000244140625,
+        "markPrice": 1381.0,
+        "returnPct": -1.15,
+        "periodClose": 1381.0,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": -1.15,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7690.73,
+        "returnPct": 0.41
+      },
+      "^NSEI": {
+        "markPrice": 22888.95,
+        "returnPct": -1.11
+      }
+    },
+    "2026-10-12-weekly": {
+      "CRWD": {
+        "status": "Stopped out",
+        "exitPrice": 259.16,
+        "exitDate": "2026-10-14",
+        "maxHigh": 268.0799865722656,
+        "minLow": 223.9499969482422,
+        "markPrice": 259.16,
+        "returnPct": -5.77,
+        "periodClose": 228.1,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": -17.07,
+        "targetHit": false,
+        "stopHit": true
+      },
+      "MSFT": {
+        "status": "Expired",
+        "exitPrice": 533.52001953125,
+        "exitDate": "2026-10-19",
+        "maxHigh": 551.1500244140625,
+        "minLow": 524.4299926757812,
+        "markPrice": 533.52,
+        "returnPct": -0.29,
+        "periodClose": 533.52,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": -0.29,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "MPC": {
+        "status": "Target hit",
+        "exitPrice": 488.95,
+        "exitDate": "2026-10-19",
+        "maxHigh": 493.9800109863281,
+        "minLow": 462.4100036621094,
+        "markPrice": 488.95,
+        "returnPct": 7.45,
+        "periodClose": 473.69,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": 4.1,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "KOTAKBANK.NS": {
+        "status": "Expired",
+        "exitPrice": 442.29998779296875,
+        "exitDate": "2026-10-19",
+        "maxHigh": 453.1000061035156,
+        "minLow": 437.20001220703125,
+        "markPrice": 442.3,
+        "returnPct": 0.29,
+        "periodClose": 442.3,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": 0.29,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "NYKAA.NS": {
+        "status": "Expired",
+        "exitPrice": 336.6499938964844,
+        "exitDate": "2026-10-19",
+        "maxHigh": 348.3999938964844,
+        "minLow": 331.5,
+        "markPrice": 336.65,
+        "returnPct": -1.85,
+        "periodClose": 336.65,
+        "periodCloseDate": "2026-10-19",
+        "periodFinal": true,
+        "closeReturnPct": -1.85,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7690.73,
+        "returnPct": -1.55
+      },
+      "^NSEI": {
+        "markPrice": 22888.95,
+        "returnPct": 1.64
       }
     }
   }

@@ -1,0 +1,11 @@
+{
+  "note": "Full-day exchange holidays (weekdays only) used by scripts/auto_picks.py to skip a closed market. NYSE dates follow the NYSE calendar. NSE 2027 dates are not published yet: add them from nseindia.com (Resources > Exchange communication > Holidays) when NSE releases its 2027 circular.",
+  "US": [
+    "2026-12-25",
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31",
+    "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"
+  ],
+  "IN": [
+    "2026-12-25"
+  ]
+}

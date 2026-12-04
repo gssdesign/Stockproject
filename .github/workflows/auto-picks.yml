@@ -1,0 +1,72 @@
+name: Auto picks
+
+# Free fallback that needs no Claude plan. Every weekday morning (IST) it
+# refreshes prices and, if no daily list exists for today (the Claude research
+# routine didn't run), publishes the rule-based Chart-only list
+# (scripts/auto_picks.py, CRITERIA.md section 10). Then it scores picks like the
+# Market data job and redeploys the site.
+on:
+  schedule:
+    # 01:40 UTC = 07:10 IST, after the research routine's 06:15 IST slot.
+    # GitHub's cron can run late, so a second try at 08:10 IST (it's a no-op
+    # if the first one published).
+    - cron: "40 1 * * 1-5"
+    - cron: "40 2 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write   # to start the Publish site workflow
+
+concurrency:
+  group: market-data   # never run alongside the Market data job
+  cancel-in-progress: false
+
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python scripts/market_snapshot.py
+      - id: auto
+        run: python scripts/auto_picks.py
+      - run: python scripts/verify_prices.py
+      - run: python scripts/update_prices.py
+      - run: python scripts/archive.py
+      - run: python scripts/learn.py
+      - name: Commit data
+        env:
+          MESSAGE: ${{ steps.auto.outputs.message }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          cp data/market.js "$RUNNER_TEMP/market.js"
+          for i in 1 2 3 4; do
+            git add data/
+            git diff --cached --quiet && exit 0
+            git commit -q -m "${MESSAGE:-Market data $(date -u +%Y-%m-%dT%H:%MZ)}"
+            git push && exit 0
+            # Someone pushed meanwhile (maybe the research routine with today's
+            # list). Start again from their commit and recompute; auto_picks.py
+            # does nothing if today's list now exists.
+            sleep $((i * 5))
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            cp "$RUNNER_TEMP/market.js" data/market.js
+            MESSAGE=""
+            out=$(python scripts/auto_picks.py) || exit 1
+            echo "$out"
+            case "$out" in *"(Chart-only, automatic)"*) MESSAGE=$(echo "$out" | tail -1);; esac
+            python scripts/verify_prices.py && python scripts/update_prices.py && python scripts/archive.py && python scripts/learn.py
+          done
+          exit 1
+      # Commits made with GITHUB_TOKEN don't trigger other workflows, so start
+      # the site deploy explicitly.
+      - name: Publish site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "$GITHUB_REF_NAME"

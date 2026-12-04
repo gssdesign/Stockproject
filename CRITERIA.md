@@ -197,6 +197,13 @@ and why. Like Plan B, Chart-only results are labelled in Results and excluded fr
 `check_batch.py` enforces the ranking, skips, risk and labels, and fails a daily batch that leaves a
 market without picks unless that market's context has `"closed": true` (an exchange holiday).
 
+**Automatic fallback (added 4 Dec 2026 at the owner's request).** If no daily list exists for
+today by 07:10 IST (the research routine didn't run), the free *Auto picks* GitHub Action
+(`scripts/auto_picks.py`) publishes this Chart-only list itself, marked `"auto": true`. It
+skips stocks with an earnings date today (Yahoo calendar) and the sector cap, uses
+`data/holidays.json` for closed markets, and must pass `check_batch.py`. It can't check NSE
+surveillance or F&O-ban lists, and its context summary says so.
+
 ## References
 - Bernard, V. & Thomas, J. (1989). Post-earnings-announcement drift. *Journal of Accounting Research*, 27.
 - Jegadeesh, N. (1990). Evidence of predictable behavior of security returns. *Journal of Finance*, 45(3).

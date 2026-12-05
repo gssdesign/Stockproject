@@ -5,6 +5,22 @@ window.ARCHIVE_INDEX = {
       "month": "2026-10",
       "batches": [
         {
+          "id": "2026-10-20-daily",
+          "horizon": "daily",
+          "date": "2026-10-20",
+          "expires": "2026-10-20",
+          "markets": {
+            "US": {
+              "n": 1,
+              "priced": 1,
+              "finished": 1,
+              "hits": 0,
+              "sumExpected": 2.8501,
+              "sumCloseRet": 0.0686
+            }
+          }
+        },
+        {
           "id": "2026-10-19-daily",
           "horizon": "daily",
           "date": "2026-10-19",

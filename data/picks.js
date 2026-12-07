@@ -4,6 +4,152 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-07-weekly",
+      "horizon": "weekly",
+      "date": "2026-12-07",
+      "horizonDays": 7,
+      "expires": "2026-12-14",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7297.07,
+          "summary": "Risk-off: the S&P 500 closed at 7,297.07 on 2026-12-04, down 1.5% on the day after the November jobs report and below its 50-day average (7,561). One pick: Amgen, upgraded by Wells Fargo on 2 Dec. The Fed meets 8–9 Dec, and Broadcom and Adobe (9 Dec) and Costco (10 Dec) report inside the window; none of those binary reports is in this list."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25698.9,
+          "summary": "Risk-on: the Nifty 50 closed at 25,698.90 on 2026-12-04, above its rising 50-day (23,914) and 200-day (24,004) averages. One pick: the RBI raised the repo rate 50 bps to 6.00% on 4 Dec and banks rallied; only one bank is included because a second would rely on the same catalyst (CRITERIA §6). No other screen stock had a fresh, dated catalyst."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "AMGN",
+          "yahoo": "AMGN",
+          "name": "Amgen",
+          "sector": "Health Care / Biotechnology",
+          "currency": "USD",
+          "refPrice": 485.35,
+          "refDate": "2026-12-04",
+          "buyLow": 479.05,
+          "buyHigh": 488.5,
+          "target": 512.12,
+          "stop": 468.03,
+          "risk": "Medium",
+          "thesis": "Wells Fargo upgraded Amgen to Overweight on 2 Dec with a $550 target, and the stock has held near its record high since in a falling market.",
+          "reasons": [
+            "Analyst upgrade (2 Dec): Wells Fargo moved Amgen to Overweight from Equal Weight and raised its target to $550 from $460, expecting about 8% yearly revenue growth through 2031 versus roughly 4.5% on the Street.",
+            "The stock rose about 4% on the upgrade to a record high and closed at $485.35 on 4 Dec (+1.6% that day) even as the S&P 500 fell 1.5%, 0.7% below its 52-week high of $488.53.",
+            "Up 16.5 pts vs the S&P 500 over 3 months, above a rising 50-day average ($445.05); low volatility for a biotech (ATR 2.6% of price)."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "$485.35"
+            ],
+            [
+              "3-month vs index",
+              "+16.5 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+1.7 ATR"
+            ],
+            [
+              "ATR",
+              "2.6% of price"
+            ]
+          ],
+          "watch": "The Fed decides on rates on 9 Dec, inside the window, and the US market is in risk-off mode; after a run to a record high, the stock may pause. No earnings inside the window (next report late January). Skip it if it opens outside $479.05–488.50.",
+          "sources": [
+            [
+              "CNBC – Amgen stock upgraded by Wells Fargo, target raised to $550 (2 Dec 2026)",
+              "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html"
+            ],
+            [
+              "Trading Economics – Amgen stock price hits all-time high (2 Dec 2026)",
+              "https://tradingeconomics.com/amgn:us/news/523038"
+            ],
+            [
+              "Yahoo Finance – Amgen (AMGN) quote",
+              "https://finance.yahoo.com/quote/AMGN/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services / Banks",
+          "currency": "INR",
+          "refPrice": 149.1,
+          "refDate": "2026-12-04",
+          "buyLow": 146.85,
+          "buyHigh": 150.2,
+          "target": 158.6,
+          "stop": 142.95,
+          "risk": "Medium",
+          "thesis": "Banks rallied after the RBI's 50 bp rate hike on 4 Dec on hopes of wider lending margins, and PNB, already one of the strongest banks over 3 months, was among the leaders.",
+          "reasons": [
+            "RBI policy (4 Dec): the repo rate rose 50 bps to 6.00% with a 'calibrated tightening' stance; Bank Nifty rose about 1% that day, while NBFCs, realty and autos fell.",
+            "PNB rose 2.3% to ₹149.10 on 4 Dec, recovering its pre-policy dip, and had already raised its one-year MCLR by 10 bps to 9% from 1 Dec, so higher rates can feed into its loan book quickly.",
+            "Up 22.6 pts vs the Nifty 50 over 3 months, above a rising 50-day average (₹128.63), and only 0.9 ATR above its 20-day average."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "₹149.10"
+            ],
+            [
+              "3-month vs index",
+              "+22.6 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.9 ATR"
+            ],
+            [
+              "ATR",
+              "3.0% of price"
+            ]
+          ],
+          "watch": "Higher rates can also raise deposit costs and slow loan growth, and state-run banks can swing on government or bond-market news. No results inside the window (Q3 in late January). Skip it if it opens outside ₹146.85–150.20.",
+          "sources": [
+            [
+              "Business Today – RBI rate hike: 2 reasons why bank stocks jumped, why NBFC, realty, auto shares fell (4 Dec 2026)",
+              "https://www.businesstoday.in/markets/stocks/story/rbi-rate-hike-2-reasons-why-bank-stocks-jumped-why-nbfc-realty-auto-shares-fell-571244-2026-12-04"
+            ],
+            [
+              "Business Today – These bank, housing finance stocks gain despite RBI's 50 bps rate hike (4 Dec 2026)",
+              "https://www.businesstoday.in/markets/stocks/story/these-bank-housing-finance-stocks-gain-despite-rbis-50-bps-rate-hike-heres-why-571261-2026-12-04"
+            ],
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "CNBC – Amgen stock upgraded by Wells Fargo, target raised to $550 (2 Dec 2026)",
+          "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html"
+        ],
+        [
+          "Business Today – RBI rate hike: 2 reasons why bank stocks jumped, why NBFC, realty, auto shares fell (4 Dec 2026)",
+          "https://www.businesstoday.in/markets/stocks/story/rbi-rate-hike-2-reasons-why-bank-stocks-jumped-why-nbfc-realty-auto-shares-fell-571244-2026-12-04"
+        ],
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-04-daily",
       "horizon": "daily",
       "date": "2026-12-04",

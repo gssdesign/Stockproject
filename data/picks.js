@@ -77,7 +77,65 @@ window.PICKS = {
               "Yahoo Finance – Amgen (AMGN) quote",
               "https://finance.yahoo.com/quote/AMGN/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 485.35,
+            "date": "2026-12-04",
+            "researchPrice": 485.35,
+            "researchDate": "2026-12-04",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,270M (min $50M), price $485.35"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $445.05, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +16.5 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+55.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.7 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.6% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.6,
+            "sma20": 463.75,
+            "sma50": 445.05,
+            "sma200": 387.85,
+            "rs1m": 6.53,
+            "rs3m": 16.47,
+            "fromHigh52": -0.65,
+            "fromLow52": 55.37,
+            "avgValue20": 1270092949,
+            "extAtr": 1.71
+          }
         },
         {
           "market": "IN",
@@ -131,7 +189,65 @@ window.PICKS = {
               "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
               "https://finance.yahoo.com/quote/PNB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 149.1,
+            "date": "2026-12-04",
+            "researchPrice": 149.1,
+            "researchDate": "2026-12-04",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹600 cr (min ₹100 cr), price ₹149.1"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg ₹128.63, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +22.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+51.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.9 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.99% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.81 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.99,
+            "sma20": 144.94,
+            "sma50": 128.63,
+            "sma200": 116.14,
+            "rs1m": 15.32,
+            "rs3m": 22.57,
+            "fromHigh52": -4.72,
+            "fromLow52": 51.37,
+            "avgValue20": 6003204968,
+            "extAtr": 0.93
+          }
         }
       ],
       "marketSources": [

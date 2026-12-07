@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-07-daily",
+      "horizon": "daily",
+      "date": "2026-12-07",
+      "horizonDays": 1,
+      "expires": "2026-12-07",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7297.07,
+          "summary": "Risk-off: the S&P 500 closed at 7,297.07 on 2026-12-04 (−1.5%, after the November jobs report), below its 50-day average. This is a Plan B list (max 3 in risk-off): no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). The learned daily US target (1.12 ATR) is in force. The Fed meets 8–9 Dec."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25698.9,
+          "summary": "Risk-on: the Nifty 50 closed at 25,698.90 on 2026-12-04 (+0.2%, after the RBI raised the repo rate 50 bps to 6.00%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "VTRS",
+          "yahoo": "VTRS",
+          "name": "Viatris",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 20.46,
+          "refDate": "2026-12-04",
+          "buyLow": 20.23,
+          "buyHigh": 20.58,
+          "target": 21.05,
+          "stop": 19.97,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a generic-drug maker in a strong 3-month uptrend, resting just above its 20-day average.",
+          "reasons": [
+            "Up 26.7 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $20.46 on 2026-12-04, 0.4 ATR above its 20-day average ($20.20).",
+            "Rose 3.0% on 4 Dec while the S&P 500 fell 1.5% to 7,297.07 after the jobs report; health care has led the market since mid-October."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "$20.46"
+            ],
+            [
+              "3-month vs index",
+              "+26.7 pts"
+            ],
+            [
+              "20-day avg",
+              "$20.20"
+            ],
+            [
+              "04/12 move",
+              "+3.0%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed meets 8–9 Dec, so the market may stay cautious.",
+          "sources": [
+            [
+              "Yahoo Finance – Viatris (VTRS) quote",
+              "https://finance.yahoo.com/quote/VTRS/"
+            ],
+            [
+              "Viatris – Investor relations",
+              "https://investor.viatris.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "LLY",
+          "yahoo": "LLY",
+          "name": "Lilly (Eli)",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 1424.07,
+          "refDate": "2026-12-04",
+          "buyLow": 1407.3,
+          "buyHigh": 1432.46,
+          "target": 1467.04,
+          "stop": 1388.43,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a large-cap drug leader near its 20-day average.",
+          "reasons": [
+            "Up 29.4 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $1,424.07 on 2026-12-04, 0.6 ATR above its 20-day average ($1,399.41).",
+            "Rose 2.4% on 4 Dec while the S&P 500 fell 1.5% to 7,297.07 after the jobs report; Wells Fargo upgraded it to Overweight on 2 Dec alongside Amgen, but that is now too old to count as a daily catalyst."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "$1,424.07"
+            ],
+            [
+              "3-month vs index",
+              "+29.4 pts"
+            ],
+            [
+              "20-day avg",
+              "$1,399.41"
+            ],
+            [
+              "04/12 move",
+              "+2.4%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed meets 8–9 Dec, so the market may stay cautious.",
+          "sources": [
+            [
+              "Yahoo Finance – Eli Lilly (LLY) quote",
+              "https://finance.yahoo.com/quote/LLY/"
+            ],
+            [
+              "Eli Lilly – Investor relations",
+              "https://investor.lilly.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "MAR",
+          "yahoo": "MAR",
+          "name": "Marriott International",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 423.03,
+          "refDate": "2026-12-04",
+          "buyLow": 419.63,
+          "buyHigh": 424.73,
+          "target": 431.75,
+          "stop": 415.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a hotel leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 31.2 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $423.03 on 2026-12-04, 0.2 ATR above its 20-day average ($421.27).",
+            "Fell 0.2% on 4 Dec while the S&P 500 fell 1.5% to 7,297.07 after the jobs report; year-end travel demand is a seasonal tailwind."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "$423.03"
+            ],
+            [
+              "3-month vs index",
+              "+31.2 pts"
+            ],
+            [
+              "20-day avg",
+              "$421.27"
+            ],
+            [
+              "04/12 move",
+              "-0.2%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed meets 8–9 Dec, so the market may stay cautious.",
+          "sources": [
+            [
+              "Yahoo Finance – Marriott International (MAR) quote",
+              "https://finance.yahoo.com/quote/MAR/"
+            ],
+            [
+              "Marriott International – Investor relations",
+              "https://marriott.gcs-web.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 149.1,
+          "refDate": "2026-12-04",
+          "buyLow": 147.3,
+          "buyHigh": 150.0,
+          "target": 154.25,
+          "stop": 145.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 23 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹149.10 on 2026-12-04, above a rising 50-day average (₹128.63).",
+            "Relative strength: +22.6 pts vs the Nifty 50 over 3 months and +15.3 pts over 1 month.",
+            "Position: 0.9 ATR above its 20-day average (₹144.94), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "₹149.10"
+            ],
+            [
+              "3-month vs index",
+              "+22.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+15.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.9 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MEESHO",
+          "yahoo": "MEESHO.NS",
+          "name": "Meesho Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 268.7,
+          "refDate": "2026-12-04",
+          "buyLow": 264.45,
+          "buyHigh": 270.8,
+          "target": 280.9,
+          "stop": 259.65,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 24 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹268.70 on 2026-12-04, above a rising 50-day average (₹237.37).",
+            "Relative strength: +24.1 pts vs the Nifty 50 over 3 months and +12.6 pts over 1 month.",
+            "Position: 1.4 ATR above its 20-day average (₹253.69), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "₹268.70"
+            ],
+            [
+              "3-month vs index",
+              "+24.1 pts"
+            ],
+            [
+              "1-month vs index",
+              "+12.6 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
+              "https://finance.yahoo.com/quote/MEESHO.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MOTILALOFS",
+          "yahoo": "MOTILALOFS.NS",
+          "name": "Motilal Oswal Financial Services",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1240.7,
+          "refDate": "2026-12-04",
+          "buyLow": 1223.6,
+          "buyHigh": 1249.25,
+          "target": 1289.95,
+          "stop": 1204.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 15 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹1,240.70 on 2026-12-04, above a rising 50-day average (₹1,087.22).",
+            "Relative strength: +15.3 pts vs the Nifty 50 over 3 months and +14.9 pts over 1 month.",
+            "Position: 0.8 ATR above its 20-day average (₹1,204.70), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/04)",
+              "₹1,240.70"
+            ],
+            [
+              "3-month vs index",
+              "+15.3 pts"
+            ],
+            [
+              "1-month vs index",
+              "+14.9 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.8 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Motilal Oswal Financial Services (MOTILALOFS.NS) quote",
+              "https://finance.yahoo.com/quote/MOTILALOFS.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-07-weekly",
       "horizon": "weekly",
       "date": "2026-12-07",

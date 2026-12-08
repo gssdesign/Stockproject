@@ -414,7 +414,65 @@ window.PICKS = {
               "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
               "https://finance.yahoo.com/quote/PNB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 151.8,
+            "date": "2026-12-07",
+            "researchPrice": 151.8,
+            "researchDate": "2026-12-07",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹600 cr (min ₹100 cr), price ₹151.8"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹146.23"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +15.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+54.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.88% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.68 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.88,
+            "sma20": 146.23,
+            "sma50": 129.32,
+            "sma200": 116.29,
+            "rs1m": 15.82,
+            "rs3m": 21.35,
+            "fromHigh52": -3.0,
+            "fromLow52": 54.11,
+            "avgValue20": 5997188682,
+            "extAtr": 1.28
+          }
         },
         {
           "market": "IN",
@@ -462,7 +520,65 @@ window.PICKS = {
               "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
               "https://finance.yahoo.com/quote/MEESHO.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 268.65,
+            "date": "2026-12-07",
+            "researchPrice": 268.65,
+            "researchDate": "2026-12-07",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹810 cr (min ₹100 cr), price ₹268.65"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹255.45"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.5 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+114.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.94% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.94,
+            "sma20": 255.45,
+            "sma50": 237.94,
+            "sma200": 194.47,
+            "rs1m": 11.46,
+            "rs3m": 18.57,
+            "fromHigh52": -2.57,
+            "fromLow52": 113.96,
+            "avgValue20": 8096914579,
+            "extAtr": 1.25
+          }
         },
         {
           "market": "IN",
@@ -510,7 +626,65 @@ window.PICKS = {
               "Yahoo Finance – Bank of Maharashtra (MAHABANK.NS) quote",
               "https://finance.yahoo.com/quote/MAHABANK.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 98.9,
+            "date": "2026-12-07",
+            "researchPrice": 98.9,
+            "researchDate": "2026-12-07",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹219 cr (min ₹100 cr), price ₹98.9"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹95.53"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +16.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+78.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.16% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.69 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.16,
+            "sma20": 95.53,
+            "sma50": 86.79,
+            "sma200": 80.25,
+            "rs1m": 16.05,
+            "rs3m": 11.63,
+            "fromHigh52": -2.48,
+            "fromLow52": 78.17,
+            "avgValue20": 2191944493,
+            "extAtr": 1.08
+          }
         }
       ],
       "marketSources": [

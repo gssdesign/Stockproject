@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-08-daily",
+      "horizon": "daily",
+      "date": "2026-12-08",
+      "horizonDays": 1,
+      "expires": "2026-12-08",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7222.54,
+          "summary": "Risk-off: the S&P 500 closed at 7,222.54 on 2026-12-07 (−1.0%), below its 50-day (7,551) and now its 200-day (7,369) averages. This is a Plan B list (max 3 in risk-off): no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). Biogen ranks first on the chart score after its 3 Dec lupus-trial jump, but that news is 5 days old and it is 2.9 ATR above its 20-day average, too stretched for Plan B. The learned daily US target (1.12 ATR) is in force. The Fed meets 8–9 Dec."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25921.2,
+          "summary": "Risk-on: the Nifty 50 closed at 25,921.20 on 2026-12-07 (+0.9%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "IDXX",
+          "yahoo": "IDXX",
+          "name": "Idexx Laboratories",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 718.38,
+          "refDate": "2026-12-07",
+          "buyLow": 710.24,
+          "buyHigh": 722.45,
+          "target": 739.25,
+          "stop": 701.07,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a pet-diagnostics leader holding its November gains, sitting within 1 ATR of its 20-day average.",
+          "reasons": [
+            "Up 44.0 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $718.38 on 2026-12-07, 0.7 ATR above its 20-day average ($704.13).",
+            "Fell 0.4% on 7 Dec while the S&P 500 fell 1.0% to 7,222.54; it remains one of the strongest S&P 500 stocks on 3-month relative strength."
+          ],
+          "data": [
+            [
+              "Close (12/07)",
+              "$718.38"
+            ],
+            [
+              "3-month vs index",
+              "+44.0 pts"
+            ],
+            [
+              "20-day avg",
+              "$704.13"
+            ],
+            [
+              "07/12 move",
+              "-0.4%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed meets today and tomorrow (8–9 Dec), so the market may stay cautious.",
+          "sources": [
+            [
+              "Yahoo Finance – Idexx Laboratories (IDXX) quote",
+              "https://finance.yahoo.com/quote/IDXX/"
+            ],
+            [
+              "IDEXX Laboratories – Investor relations",
+              "https://ir.idexx.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "VLTO",
+          "yahoo": "VLTO",
+          "name": "Veralto",
+          "sector": "Industrials",
+          "currency": "USD",
+          "refPrice": 119.25,
+          "refDate": "2026-12-07",
+          "buyLow": 118.29,
+          "buyHigh": 119.73,
+          "target": 121.72,
+          "stop": 117.2,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a water-quality leader resting just above its 20-day average.",
+          "reasons": [
+            "Up 30.7 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $119.25 on 2026-12-07, 0.2 ATR above its 20-day average ($118.64).",
+            "Fell 0.9% on 7 Dec while the S&P 500 fell 1.0% to 7,222.54; it has held near its 52-week high through the market's pullback."
+          ],
+          "data": [
+            [
+              "Close (12/07)",
+              "$119.25"
+            ],
+            [
+              "3-month vs index",
+              "+30.7 pts"
+            ],
+            [
+              "20-day avg",
+              "$118.64"
+            ],
+            [
+              "07/12 move",
+              "-0.9%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed meets today and tomorrow (8–9 Dec), so the market may stay cautious.",
+          "sources": [
+            [
+              "Yahoo Finance – Veralto (VLTO) quote",
+              "https://finance.yahoo.com/quote/VLTO/"
+            ],
+            [
+              "Veralto – Investor relations",
+              "https://investors.veralto.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "TSN",
+          "yahoo": "TSN",
+          "name": "Tyson Foods",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 64.0,
+          "refDate": "2026-12-07",
+          "buyLow": 63.34,
+          "buyHigh": 64.33,
+          "target": 65.69,
+          "stop": 62.6,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a food-producer leader near its 20-day average after a target hit on 4 Dec.",
+          "reasons": [
+            "Up 28.3 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $64.00 on 2026-12-07, 0.9 ATR above its 20-day average ($62.48).",
+            "Rose 0.8% on 7 Dec while the S&P 500 fell 1.0% to 7,222.54; defensive staples have held up as the index slid."
+          ],
+          "data": [
+            [
+              "Close (12/07)",
+              "$64.00"
+            ],
+            [
+              "3-month vs index",
+              "+28.3 pts"
+            ],
+            [
+              "20-day avg",
+              "$62.48"
+            ],
+            [
+              "07/12 move",
+              "+0.8%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed meets today and tomorrow (8–9 Dec), so the market may stay cautious.",
+          "sources": [
+            [
+              "Yahoo Finance – Tyson Foods (TSN) quote",
+              "https://finance.yahoo.com/quote/TSN/"
+            ],
+            [
+              "Tyson Foods – Investor relations",
+              "https://ir.tyson.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 151.8,
+          "refDate": "2026-12-07",
+          "buyLow": 150.05,
+          "buyHigh": 152.65,
+          "target": 156.8,
+          "stop": 148.1,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 21 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹151.80 on 2026-12-07, above a rising 50-day average (₹129.32).",
+            "Relative strength: +21.4 pts vs the Nifty 50 over 3 months and +15.8 pts over 1 month.",
+            "Position: 1.3 ATR above its 20-day average (₹146.23), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/07)",
+              "₹151.80"
+            ],
+            [
+              "3-month vs index",
+              "+21.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+15.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MEESHO",
+          "yahoo": "MEESHO.NS",
+          "name": "Meesho Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 268.65,
+          "refDate": "2026-12-07",
+          "buyLow": 264.4,
+          "buyHigh": 270.75,
+          "target": 280.8,
+          "stop": 259.65,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 19 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹268.65 on 2026-12-07, above a rising 50-day average (₹237.94).",
+            "Relative strength: +18.6 pts vs the Nifty 50 over 3 months and +11.5 pts over 1 month.",
+            "Position: 1.2 ATR above its 20-day average (₹255.45), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/07)",
+              "₹268.65"
+            ],
+            [
+              "3-month vs index",
+              "+18.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+11.5 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
+              "https://finance.yahoo.com/quote/MEESHO.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MAHABANK",
+          "yahoo": "MAHABANK.NS",
+          "name": "Bank of Maharashtra",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 98.9,
+          "refDate": "2026-12-07",
+          "buyLow": 97.65,
+          "buyHigh": 99.5,
+          "target": 102.5,
+          "stop": 96.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 12 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹98.90 on 2026-12-07, above a rising 50-day average (₹86.79).",
+            "Relative strength: +11.6 pts vs the Nifty 50 over 3 months and +16.1 pts over 1 month.",
+            "Position: 1.1 ATR above its 20-day average (₹95.53), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/07)",
+              "₹98.90"
+            ],
+            [
+              "3-month vs index",
+              "+11.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+16.1 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.1 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Bank of Maharashtra (MAHABANK.NS) quote",
+              "https://finance.yahoo.com/quote/MAHABANK.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-07-daily",
       "horizon": "daily",
       "date": "2026-12-07",

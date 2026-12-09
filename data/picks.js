@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-09-daily",
+      "horizon": "daily",
+      "date": "2026-12-09",
+      "horizonDays": 1,
+      "expires": "2026-12-09",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7257.08,
+          "summary": "Risk-off: the S&P 500 closed at 7,257.08 on 2026-12-08 (+0.5%), below its 50-day (7,542) and 200-day (7,371) averages. This is a Plan B list (max 3 in risk-off): no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). SharkNinja tops the chart score, but its last news (a 1 Dec product launch) is too old for a daily pick and it is 2.2 ATR above its 20-day average, too stretched for Plan B. The learned daily US target (1.12 ATR) is in force. The Fed announces its rate decision at 2 p.m. ET today."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25935.35,
+          "summary": "Risk-on: the Nifty 50 closed at 25,935.35 on 2026-12-08 (+0.1%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "PTC",
+          "yahoo": "PTC",
+          "name": "PTC Inc.",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 196.9,
+          "refDate": "2026-12-08",
+          "buyLow": 196.43,
+          "buyHigh": 197.13,
+          "target": 199.74,
+          "stop": 194.82,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a design-software leader holding close to its 20-day average.",
+          "reasons": [
+            "Up 57.7 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $196.90 on 2026-12-08, 0.6 ATR above its 20-day average ($196.21).",
+            "Rose 0.4% on 8 Dec as the S&P 500 rose 0.5% to 7,257.08; it is up more than 57 pts on the S&P 500 over 3 months."
+          ],
+          "data": [
+            [
+              "Close (12/08)",
+              "$196.90"
+            ],
+            [
+              "3-month vs index",
+              "+57.7 pts"
+            ],
+            [
+              "20-day avg",
+              "$196.21"
+            ],
+            [
+              "08/12 move",
+              "+0.4%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed announces its rate decision today (9 Dec, 2 p.m. ET), mid-session, which can move the whole market. Its buy zone is very narrow.",
+          "sources": [
+            [
+              "Yahoo Finance – PTC Inc. (PTC) quote",
+              "https://finance.yahoo.com/quote/PTC/"
+            ],
+            [
+              "PTC – Investor relations",
+              "https://investor.ptc.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "MTD",
+          "yahoo": "MTD",
+          "name": "Mettler Toledo",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 1718.87,
+          "refDate": "2026-12-08",
+          "buyLow": 1702.48,
+          "buyHigh": 1727.07,
+          "target": 1760.88,
+          "stop": 1684.03,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a lab-instruments leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 38.2 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $1,718.87 on 2026-12-08, 0.2 ATR above its 20-day average ($1,710.46).",
+            "Rose 0.9% on 8 Dec as the S&P 500 rose 0.5% to 7,257.08; life-science tools have been among the market's leaders since October."
+          ],
+          "data": [
+            [
+              "Close (12/08)",
+              "$1,718.87"
+            ],
+            [
+              "3-month vs index",
+              "+38.2 pts"
+            ],
+            [
+              "20-day avg",
+              "$1,710.46"
+            ],
+            [
+              "08/12 move",
+              "+0.9%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed announces its rate decision today (9 Dec, 2 p.m. ET), mid-session, which can move the whole market.",
+          "sources": [
+            [
+              "Yahoo Finance – Mettler Toledo (MTD) quote",
+              "https://finance.yahoo.com/quote/MTD/"
+            ],
+            [
+              "Mettler-Toledo – Investor relations",
+              "https://investor.mt.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "DD",
+          "yahoo": "DD",
+          "name": "DuPont",
+          "sector": "Industrials",
+          "currency": "USD",
+          "refPrice": 155.98,
+          "refDate": "2026-12-08",
+          "buyLow": 154.32,
+          "buyHigh": 156.81,
+          "target": 160.22,
+          "stop": 152.46,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a materials leader resting just above its 20-day average.",
+          "reasons": [
+            "Up 26.9 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $155.98 on 2026-12-08, 0.5 ATR above its 20-day average ($154.13).",
+            "Fell 0.9% on 8 Dec while the S&P 500 rose 0.5% to 7,257.08; it has held its 3-month gains through the market's pullback."
+          ],
+          "data": [
+            [
+              "Close (12/08)",
+              "$155.98"
+            ],
+            [
+              "3-month vs index",
+              "+26.9 pts"
+            ],
+            [
+              "20-day avg",
+              "$154.13"
+            ],
+            [
+              "08/12 move",
+              "-0.9%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. The Fed announces its rate decision today (9 Dec, 2 p.m. ET), mid-session, which can move the whole market.",
+          "sources": [
+            [
+              "Yahoo Finance – DuPont (DD) quote",
+              "https://finance.yahoo.com/quote/DD/"
+            ],
+            [
+              "DuPont – Investor relations",
+              "https://www.investors.dupont.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 12705.0,
+          "refDate": "2026-12-08",
+          "buyLow": 12578.9,
+          "buyHigh": 12768.05,
+          "target": 13067.6,
+          "stop": 12437.0,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 29 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹12,705.00 on 2026-12-08, above a rising 50-day average (₹10,391.87).",
+            "Relative strength: +28.7 pts vs the Nifty 50 over 3 months and +19.6 pts over 1 month.",
+            "Position: 3.0 ATR above its 20-day average (₹11,772.60), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/08)",
+              "₹12,705.00"
+            ],
+            [
+              "3-month vs index",
+              "+28.7 pts"
+            ],
+            [
+              "1-month vs index",
+              "+19.6 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+3.0 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 150.1,
+          "refDate": "2026-12-08",
+          "buyLow": 148.35,
+          "buyHigh": 151.0,
+          "target": 155.15,
+          "stop": 146.35,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 20 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹150.10 on 2026-12-08, above a rising 50-day average (₹129.96).",
+            "Relative strength: +20.4 pts vs the Nifty 50 over 3 months and +13.3 pts over 1 month.",
+            "Position: 0.6 ATR above its 20-day average (₹147.41), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/08)",
+              "₹150.10"
+            ],
+            [
+              "3-month vs index",
+              "+20.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+13.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.6 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MEESHO",
+          "yahoo": "MEESHO.NS",
+          "name": "Meesho Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 274.75,
+          "refDate": "2026-12-08",
+          "buyLow": 270.55,
+          "buyHigh": 276.85,
+          "target": 286.8,
+          "stop": 265.85,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 22 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹274.75 on 2026-12-08, above a rising 50-day average (₹238.70).",
+            "Relative strength: +22.4 pts vs the Nifty 50 over 3 months and +11.9 pts over 1 month.",
+            "Position: 1.6 ATR above its 20-day average (₹257.51), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/08)",
+              "₹274.75"
+            ],
+            [
+              "3-month vs index",
+              "+22.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+11.9 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.6 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Meesho Ltd. (MEESHO.NS) quote",
+              "https://finance.yahoo.com/quote/MEESHO.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-08-daily",
       "horizon": "daily",
       "date": "2026-12-08",

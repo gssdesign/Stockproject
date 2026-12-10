@@ -414,7 +414,65 @@ window.PICKS = {
               "Yahoo Finance – Laurus Labs Ltd. (LAURUSLABS.NS) quote",
               "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 2715.5,
+            "date": "2026-12-09",
+            "researchPrice": 2715.5,
+            "researchDate": "2026-12-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹669 cr (min ₹100 cr), price ₹2,715.5"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹2480.05"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +12.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+195.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.8 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.11% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.11,
+            "sma20": 2480.05,
+            "sma50": 2262.71,
+            "sma200": 1636.43,
+            "rs1m": 12.32,
+            "rs3m": 38.94,
+            "fromHigh52": -2.2,
+            "fromLow52": 195.82,
+            "avgValue20": 6687292698,
+            "extAtr": 2.79
+          }
         },
         {
           "market": "IN",
@@ -462,7 +520,65 @@ window.PICKS = {
               "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
               "https://finance.yahoo.com/quote/PNB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 153.52,
+            "date": "2026-12-09",
+            "researchPrice": 153.52,
+            "researchDate": "2026-12-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹595 cr (min ₹100 cr), price ₹153.52"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹148.47"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +17.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+55.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.85% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.85,
+            "sma20": 148.47,
+            "sma50": 130.69,
+            "sma200": 116.61,
+            "rs1m": 17.58,
+            "rs3m": 22.57,
+            "fromHigh52": -1.9,
+            "fromLow52": 55.86,
+            "avgValue20": 5949643526,
+            "extAtr": 1.15
+          }
         },
         {
           "market": "IN",
@@ -510,7 +626,65 @@ window.PICKS = {
               "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
               "https://finance.yahoo.com/quote/DIVISLAB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 12628.0,
+            "date": "2026-12-09",
+            "researchPrice": 12628.0,
+            "researchDate": "2026-12-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹849 cr (min ₹100 cr), price ₹12,628.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹11825.73"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +18.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+123.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.44% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.44,
+            "sma20": 11825.73,
+            "sma50": 10452.39,
+            "sma200": 8000.48,
+            "rs1m": 18.63,
+            "rs3m": 30.13,
+            "fromHigh52": -2.79,
+            "fromLow52": 123.6,
+            "avgValue20": 8491438649,
+            "extAtr": 2.6
+          }
         }
       ],
       "marketSources": [

@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-10-daily",
+      "horizon": "daily",
+      "date": "2026-12-10",
+      "horizonDays": 1,
+      "expires": "2026-12-10",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7258.07,
+          "summary": "Risk-off: the S&P 500 closed at 7,258.07 on 2026-12-09 (flat on the Fed decision day), below its 50-day (7,534) and 200-day (7,373) averages. This is a Plan B list (max 3 in risk-off): no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). SharkNinja again tops the chart score but has no news within 3 days and is 1.4 ATR above its 20-day average, beyond the Plan B entry limit. The learned daily US target (1.12 ATR) is in force. Costco reports after today's close."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25963.35,
+          "summary": "Risk-on: the Nifty 50 closed at 25,963.35 on 2026-12-09 (+0.1%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "MAR",
+          "yahoo": "MAR",
+          "name": "Marriott International",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 426.33,
+          "refDate": "2026-12-09",
+          "buyLow": 422.89,
+          "buyHigh": 428.05,
+          "target": 435.14,
+          "stop": 419.03,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a hotel leader sitting just above its 20-day average.",
+          "reasons": [
+            "Up 34.0 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $426.33 on 2026-12-09, 0.5 ATR above its 20-day average ($422.39).",
+            "Fell 1.3% on 9 Dec while the S&P 500 finished flat at 7,258.07 on Fed day; year-end travel demand is a seasonal tailwind."
+          ],
+          "data": [
+            [
+              "Close (12/09)",
+              "$426.33"
+            ],
+            [
+              "3-month vs index",
+              "+34.0 pts"
+            ],
+            [
+              "20-day avg",
+              "$422.39"
+            ],
+            [
+              "09/12 move",
+              "-1.3%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Broadcom and Adobe reported after yesterday's close and Costco reports after today's, which can sway the wider market.",
+          "sources": [
+            [
+              "Yahoo Finance – Marriott International (MAR) quote",
+              "https://finance.yahoo.com/quote/MAR/"
+            ],
+            [
+              "Marriott International – Investor relations",
+              "https://marriott.gcs-web.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "DLTR",
+          "yahoo": "DLTR",
+          "name": "Dollar Tree",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 145.84,
+          "refDate": "2026-12-09",
+          "buyLow": 143.54,
+          "buyHigh": 146.99,
+          "target": 151.73,
+          "stop": 140.96,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a discount-retail leader sitting right on its 20-day average after reporting its quarter in early December.",
+          "reasons": [
+            "Up 27.3 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $145.84 on 2026-12-09, 0.1 ATR above its 20-day average ($145.03).",
+            "Fell 2.7% on 9 Dec while the S&P 500 finished flat at 7,258.07 on Fed day; discount retailers tend to hold up when shoppers trade down."
+          ],
+          "data": [
+            [
+              "Close (12/09)",
+              "$145.84"
+            ],
+            [
+              "3-month vs index",
+              "+27.3 pts"
+            ],
+            [
+              "20-day avg",
+              "$145.03"
+            ],
+            [
+              "09/12 move",
+              "-2.7%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Broadcom and Adobe reported after yesterday's close and Costco reports after today's, which can sway the wider market.",
+          "sources": [
+            [
+              "Yahoo Finance – Dollar Tree (DLTR) quote",
+              "https://finance.yahoo.com/quote/DLTR/"
+            ],
+            [
+              "Dollar Tree – Investor relations",
+              "https://corporate.dollartree.com/investors"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "ROP",
+          "yahoo": "ROP",
+          "name": "Roper Technologies",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 483.73,
+          "refDate": "2026-12-09",
+          "buyLow": 478.79,
+          "buyHigh": 486.2,
+          "target": 496.39,
+          "stop": 473.23,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a vertical-software leader resting just above its 20-day average.",
+          "reasons": [
+            "Up 28.9 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $483.73 on 2026-12-09, 0.4 ATR above its 20-day average ($478.92).",
+            "Fell 0.6% on 9 Dec while the S&P 500 finished flat at 7,258.07 on Fed day; it has outpaced the S&P 500 by about 29 pts over 3 months."
+          ],
+          "data": [
+            [
+              "Close (12/09)",
+              "$483.73"
+            ],
+            [
+              "3-month vs index",
+              "+28.9 pts"
+            ],
+            [
+              "20-day avg",
+              "$478.92"
+            ],
+            [
+              "09/12 move",
+              "-0.6%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Broadcom and Adobe reported after yesterday's close and Costco reports after today's, which can sway the wider market.",
+          "sources": [
+            [
+              "Yahoo Finance – Roper Technologies (ROP) quote",
+              "https://finance.yahoo.com/quote/ROP/"
+            ],
+            [
+              "Roper Technologies – Investor relations",
+              "https://ir.ropertech.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "LAURUSLABS",
+          "yahoo": "LAURUSLABS.NS",
+          "name": "Laurus Labs Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 2715.5,
+          "refDate": "2026-12-09",
+          "buyLow": 2681.75,
+          "buyHigh": 2732.35,
+          "target": 2812.5,
+          "stop": 2643.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 39 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹2,715.50 on 2026-12-09, above a rising 50-day average (₹2,262.71).",
+            "Relative strength: +38.9 pts vs the Nifty 50 over 3 months and +12.3 pts over 1 month.",
+            "Position: 2.8 ATR above its 20-day average (₹2,480.05), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/09)",
+              "₹2,715.50"
+            ],
+            [
+              "3-month vs index",
+              "+38.9 pts"
+            ],
+            [
+              "1-month vs index",
+              "+12.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.8 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Laurus Labs Ltd. (LAURUSLABS.NS) quote",
+              "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 153.52,
+          "refDate": "2026-12-09",
+          "buyLow": 151.75,
+          "buyHigh": 154.4,
+          "target": 158.55,
+          "stop": 149.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 23 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹153.52 on 2026-12-09, above a rising 50-day average (₹130.69).",
+            "Relative strength: +22.6 pts vs the Nifty 50 over 3 months and +17.6 pts over 1 month.",
+            "Position: 1.1 ATR above its 20-day average (₹148.47), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/09)",
+              "₹153.52"
+            ],
+            [
+              "3-month vs index",
+              "+22.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+17.6 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.1 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 12628.0,
+          "refDate": "2026-12-09",
+          "buyLow": 12504.65,
+          "buyHigh": 12689.65,
+          "target": 12982.6,
+          "stop": 12365.9,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 30 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹12,628.00 on 2026-12-09, above a rising 50-day average (₹10,452.39).",
+            "Relative strength: +30.1 pts vs the Nifty 50 over 3 months and +18.6 pts over 1 month.",
+            "Position: 2.6 ATR above its 20-day average (₹11,825.73), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/09)",
+              "₹12,628.00"
+            ],
+            [
+              "3-month vs index",
+              "+30.1 pts"
+            ],
+            [
+              "1-month vs index",
+              "+18.6 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.6 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-09-daily",
       "horizon": "daily",
       "date": "2026-12-09",

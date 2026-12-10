@@ -80,7 +80,65 @@ window.PICKS = {
               "Yahoo Finance – S&P 500 (^GSPC) quote",
               "https://finance.yahoo.com/quote/%5EGSPC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 426.33,
+            "date": "2026-12-09",
+            "researchPrice": 426.33,
+            "researchDate": "2026-12-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $609M (min $50M), price $426.33"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $422.39"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+51.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.5 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.02% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.02,
+            "sma20": 422.39,
+            "sma50": 401.97,
+            "sma200": 368.03,
+            "rs1m": 6.07,
+            "rs3m": 33.95,
+            "fromHigh52": -2.1,
+            "fromLow52": 51.16,
+            "avgValue20": 609244711,
+            "extAtr": 0.46
+          }
         },
         {
           "market": "US",
@@ -136,7 +194,65 @@ window.PICKS = {
               "Yahoo Finance – S&P 500 (^GSPC) quote",
               "https://finance.yahoo.com/quote/%5EGSPC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 145.84,
+            "date": "2026-12-09",
+            "researchPrice": 145.84,
+            "researchDate": "2026-12-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $360M (min $50M), price $145.84"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $145.03"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +10.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+69.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.94% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.94,
+            "sma20": 145.03,
+            "sma50": 133.33,
+            "sma200": 118.93,
+            "rs1m": 10.14,
+            "rs3m": 27.3,
+            "fromHigh52": -7.1,
+            "fromLow52": 69.82,
+            "avgValue20": 360210417,
+            "extAtr": 0.14
+          }
         },
         {
           "market": "US",
@@ -192,7 +308,65 @@ window.PICKS = {
               "Yahoo Finance – S&P 500 (^GSPC) quote",
               "https://finance.yahoo.com/quote/%5EGSPC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 483.73,
+            "date": "2026-12-09",
+            "researchPrice": 483.73,
+            "researchDate": "2026-12-09",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $335M (min $50M), price $483.73"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $478.92"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+58.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.4 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.55% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.55,
+            "sma20": 478.92,
+            "sma50": 439.53,
+            "sma200": 380.64,
+            "rs1m": 6.43,
+            "rs3m": 28.88,
+            "fromHigh52": -4.63,
+            "fromLow52": 58.1,
+            "avgValue20": 335016339,
+            "extAtr": 0.39
+          }
         },
         {
           "market": "IN",

@@ -4,6 +4,498 @@ window.ARCHIVE = window.ARCHIVE || {};
 window.ARCHIVE["2026-10"] = {
   "batches": [
     {
+      "id": "2026-10-26-daily",
+      "horizon": "daily",
+      "date": "2026-10-26",
+      "horizonDays": 1,
+      "expires": "2026-10-26",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7623.68,
+          "summary": "Neutral: the S&P 500 closed at 7,623.68 on 2026-10-23 (−0.52%), with WTI crude near $117. This is a Plan B list: no screen stock had a fresh catalyst within three days that passed every check (Crown Castle and CrowdStrike jumped but are too stretched or too volatile, and American Tower's SpaceX news is four days old and it reports on 27 Oct), so three strong leaders near their 20-day averages are listed instead. Stocks reporting before or during today's session (Verizon, Cadence, Electronic Arts and others) are excluded. Learned rule in force: US daily target 1.12 ATR."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22600.0,
+          "summary": "Risk-off: the Nifty 50 closed at 22,600.00 on 2026-10-23 (−0.39%), below its 50- and 200-day averages. One standard pick, Kotak Mahindra Bank, whose Saturday Q2 results get their first trading session today; IDFC First and AU Small Finance Bank also reported but fail the daily checks, and Infosys cut its guidance, so the list isn't padded."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "TMO",
+          "yahoo": "TMO",
+          "name": "Thermo Fisher Scientific",
+          "sector": "Health Care / Life Science Tools",
+          "currency": "USD",
+          "refPrice": 673.82,
+          "refDate": "2026-10-23",
+          "buyLow": 665.6,
+          "buyHigh": 677.93,
+          "target": 694.89,
+          "stop": 656.35,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "older-catalyst",
+          "thesis": "Plan B (catalyst from 4–5 days ago): Thermo Fisher beat Q3 estimates on 21 Oct and Stifel and Barclays lifted targets to $775 on 22 Oct, yet the stock has pulled back to its 20-day average.",
+          "reasons": [
+            "Q3 2026 (21 Oct): EPS of $6.68 topped the $6.40 consensus; on 22 Oct Stifel raised its target to $775 from $650 (Buy) and Barclays to $775 from $750 (Overweight).",
+            "After swinging on results day, the stock closed at $673.82 on 23 Oct, just 0.1 ATR above its 20-day average ($672.10) and above a rising 50-day average ($644.96).",
+            "It's a 3-month leader, up 20.4% (17.6 pts ahead of the S&P 500), 4.5% below its 52-week high."
+          ],
+          "data": [
+            [
+              "Close (10/23)",
+              "$673.82"
+            ],
+            [
+              "3-month vs index",
+              "+17.6 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.1 ATR"
+            ],
+            [
+              "ATR",
+              "3.05% of price"
+            ]
+          ],
+          "watch": "Plan B: the catalyst is four to five days old and the stock hasn't followed through yet; it hit its stop as a weekly pick on 21 Oct. Skip it if it opens outside $665.60–677.93.",
+          "sources": [
+            [
+              "MarketBeat – Thermo Fisher Scientific (NYSE:TMO) price target raised to $775.00 (Oct 22, 2026)",
+              "https://www.marketbeat.com/instant-alerts/analyst-thermo-fisher-scientific-nyse-tmo-price-target-raised-to-77500-2026-10-22/"
+            ],
+            [
+              "GuruFocus – TMO maintained by Stifel, price target raised to $775 (Oct 2026)",
+              "https://www.gurufocus.com/news/9136746/tmo-maintains-by-stifel-price-target-raised-to-775"
+            ],
+            [
+              "TheStreet – Stock market today (Oct. 23, 2026): Nasdaq falls following tech sell-off",
+              "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-23-2026"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 673.82,
+            "date": "2026-10-23",
+            "researchPrice": 673.82,
+            "researchDate": "2026-10-23",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,647M (min $50M), price $673.82"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $672.1"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +0.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+54.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.05% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.05,
+            "sma20": 672.1,
+            "sma50": 644.96,
+            "sma200": 549.28,
+            "rs1m": 0.37,
+            "rs3m": 17.59,
+            "fromHigh52": -4.53,
+            "fromLow52": 54.81,
+            "avgValue20": 1647180831,
+            "extAtr": 0.08
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "MPC",
+          "yahoo": "MPC",
+          "name": "Marathon Petroleum",
+          "sector": "Energy / Refining",
+          "currency": "USD",
+          "refPrice": 457.22,
+          "refDate": "2026-10-23",
+          "buyLow": 450.65,
+          "buyHigh": 460.51,
+          "target": 474.07,
+          "stop": 443.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (leader on a pullback): Marathon Petroleum is up 46% in three months with a rising 50-day average and has eased to 0.6 ATR above its 20-day average.",
+          "reasons": [
+            "Relative strength: up 46.4% in three months, 43.5 pts ahead of the S&P 500, and 7.4% below its 52-week high of $493.98.",
+            "Setup: it closed at $457.22 (−0.45%) on 23 Oct, 0.6 ATR above its 20-day average ($447.74) and well above a rising 50-day average ($409.30).",
+            "Backdrop: energy led the market on 23 Oct as WTI crude jumped to about $117, its highest since April."
+          ],
+          "data": [
+            [
+              "Close (10/23)",
+              "$457.22"
+            ],
+            [
+              "3-month vs index",
+              "+43.5 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.6 ATR"
+            ],
+            [
+              "ATR",
+              "3.59% of price"
+            ]
+          ],
+          "watch": "Plan B: no company catalyst; a crude spike can squeeze refining margins (MPC slipped while producers rallied on 23 Oct), and oil prices are volatile. Skip it if it opens outside $450.65–460.51.",
+          "sources": [
+            [
+              "Yahoo Finance – Stock market midday, Oct. 23: energy surges on oil price spike, cybersecurity stocks gain",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-oct-23-163938103.html"
+            ],
+            [
+              "CNBC – Stocks making the biggest moves midday: Chevron, CrowdStrike, American Express, SK Hynix & more (Oct 23, 2026)",
+              "https://www.cnbc.com/2026/10/23/stocks-making-the-biggest-moves-midday-cvx-crwd-axp-skhy-t.html"
+            ],
+            [
+              "TheStreet – Stock market today (Oct. 23, 2026): Nasdaq falls following tech sell-off",
+              "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-23-2026"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 457.22,
+            "date": "2026-10-23",
+            "researchPrice": 457.22,
+            "researchDate": "2026-10-23",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $885M (min $50M), price $457.22"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $447.74"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +18.0 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+182.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.59% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.59,
+            "sma20": 447.74,
+            "sma50": 409.3,
+            "sma200": 283.79,
+            "rs1m": 17.99,
+            "rs3m": 43.54,
+            "fromHigh52": -7.44,
+            "fromLow52": 182.36,
+            "avgValue20": 885058366,
+            "extAtr": 0.58
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "A",
+          "yahoo": "A",
+          "name": "Agilent Technologies",
+          "sector": "Health Care / Life Science Tools",
+          "currency": "USD",
+          "refPrice": 173.07,
+          "refDate": "2026-10-23",
+          "buyLow": 171.06,
+          "buyHigh": 174.07,
+          "target": 178.21,
+          "stop": 168.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (leader on a pullback): Agilent is up 25.5% in three months with a rising 50-day average and has pulled back to 0.2 ATR above its 20-day average.",
+          "reasons": [
+            "Relative strength: up 25.5% in three months, 22.7 pts ahead of the S&P 500, and 3.4% below its 52-week high of $179.10.",
+            "Setup: it closed at $173.07 (−0.47%) on 23 Oct, 0.2 ATR above its 20-day average ($171.92) and above a rising 50-day average ($161.41).",
+            "Backdrop: life-science tools peers Danaher and Thermo Fisher both beat estimates last week; Agilent's own results aren't due until late November."
+          ],
+          "data": [
+            [
+              "Close (10/23)",
+              "$173.07"
+            ],
+            [
+              "3-month vs index",
+              "+22.7 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.2 ATR"
+            ],
+            [
+              "ATR",
+              "2.9% of price"
+            ]
+          ],
+          "watch": "Plan B: no company-specific catalyst, and the Nasdaq-led sell-off could keep weighing on growth stocks. Skip it if it opens outside $171.06–174.07.",
+          "sources": [
+            [
+              "TheStreet – Stock market today (Oct. 23, 2026): Nasdaq falls following tech sell-off",
+              "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-23-2026"
+            ],
+            [
+              "Yahoo Finance – Stock market midday, Oct. 23: energy surges on oil price spike, cybersecurity stocks gain",
+              "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-oct-23-163938103.html"
+            ],
+            [
+              "MarketBeat – Thermo Fisher Scientific (NYSE:TMO) price target raised to $775.00 (Oct 22, 2026)",
+              "https://www.marketbeat.com/instant-alerts/analyst-thermo-fisher-scientific-nyse-tmo-price-target-raised-to-77500-2026-10-22/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 173.07,
+            "date": "2026-10-23",
+            "researchPrice": 173.07,
+            "researchDate": "2026-10-23",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $374M (min $50M), price $173.07"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $171.92"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +1.2 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+59.7% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.9% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.9,
+            "sma20": 171.92,
+            "sma50": 161.41,
+            "sma200": 135.28,
+            "rs1m": 1.17,
+            "rs3m": 22.67,
+            "fromHigh52": -3.37,
+            "fromLow52": 59.73,
+            "avgValue20": 374418453,
+            "extAtr": 0.23
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "KOTAKBANK",
+          "yahoo": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank",
+          "sector": "Financial Services / Private Bank",
+          "currency": "INR",
+          "refPrice": 430.5,
+          "refDate": "2026-10-23",
+          "buyLow": 426.7,
+          "buyHigh": 432.4,
+          "target": 441.45,
+          "stop": 422.4,
+          "risk": "Medium",
+          "thesis": "Kotak Mahindra Bank reported a 26% rise in consolidated Q2 profit with NII ahead of estimates on Saturday 24 Oct, and today is the first session to react.",
+          "reasons": [
+            "Q2 FY27 (24 Oct 2026): consolidated net profit rose 26% to ₹5,645 crore and standalone profit about 29% to ₹4,212 crore; net interest income of about ₹8,459 crore (+16%) beat estimates.",
+            "Gross NPA improved to 1.04% and net NPA to 0.24%, and deposits rose 23% to ₹6,51,491 crore.",
+            "The stock closed at ₹430.50 on 23 Oct, 7.5 pts ahead of the Nifty over a month and only 0.2 ATR above its 20-day average (₹428.96), so there's room for a results-day move."
+          ],
+          "data": [
+            [
+              "Close (10/23)",
+              "₹430.50"
+            ],
+            [
+              "1-month vs index",
+              "+7.5 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.2 ATR"
+            ],
+            [
+              "ATR",
+              "2.22% of price"
+            ]
+          ],
+          "watch": "The net interest margin fell to 4.31% from 4.53% and the CASA ratio slipped to 38.2%, which could cap the reaction; it's also in this week's weekly list, so this is the one-session view of the same results. Skip it if it opens outside ₹426.70–432.40.",
+          "sources": [
+            [
+              "Business Standard – Kotak Mahindra Bank's Q2 consolidated net profit rises 26% to ₹5,645 crore (Oct 24, 2026)",
+              "https://www.business-standard.com/companies/quarterly-results/kotak-mahindra-bank-q2-fy27-profit-nii-fcnr-deposits-asset-quality-126102400637_1.html"
+            ],
+            [
+              "Zee Business – Kotak Mahindra Bank Q2 results: PAT rises 29.5% to Rs 4,212 crore, asset quality improves (Oct 24, 2026)",
+              "https://www.zeebiz.com/companies/news-kotak-mahindra-bank-q2fy27-results-highlights-key-takeaways-for-share-market-investors-404481"
+            ],
+            [
+              "NewsBytes – Kotak Mahindra Bank's Q2 FY27 profit jumps 26% to ₹5,645cr (Oct 24, 2026)",
+              "https://www.newsbytesapp.com/news/business/kotak-mahindra-bank-s-q2-fy27-results-are-now-out/story"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 430.5,
+            "date": "2026-10-23",
+            "researchPrice": 430.5,
+            "researchDate": "2026-10-23",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹1,121 cr (min ₹100 cr), price ₹430.5"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹428.96"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +7.5 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+24.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.22% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.22,
+            "sma20": 428.96,
+            "sma50": 417.81,
+            "sma200": 400.29,
+            "rs1m": 7.45,
+            "rs3m": 17.62,
+            "fromHigh52": -5.01,
+            "fromLow52": 24.6,
+            "avgValue20": 11205136050,
+            "extAtr": 0.16
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "CNBC – Stocks making the biggest moves midday: Chevron, CrowdStrike, American Express, SK Hynix & more (Oct 23, 2026)",
+          "https://www.cnbc.com/2026/10/23/stocks-making-the-biggest-moves-midday-cvx-crwd-axp-skhy-t.html"
+        ],
+        [
+          "Yahoo Finance – Stock market midday, Oct. 23: energy surges on oil price spike, cybersecurity stocks gain",
+          "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-oct-23-163938103.html"
+        ],
+        [
+          "Business Standard – Kotak Mahindra Bank's Q2 consolidated net profit rises 26% to ₹5,645 crore (Oct 24, 2026)",
+          "https://www.business-standard.com/companies/quarterly-results/kotak-mahindra-bank-q2-fy27-profit-nii-fcnr-deposits-asset-quality-126102400637_1.html"
+        ]
+      ]
+    },
+    {
       "id": "2026-10-23-daily",
       "horizon": "daily",
       "date": "2026-10-23",
@@ -1614,6 +2106,269 @@ window.ARCHIVE["2026-10"] = {
         [
           "HDFC Sky – BSE, NSE to remain closed on Friday for Gandhi Jayanti; next holiday on October 20",
           "https://hdfcsky.com/news/bse-nse-to-remain-closed-on-friday-for-gandhi-jayanti-next-holiday-on-october-20"
+        ]
+      ]
+    },
+    {
+      "id": "2026-10-19-weekly",
+      "horizon": "weekly",
+      "date": "2026-10-19",
+      "horizonDays": 7,
+      "expires": "2026-10-26",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7659.44,
+          "summary": "Neutral: the S&P 500 closed at 7,659.44 on 2026-10-16 after its worst week since June, with Nvidia and Tesla down 6–7% on the week. Two picks with catalysts from the past week: Salesforce (BofA double upgrade) and Thermo Fisher (Guggenheim Buy, reports 21 Oct — the list's one binary event). A heavy earnings week (Netflix 20 Oct; Tesla, Meta, IBM 21 Oct) can move the market."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 23146.15,
+          "summary": "Risk-off: the Nifty 50 closed at 23,146.15 on 2026-10-16, up three days in a row but still below its 50- and 200-day averages. No India picks this week: the stocks with fresh catalysts (Tech Mahindra, HCLTech, HDFC Bank, ICICI Lombard) fail the weekly checks (overextended or below a falling 50-day average), and no stock on the weekly screen had a dated catalyst in the past week, so the list isn't padded. NSE is closed on 20 Oct for Diwali."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "CRM",
+          "yahoo": "CRM",
+          "name": "Salesforce",
+          "sector": "Information Technology / Software",
+          "currency": "USD",
+          "refPrice": 240.7,
+          "refDate": "2026-10-16",
+          "buyLow": 236.18,
+          "buyHigh": 242.96,
+          "target": 259.91,
+          "stop": 228.27,
+          "risk": "Medium",
+          "thesis": "Bank of America double-upgraded Salesforce to Buy from Underperform on 12 Oct (target $285 from $160), arguing AI strengthens its platform, and the stock has held the gain near its 20-day average.",
+          "reasons": [
+            "BofA analyst Tal Liani moved Salesforce from Underperform straight to Buy on 12 Oct 2026 and raised the target to $285 from $160, saying CIOs are unlikely to abandon the platforms that hold their business logic and data as AI spreads.",
+            "The stock rallied as much as 5.1% to $240.90 on the upgrade and closed the week at $240.70, despite the S&P 500's worst week since June.",
+            "It's a strong 3-month leader (up 38.5%, 35.6 pts ahead of the S&P 500), above a rising 50-day average ($230.12) and only 0.8 ATR above its 20-day average, so the entry isn't stretched."
+          ],
+          "data": [
+            [
+              "Close (10/16)",
+              "$240.70"
+            ],
+            [
+              "3-month vs index",
+              "+35.6 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.8 ATR"
+            ],
+            [
+              "ATR",
+              "3.76% of price"
+            ]
+          ],
+          "watch": "Software stocks are volatile (ATR 3.8%), and a heavy mega-cap earnings week (Meta, Tesla, IBM on 21 Oct) can swing the whole tech group. Salesforce's own results are not until late November, outside this window. Skip it if it opens well above $242.96.",
+          "sources": [
+            [
+              "CNBC – An AI pivot will drive Salesforce shares higher, says Bank of America (Oct 12, 2026)",
+              "https://www.cnbc.com/2026/10/12/salesforce-to-punch-into-the-green-on-ai-pivot-bank-of-america-says-.html"
+            ],
+            [
+              "Investing.com – BofA double upgrades Salesforce to Buy on AI strategy, nearly doubles target",
+              "https://www.investing.com/news/stock-market-news/bofa-double-upgrades-salesforce-to-buy-on-ai-strategy-nearly-doubles-target-4944274"
+            ],
+            [
+              "Benzinga – Salesforce stock gets rare double upgrade from Bank of America",
+              "https://www.benzinga.com/markets/tech/26/10/62303548/salesforce-double-upgrade-bank-of-america"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 240.7,
+            "date": "2026-10-16",
+            "researchPrice": 240.7,
+            "researchDate": "2026-10-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $2,099M (min $50M), price $240.7"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $230.12, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +35.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+64.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.8 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.77% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.77,
+            "sma20": 233.23,
+            "sma50": 230.12,
+            "sma200": 199.05,
+            "rs1m": -1.17,
+            "rs3m": 35.6,
+            "fromHigh52": -10.56,
+            "fromLow52": 64.5,
+            "avgValue20": 2099360396,
+            "extAtr": 0.82
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "TMO",
+          "yahoo": "TMO",
+          "name": "Thermo Fisher Scientific",
+          "sector": "Health Care / Life Science Tools",
+          "currency": "USD",
+          "refPrice": 690.0,
+          "refDate": "2026-10-16",
+          "buyLow": 680.59,
+          "buyHigh": 694.7,
+          "target": 729.98,
+          "stop": 664.13,
+          "risk": "High",
+          "thesis": "Guggenheim rated Thermo Fisher Buy with a $740 target on 15 Oct, joining UBS's recent upgrade, and Q3 results land on 21 Oct inside this window: a binary event.",
+          "reasons": [
+            "Guggenheim began coverage on 15 Oct 2026 with a Buy rating and a $740 target, calling the shares compelling; UBS had earlier upgraded the stock to Buy with a $730 target.",
+            "Revenue grew about 10% year on year with 5% organic growth in the latest reported quarter, and the stock is 2% below its 52-week high of $704.",
+            "It's a strong leader: up 31.1% in 3 months (28.2 pts ahead of the S&P 500), above a rising 50-day average ($636.69) and 1.1 ATR above its 20-day average."
+          ],
+          "data": [
+            [
+              "Close (10/16)",
+              "$690.00"
+            ],
+            [
+              "3-month vs index",
+              "+28.2 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+1.1 ATR"
+            ],
+            [
+              "ATR",
+              "2.73% of price"
+            ]
+          ],
+          "watch": "BINARY EVENT: Q3 results are due on 21 Oct, inside this window; a miss or weak guidance could gap the stock through the stop. Some valuation models flag it as rich near its high. This is the list's one binary event; size it small. Skip it if it opens well above $694.70.",
+          "sources": [
+            [
+              "MarketScreener – Guggenheim initiates coverage on Thermo Fisher Scientific with Buy rating, $740 price target (Oct 15, 2026)",
+              "https://www.marketscreener.com/news/guggenheim-initiates-coverage-on-thermo-fisher-scientific-with-buy-rating-740-price-target-ce785dd3dc89f620"
+            ],
+            [
+              "Investing.com – Guggenheim reiterates Thermo Fisher Scientific stock Buy rating",
+              "https://in.investing.com/news/stock-market-news/guggenheim-reiterates-thermo-fisher-scientific-stock-buy-rating-93CH-5634853"
+            ],
+            [
+              "CNBC – Here are Thursday's biggest analyst calls: Nvidia, CoreWeave, Walmart, Crocs, CarMax, Regeneron & more (Oct 15, 2026)",
+              "https://www.cnbc.com/2026/10/15/thursday-big-wall-street-analyst-calls-like-coreweave.html"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 690.0,
+            "date": "2026-10-16",
+            "researchPrice": 690.0,
+            "researchDate": "2026-10-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,478M (min $50M), price $690.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $636.69, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +28.2 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+58.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.73% of price (max 5.0% for weekly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.80 (min 1.8)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.73,
+            "sma20": 668.35,
+            "sma50": 636.69,
+            "sma200": 547.32,
+            "rs1m": 4.53,
+            "rs3m": 28.22,
+            "fromHigh52": -1.99,
+            "fromLow52": 58.52,
+            "avgValue20": 1478434855,
+            "extAtr": 1.15
+          },
+          "eventRisk": "Earnings on 2026-10-21, inside the holding window"
+        }
+      ],
+      "marketSources": [
+        [
+          "TipRanks – Major earnings this week (October 19–23, 2026)",
+          "https://www.tipranks.com/news/major-earnings-this-week-october-19-23-2026"
+        ],
+        [
+          "Kiplinger – Earnings calendar and analysis for this week (October 19–23)",
+          "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+        ],
+        [
+          "Goodreturns – Stocks to watch on October 19: Bajaj Finance, Hindustan Zinc, UltraTech Cement, HDFC Bank in focus",
+          "https://www.goodreturns.in/personal-finance/stocks-to-watch-on-october-19-bajaj-finance-hindustan-zinc-ultratech-cement-hdfc-bank-in-focus-1542335.html"
         ]
       ]
     },
@@ -11224,6 +11979,116 @@ window.ARCHIVE["2026-10"] = {
       "^NSEI": {
         "markPrice": 22600.0,
         "returnPct": -0.39
+      }
+    },
+    "2026-10-26-daily": {
+      "TMO": {
+        "status": "Expired",
+        "exitPrice": 684.8900146484375,
+        "exitDate": "2026-10-26",
+        "maxHigh": 685.47998046875,
+        "minLow": 674.3699951171875,
+        "markPrice": 684.89,
+        "returnPct": 1.64,
+        "periodClose": 684.89,
+        "periodCloseDate": "2026-10-26",
+        "periodFinal": true,
+        "closeReturnPct": 1.64,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "MPC": {
+        "status": "Target hit",
+        "exitPrice": 474.07,
+        "exitDate": "2026-10-26",
+        "maxHigh": 478.3699951171875,
+        "minLow": 457.17999267578125,
+        "markPrice": 474.07,
+        "returnPct": 3.69,
+        "periodClose": 470.64,
+        "periodCloseDate": "2026-10-26",
+        "periodFinal": true,
+        "closeReturnPct": 2.94,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "A": {
+        "status": "Expired",
+        "exitPrice": 175.9600067138672,
+        "exitDate": "2026-10-26",
+        "maxHigh": 176.7899932861328,
+        "minLow": 174.07000732421875,
+        "markPrice": 175.96,
+        "returnPct": 1.67,
+        "periodClose": 175.96,
+        "periodCloseDate": "2026-10-26",
+        "periodFinal": true,
+        "closeReturnPct": 1.67,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "KOTAKBANK.NS": {
+        "status": "Target hit",
+        "exitPrice": 441.45,
+        "exitDate": "2026-10-26",
+        "maxHigh": 446.29998779296875,
+        "minLow": 437.6000061035156,
+        "markPrice": 441.45,
+        "returnPct": 2.54,
+        "periodClose": 440.75,
+        "periodCloseDate": "2026-10-26",
+        "periodFinal": true,
+        "closeReturnPct": 2.38,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7676.77,
+        "returnPct": 0.7
+      },
+      "^NSEI": {
+        "markPrice": 22753.2,
+        "returnPct": 0.68
+      }
+    },
+    "2026-10-19-weekly": {
+      "CRM": {
+        "status": "Expired",
+        "exitPrice": 247.61000061035156,
+        "exitDate": "2026-10-26",
+        "maxHigh": 252.4199981689453,
+        "minLow": 235.60000610351562,
+        "markPrice": 247.61,
+        "returnPct": 2.87,
+        "periodClose": 247.61,
+        "periodCloseDate": "2026-10-26",
+        "periodFinal": true,
+        "closeReturnPct": 2.87,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "TMO": {
+        "status": "Stopped out",
+        "exitPrice": 664.13,
+        "exitDate": "2026-10-21",
+        "maxHigh": 705.7899780273438,
+        "minLow": 661.2999877929688,
+        "markPrice": 664.13,
+        "returnPct": -3.75,
+        "periodClose": 684.89,
+        "periodCloseDate": "2026-10-26",
+        "periodFinal": true,
+        "closeReturnPct": -0.74,
+        "targetHit": false,
+        "stopHit": true
+      },
+      "^GSPC": {
+        "markPrice": 7676.77,
+        "returnPct": 0.23
+      },
+      "^NSEI": {
+        "markPrice": 22753.2,
+        "returnPct": -1.7
       }
     }
   }

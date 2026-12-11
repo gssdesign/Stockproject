@@ -416,7 +416,65 @@ window.PICKS = {
               "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
               "https://finance.yahoo.com/quote/PNB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 151.18,
+            "date": "2026-12-10",
+            "researchPrice": 151.18,
+            "researchDate": "2026-12-10",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹559 cr (min ₹100 cr), price ₹151.18"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹149.11"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.7 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+53.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.5 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.87% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.87,
+            "sma20": 149.11,
+            "sma50": 131.38,
+            "sma200": 116.76,
+            "rs1m": 11.69,
+            "rs3m": 22.62,
+            "fromHigh52": -3.39,
+            "fromLow52": 53.48,
+            "avgValue20": 5586596290,
+            "extAtr": 0.48
+          }
         },
         {
           "market": "IN",
@@ -464,7 +522,65 @@ window.PICKS = {
               "Yahoo Finance – Bank of India (BANKINDIA.NS) quote",
               "https://finance.yahoo.com/quote/BANKINDIA.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 178.45,
+            "date": "2026-12-10",
+            "researchPrice": 178.45,
+            "researchDate": "2026-12-10",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹254 cr (min ₹100 cr), price ₹178.45"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹163.94"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +20.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+44.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.5 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.25% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.65 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.25,
+            "sma20": 163.94,
+            "sma50": 146.12,
+            "sma200": 145.82,
+            "rs1m": 20.38,
+            "rs3m": 17.49,
+            "fromHigh52": -3.02,
+            "fromLow52": 44.33,
+            "avgValue20": 2544975731,
+            "extAtr": 2.5
+          }
         },
         {
           "market": "IN",

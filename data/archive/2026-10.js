@@ -4,6 +4,990 @@ window.ARCHIVE = window.ARCHIVE || {};
 window.ARCHIVE["2026-10"] = {
   "batches": [
     {
+      "id": "2026-10-29-daily",
+      "horizon": "daily",
+      "date": "2026-10-29",
+      "horizonDays": 1,
+      "expires": "2026-10-29",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7743.98,
+          "summary": "Risk-on: the S&P 500 closed at 7,743.98 on 2026-10-28 (+0.28%) after the Fed held rates at 3.75–4% in a 10–2 vote, with two members favouring a hike. One standard pick, HCA Healthcare; Microsoft, ServiceNow, Alphabet and Fortinet reported after the close and are left out until their reactions settle, and the list isn't padded. Learned rule in force: US daily target 1.12 ATR."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22698.85,
+          "summary": "Risk-off: the Nifty 50 closed at 22,698.85 on 2026-10-28 (−0.22%), below its 50- and 200-day averages, with IT shares down sharply. One standard pick, Adani Ports, whose Q2 beat and guidance raise came after the close; no other screen stock had fresh news that passed every check, so the list isn't padded."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "HCA",
+          "yahoo": "HCA",
+          "name": "HCA Healthcare",
+          "sector": "Health Care / Hospitals",
+          "currency": "USD",
+          "refPrice": 463.22,
+          "refDate": "2026-10-28",
+          "buyLow": 457.27,
+          "buyHigh": 466.2,
+          "target": 478.48,
+          "stop": 450.57,
+          "risk": "Medium",
+          "thesis": "HCA beat Q3 estimates on 27 Oct and guided to the upper half of its 2026 range; after a choppy results day the stock rose 2.95% on 28 Oct as analysts raised forecasts, a classic post-earnings drift setup.",
+          "reasons": [
+            "Q3 2026 (27 Oct): adjusted EPS $7.22 vs about $6.66 expected; revenue $19.85B (+3.6% YoY) vs $19.33B consensus.",
+            "Management now expects 2026 results in the upper half of its guidance range, and analysts raised their forecasts after the beat (Benzinga, 28 Oct).",
+            "Closed at $463.22 on 28 Oct (+2.95%), 0.7 ATR above its 20-day average ($453.22) and above a rising 50-day average ($434.65); 3-month return +17.0% (12.9 pts ahead of the S&P 500)."
+          ],
+          "data": [
+            [
+              "Close (10/28)",
+              "$463.22"
+            ],
+            [
+              "Q3 adj. EPS",
+              "$7.22 vs ~$6.66 est."
+            ],
+            [
+              "3-month vs index",
+              "+12.9 pts"
+            ],
+            [
+              "ATR",
+              "3.21% of price"
+            ]
+          ],
+          "watch": "Uninsured-patient growth cut Q3 pre-tax income by about $400M and some analysts see softer 2027 earnings; the stock swung both ways on results day. Skip it if it opens outside $457.27–466.20.",
+          "sources": [
+            [
+              "Yahoo Finance – HCA Healthcare reports Q3 adjusted EPS of $7.22, raises expectations within 2026 guidance range (Oct 27, 2026)",
+              "https://finance.yahoo.com/healthcare/articles/hca-healthcare-reports-q3-adjusted-150643418.html"
+            ],
+            [
+              "Benzinga – HCA Healthcare analysts raise their forecasts following better-than-expected Q3 results (Oct 2026)",
+              "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62654618/hca-healthcare-analysts-raise-their-forecasts-following-better-than-expected-q3-results"
+            ],
+            [
+              "SEC – HCA Healthcare Form 8-K, Q3 2026 earnings release (Oct 27, 2026)",
+              "https://www.sec.gov/Archives/edgar/data/0000860730/000119312526432665/hca-ex99_1.htm"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 463.22,
+            "date": "2026-10-28",
+            "researchPrice": 463.22,
+            "researchDate": "2026-10-28",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $574M (min $50M), price $463.22"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $453.22"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+30.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.7 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.21% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.21,
+            "sma20": 453.22,
+            "sma50": 434.65,
+            "sma200": 444.42,
+            "rs1m": 6.37,
+            "rs3m": 12.92,
+            "fromHigh52": -16.76,
+            "fromLow52": 30.86,
+            "avgValue20": 574047041,
+            "extAtr": 0.67
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "ADANIPORTS",
+          "yahoo": "ADANIPORTS.NS",
+          "name": "Adani Ports and SEZ",
+          "sector": "Services / Ports & logistics",
+          "currency": "INR",
+          "refPrice": 1761.3,
+          "refDate": "2026-10-28",
+          "buyLow": 1742.9,
+          "buyHigh": 1770.5,
+          "target": 1814.15,
+          "stop": 1722.25,
+          "risk": "Medium",
+          "thesis": "Adani Ports reported an 18% jump in Q2 profit and raised its FY27 revenue, EBITDA and capex guidance after the close on 28 Oct; today is the first session to trade the news.",
+          "reasons": [
+            "Q2 FY27 (28 Oct, after market): net profit up about 18% YoY to ₹3,682 crore; EBITDA up 23% to about ₹6,807 crore, ahead of consensus.",
+            "FY27 guidance raised: revenue to ₹44,000–46,000 crore and EBITDA to ₹26,000–27,000 crore (each +₹1,000 crore); international ports EBITDA margin hit a record 47.7%.",
+            "Closed at ₹1,761.30 on 28 Oct (+0.39%) on a weak day for the Nifty, just 0.1 ATR above its 20-day average (₹1,756.51) and above a rising 50-day average (₹1,736.29)."
+          ],
+          "data": [
+            [
+              "Close (10/28)",
+              "₹1,761.30"
+            ],
+            [
+              "Q2 net profit",
+              "₹3,682 cr (+18% YoY)"
+            ],
+            [
+              "FY27 EBITDA guide",
+              "₹26,000–27,000 cr"
+            ],
+            [
+              "ATR",
+              "2.61% of price"
+            ]
+          ],
+          "watch": "Results came after the close, so the stock may gap above the buy zone at the open; don't chase. Adani-group headlines can move it sharply. Skip it if it opens outside ₹1,742.90–1,770.50.",
+          "sources": [
+            [
+              "Business Standard – Adani Ports Q2 profit rises 18% to ₹3,682 crore, raises FY27 guidance (Oct 28, 2026)",
+              "https://www.business-standard.com/companies/quarterly-results/adani-ports-q2-profit-rises-18-to-3-682-crore-raises-fy27-guidance-126102801519_1.html"
+            ],
+            [
+              "Upstox – Adani Ports Q2 result: net profit jumps 17% YoY; firm raises revenue, EBITDA guidance for FY27 (Oct 28, 2026)",
+              "https://upstox.com/news/market-news/earnings/adani-ports-q2-result-net-profit-jumps-17-yo-y-firm-raises-revenue-ebitda-guidance-for-fy-27/article-202540/"
+            ],
+            [
+              "Angel One – Adani Ports share price in focus after Q2 FY27 earnings results (Oct 2026)",
+              "https://www.angelone.in/news/stocks/adani-ports-share-price-in-focus-after-q2-fy27-earnings-results-total-income-up-16-1-yoy"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1761.3,
+            "date": "2026-10-28",
+            "researchPrice": 1761.3,
+            "researchDate": "2026-10-28",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹545 cr (min ₹100 cr), price ₹1,761.3"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1756.51"
+            },
+            {
+              "name": "Relative strength",
+              "pass": false,
+              "detail": "1-month return vs index -0.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+36.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.61% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.61,
+            "sma20": 1756.51,
+            "sma50": 1736.29,
+            "sma200": 1650.04,
+            "rs1m": -0.13,
+            "rs3m": 4.43,
+            "fromHigh52": -6.86,
+            "fromLow52": 36.32,
+            "avgValue20": 5445066696,
+            "extAtr": 0.1
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "Motley Fool – Stock market today, Oct. 28: markets edge higher as Fed holds rates steady",
+          "https://www.fool.com/coverage/stock-market-today/2026/10/28/stock-market-today-oct-28-markets-edge-higher-as-fed-holds-rates-steady/"
+        ],
+        [
+          "CNN – Fed keeps interest rates unchanged, but two officials dissented in favor of a rate hike (Oct 28, 2026)",
+          "https://cnn.com/2026/10/28/business/live-news/federal-reserve-interest-rate-october"
+        ],
+        [
+          "Business Standard – Stock Market Close: Sensex slips 353 pts, Nifty ends near 22,700; FMCG, IT, energy shares decline (Oct 28, 2026)",
+          "https://www.business-standard.com/markets/news/stock-market-live-oct-28-nse-bse-sensex-today-nifty-gift-nifty-us-iran-tension-iran-strikes-brent-crude-ipos-jio-listing-jio-share-price-it-stocks-maruti-share-price-q1-result-today-share-market-today-126102800114_1.html"
+        ]
+      ]
+    },
+    {
+      "id": "2026-10-28-daily",
+      "horizon": "daily",
+      "date": "2026-10-28",
+      "horizonDays": 1,
+      "expires": "2026-10-28",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7722.6,
+          "summary": "Risk-on: the S&P 500 closed at 7,722.60 on 2026-10-27 (+0.60%), led by AI and chip stocks, with the Fed's rate decision due at 2 PM ET today. This is a Plan B list: no screen stock had a fresh company catalyst within three days that passed every check (Tesla's Barclays upgrade was used yesterday and it hit its target; ServiceNow reports after today's close and is excluded), so three strong leaders within 1 ATR of their 20-day averages are listed. Learned rule in force: US daily target 1.12 ATR."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22749.75,
+          "summary": "Risk-off: the Nifty 50 closed at 22,749.75 on 2026-10-27 (−0.02%), below its 50- and 200-day averages, so at most 3 picks. This is a Plan B list: no screen stock had fresh company news that passed every check (Dr. Reddy's was yesterday's pick, and Laurus Labs' Q2 results are still pending), so three leaders near their 20-day averages are listed, led by pharma, the day's strongest sector."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "SNPS",
+          "yahoo": "SNPS",
+          "name": "Synopsys",
+          "sector": "Information Technology / Chip-design software",
+          "currency": "USD",
+          "refPrice": 474.42,
+          "refDate": "2026-10-27",
+          "buyLow": 466.91,
+          "buyHigh": 478.18,
+          "target": 493.67,
+          "stop": 458.46,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "sector",
+          "thesis": "Plan B (sector leadership): AI and chip stocks led the market on 27 Oct, and Synopsys, the chip-design software leader, was among the S&P 500's top gainers (+4.4%) while sitting right on its 20-day average.",
+          "reasons": [
+            "27 Oct: chip and AI stocks rallied for a second day (Broadcom +4%, Nasdaq +1.2%); Synopsys closed at $474.42, up 4.42%.",
+            "It's still only 0.1 ATR above its 20-day average ($472.69), 12.1% below its 52-week high, and above a rising 50-day average ($432.75).",
+            "A 3-month leader: up 27.0% (21.4 pts ahead of the S&P 500), and 13.1 pts ahead over 1 month."
+          ],
+          "data": [
+            [
+              "Close (10/27)",
+              "$474.42"
+            ],
+            [
+              "3-month vs index",
+              "+21.4 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.1 ATR"
+            ],
+            [
+              "ATR",
+              "3.96% of price"
+            ]
+          ],
+          "watch": "Plan B: no stock-specific news; the move rides the AI/chip trade, and the Fed's rate decision lands Wednesday afternoon (2 PM ET). ATR is near the 4% daily limit, so moves can be sharp. Skip it if it opens outside $466.91–478.18.",
+          "sources": [
+            [
+              "CNBC – S&P 500 posts back-to-back winning days as chips rally and oil prices slide (Oct. 27, 2026)",
+              "https://www.cnbc.com/2026/10/26/stock-market-today-live-updates.html"
+            ],
+            [
+              "Yahoo Finance – Stock market today (Oct. 27, 2026): Dow, S&P 500, Nasdaq rise as tech gains for second day, chip stocks rally",
+              "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-october-27-dow-sp-500-nasdaq-tech-sector-160557664.html"
+            ],
+            [
+              "Trefis – What just happened to Synopsys stock? (Oct 27, 2026)",
+              "https://www.trefis.com/stock/snps/articles/620838/what-just-happened-to-synopsys-stock/2026-10-27"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 474.42,
+            "date": "2026-10-27",
+            "researchPrice": 474.42,
+            "researchDate": "2026-10-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,286M (min $50M), price $474.42"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $472.69"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +13.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+30.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.96% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.96,
+            "sma20": 472.69,
+            "sma50": 432.75,
+            "sma200": 444.02,
+            "rs1m": 13.09,
+            "rs3m": 21.4,
+            "fromHigh52": -12.06,
+            "fromLow52": 30.86,
+            "avgValue20": 1286013935,
+            "extAtr": 0.09
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "NTAP",
+          "yahoo": "NTAP",
+          "name": "NetApp",
+          "sector": "Information Technology / Data storage",
+          "currency": "USD",
+          "refPrice": 227.58,
+          "refDate": "2026-10-27",
+          "buyLow": 223.98,
+          "buyHigh": 229.38,
+          "target": 236.8,
+          "stop": 219.93,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (leader near its 20-day average): NetApp is one of the S&P 500's strongest 3-month leaders and is trading just 0.6 ATR above its 20-day average, with no earnings until 1 Dec.",
+          "reasons": [
+            "3-month return +31.4%, 25.8 pts ahead of the S&P 500; 1-month +11.3% (10.8 pts ahead).",
+            "Closed at $227.58 on 27 Oct (+2.48%), 0.6 ATR above its 20-day average ($221.93) and well above a rising 50-day average ($204.19); 5.5% below its 52-week high.",
+            "No earnings risk in the window: NetApp's Q2 FY27 results are scheduled for 1 Dec 2026."
+          ],
+          "data": [
+            [
+              "Close (10/27)",
+              "$227.58"
+            ],
+            [
+              "3-month vs index",
+              "+25.8 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.6 ATR"
+            ],
+            [
+              "ATR",
+              "3.95% of price"
+            ]
+          ],
+          "watch": "Plan B: there's no fresh company catalyst, so it depends on the tech tape holding up through the Fed decision (2 PM ET). Skip it if it opens outside $223.98–229.38.",
+          "sources": [
+            [
+              "Yahoo Finance – Stock market today (Oct. 27, 2026): Dow, S&P 500, Nasdaq rise as tech gains for second day, chip stocks rally",
+              "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-october-27-dow-sp-500-nasdaq-tech-sector-160557664.html"
+            ],
+            [
+              "CNBC – S&P 500 posts back-to-back winning days as chips rally and oil prices slide (Oct. 27, 2026)",
+              "https://www.cnbc.com/2026/10/26/stock-market-today-live-updates.html"
+            ],
+            [
+              "NetApp – First Quarter of Fiscal Year 2027 results (lists Q2 FY27 results date: 1 Dec 2026)",
+              "https://s21.q4cdn.com/371534297/files/doc_earnings/2027/q1/earnings-result/NetApp_First-Quarter.pdf"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 227.58,
+            "date": "2026-10-27",
+            "researchPrice": 227.58,
+            "researchDate": "2026-10-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $545M (min $50M), price $227.58"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $221.93"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +10.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+142.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.95% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.95,
+            "sma20": 221.93,
+            "sma50": 204.19,
+            "sma200": 148.47,
+            "rs1m": 10.83,
+            "rs3m": 25.81,
+            "fromHigh52": -5.52,
+            "fromLow52": 142.91,
+            "avgValue20": 545249472,
+            "extAtr": 0.63
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "TMO",
+          "yahoo": "TMO",
+          "name": "Thermo Fisher Scientific",
+          "sector": "Health Care / Life Science Tools",
+          "currency": "USD",
+          "refPrice": 693.02,
+          "refDate": "2026-10-27",
+          "buyLow": 684.91,
+          "buyHigh": 697.08,
+          "target": 713.81,
+          "stop": 675.78,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (leader near its 20-day average): Thermo Fisher, a 3-month leader that raised its 2026 guidance on 21 Oct, is grinding toward its 52-week high while still within 1 ATR of its 20-day average.",
+          "reasons": [
+            "Q3 2026 (21 Oct): adjusted EPS $6.68 vs $6.40 expected; 2026 revenue guidance raised to $47.7–48.2B and adjusted EPS to $25.13–25.43.",
+            "Closed at $693.02 on 27 Oct (+1.19%), 1.0 ATR above its 20-day average ($673.09), above a rising 50-day average ($649.04), 1.8% below its 52-week high.",
+            "3-month return +20.2%, 14.7 pts ahead of the S&P 500."
+          ],
+          "data": [
+            [
+              "Close (10/27)",
+              "$693.02"
+            ],
+            [
+              "3-month vs index",
+              "+14.7 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+1.0 ATR"
+            ],
+            [
+              "ATR",
+              "2.93% of price"
+            ]
+          ],
+          "watch": "Plan B: it was a Plan B daily pick on 26 Oct (closed +1.6%) and is now at the top of the allowed entry range; the 52-week high ($705.79) is just above the target and may act as resistance. Skip it if it opens outside $684.91–697.08.",
+          "sources": [
+            [
+              "SEC – Thermo Fisher Scientific Form 8-K, Q3 2026 earnings release (Oct 21, 2026)",
+              "https://www.sec.gov/Archives/edgar/data/0000097745/000009774526000173/q32026earnings8kex99_1.htm"
+            ],
+            [
+              "Yahoo Finance – Stock market today (Oct. 27, 2026): Dow, S&P 500, Nasdaq rise as tech gains for second day, chip stocks rally",
+              "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-october-27-dow-sp-500-nasdaq-tech-sector-160557664.html"
+            ],
+            [
+              "CNBC – S&P 500 posts back-to-back winning days as chips rally and oil prices slide (Oct. 27, 2026)",
+              "https://www.cnbc.com/2026/10/26/stock-market-today-live-updates.html"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 693.02,
+            "date": "2026-10-27",
+            "researchPrice": 693.02,
+            "researchDate": "2026-10-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,650M (min $50M), price $693.02"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $673.09"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +1.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+59.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.93% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.93,
+            "sma20": 673.09,
+            "sma50": 649.04,
+            "sma200": 550.04,
+            "rs1m": 1.61,
+            "rs3m": 14.66,
+            "fromHigh52": -1.81,
+            "fromLow52": 59.22,
+            "avgValue20": 1649762209,
+            "extAtr": 0.98
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories",
+          "sector": "Healthcare / Pharma (API)",
+          "currency": "INR",
+          "refPrice": 9505.5,
+          "refDate": "2026-10-27",
+          "buyLow": 9406.2,
+          "buyHigh": 9555.15,
+          "target": 9790.95,
+          "stop": 9294.5,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "sector",
+          "thesis": "Plan B (sector leadership): pharma was the standout sector on a flat 27 Oct session, and Divi's led it with a 5% gain while still within 1 ATR of its 20-day average.",
+          "reasons": [
+            "27 Oct: the Nifty Pharma index outperformed (about +1.6%) while the Nifty 50 closed flat at 22,749.75; Divi's closed at ₹9,505.50, up 5.03%.",
+            "It's 0.9 ATR above its 20-day average (₹9,270.48), above a rising 50-day average (₹9,185.00), and 2.4% below its 52-week high (₹9,740).",
+            "The strongest 3-month leader in the Plan B pool: up 28.2%, 32.5 pts ahead of the Nifty 50."
+          ],
+          "data": [
+            [
+              "Close (10/27)",
+              "₹9,505.50"
+            ],
+            [
+              "3-month vs index",
+              "+32.5 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.9 ATR"
+            ],
+            [
+              "ATR",
+              "2.61% of price"
+            ]
+          ],
+          "watch": "Plan B: no company news. Q2 results haven't been dated yet (last year's were on 7 Nov); if a board-meeting date for this week is announced, skip it. After a 5% jump, a pullback is likely. Skip it if it opens outside ₹9,406.20–9,555.15.",
+          "sources": [
+            [
+              "Business Standard – Stock Market Close: Sensex ends flat, Nifty at 22,750; pharma, realty, consumer durables outperform (Oct 27, 2026)",
+              "https://www.business-standard.com/markets/news/stock-market-live-october-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-ipo-listing-price-126102700086_1.html"
+            ],
+            [
+              "Free Press Journal – Closing bell: Sensex settles at 73,599, Nifty ends below 22,750 as pharma and realty rally fails to lift benchmarks (Oct 27, 2026)",
+              "https://www.freepressjournal.in/business/stock-market-closing-bell-sensex-settles-at-73599-and-nifty-ends-below-22750-as-pharma-and-realty-rally-fails-to-lift-benchmarks"
+            ],
+            [
+              "The Hans India – Sensex, Nifty end flat as pharma, realty stocks shine (Oct 27, 2026)",
+              "https://www.thehansindia.com/business/sensex-nifty-end-flat-as-pharma-realty-stocks-shine-1136394"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 9505.5,
+            "date": "2026-10-27",
+            "researchPrice": 9505.5,
+            "researchDate": "2026-10-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹540 cr (min ₹100 cr), price ₹9,505.5"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹9270.48"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +2.0 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+68.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.9 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.61% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.61,
+            "sma20": 9270.48,
+            "sma50": 9185.0,
+            "sma200": 7266.17,
+            "rs1m": 1.96,
+            "rs3m": 32.48,
+            "fromHigh52": -2.41,
+            "fromLow52": 68.31,
+            "avgValue20": 5404661816,
+            "extAtr": 0.95
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "PERSISTENT",
+          "yahoo": "PERSISTENT.NS",
+          "name": "Persistent Systems",
+          "sector": "Information Technology / IT services",
+          "currency": "INR",
+          "refPrice": 5832.5,
+          "refDate": "2026-10-27",
+          "buyLow": 5754.05,
+          "buyHigh": 5871.75,
+          "target": 6058.05,
+          "stop": 5665.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (leader near its 20-day average): Persistent has recovered its post-results drop and held near ₹5,830 even as IT stocks fell on 27 Oct, a sign of relative strength.",
+          "reasons": [
+            "3-month return +10.7%, 15.9 pts ahead of the Nifty 50; 1-month +10.5% (11.9 pts ahead).",
+            "Closed at ₹5,832.50 on 27 Oct (−0.30%) while the IT sector fell; it's 1.0 ATR above its 20-day average (₹5,644.27) and above a rising 50-day average (₹5,584.75).",
+            "Earnings risk is gone: Q2 FY27 was reported on 15 Oct (revenue +30% YoY, deal wins $633.5M) and the stock has since recovered the ~6% drop that followed."
+          ],
+          "data": [
+            [
+              "Close (10/27)",
+              "₹5,832.50"
+            ],
+            [
+              "3-month vs index",
+              "+15.9 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+1.0 ATR"
+            ],
+            [
+              "ATR",
+              "3.36% of price"
+            ]
+          ],
+          "watch": "Plan B: margins missed in Q2 and IT is weak as a sector; it's at the top of the allowed entry range. Skip it if it opens outside ₹5,754.05–5,871.75.",
+          "sources": [
+            [
+              "Business Standard – Stock Market Close: Sensex ends flat, Nifty at 22,750; pharma, realty, consumer durables outperform (Oct 27, 2026)",
+              "https://www.business-standard.com/markets/news/stock-market-live-october-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-ipo-listing-price-126102700086_1.html"
+            ],
+            [
+              "Free Press Journal – Closing bell: Sensex settles at 73,599, Nifty ends below 22,750 as pharma and realty rally fails to lift benchmarks (Oct 27, 2026)",
+              "https://www.freepressjournal.in/business/stock-market-closing-bell-sensex-settles-at-73599-and-nifty-ends-below-22750-as-pharma-and-realty-rally-fails-to-lift-benchmarks"
+            ],
+            [
+              "BusinessToday – Persistent Systems shares: why this stock fell 6% after Q2 results (Oct 16, 2026; background)",
+              "https://www.businesstoday.in/markets/stocks/story/persistent-systems-shares-why-this-stock-fell-6-after-q2-results-target-prices-562026-2026-10-16"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 5832.5,
+            "date": "2026-10-27",
+            "researchPrice": 5832.5,
+            "researchDate": "2026-10-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹434 cr (min ₹100 cr), price ₹5,832.5"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹5644.27"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+37.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.36% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.36,
+            "sma20": 5644.27,
+            "sma50": 5584.75,
+            "sma200": 5330.8,
+            "rs1m": 11.89,
+            "rs3m": 15.9,
+            "fromHigh52": -11.62,
+            "fromLow52": 37.41,
+            "avgValue20": 4335588106,
+            "extAtr": 0.96
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "ETERNAL",
+          "yahoo": "ETERNAL.NS",
+          "name": "Eternal (Zomato, Blinkit)",
+          "sector": "Consumer Services / Quick commerce",
+          "currency": "INR",
+          "refPrice": 331.0,
+          "refDate": "2026-10-27",
+          "buyLow": 326.9,
+          "buyHigh": 333.05,
+          "target": 342.85,
+          "stop": 322.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (leader near its 20-day average): Eternal is a 3-month leader that has climbed back above its 20- and 50-day averages after Blinkit-driven Q2 results, gaining 1.7% on a flat 27 Oct.",
+          "reasons": [
+            "Q2 FY27 (21 Oct): profit +92% YoY to ₹125 crore, revenue +78%; Blinkit's net order value rose 79.3% to ₹20,940 crore.",
+            "Closed at ₹331.00 on 27 Oct (+1.67%), 0.9 ATR above its 20-day average (₹321.59) and above a rising 50-day average (₹324.27); 4.5% below its 52-week high.",
+            "3-month return +11.9%, 16.2 pts ahead of the Nifty 50, while smallcaps and midcaps outperformed on 27 Oct."
+          ],
+          "data": [
+            [
+              "Close (10/27)",
+              "₹331.00"
+            ],
+            [
+              "3-month vs index",
+              "+16.2 pts"
+            ],
+            [
+              "Distance from 20-day avg",
+              "+0.9 ATR"
+            ],
+            [
+              "ATR",
+              "3.11% of price"
+            ]
+          ],
+          "watch": "Plan B: profit missed estimates and Macquarie stays cautious on valuation; quick-commerce competition is intense. Skip it if it opens outside ₹326.90–333.05.",
+          "sources": [
+            [
+              "Business Standard – Stock Market Close: Sensex ends flat, Nifty at 22,750; pharma, realty, consumer durables outperform (Oct 27, 2026)",
+              "https://www.business-standard.com/markets/news/stock-market-live-october-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-ipo-listing-price-126102700086_1.html"
+            ],
+            [
+              "Kotak Neo – Eternal share price rises 2% after Q2 results; Blinkit NOV jumps 79% (Oct 22, 2026)",
+              "https://www.kotakneo.com/news/stocks/why-is-eternal-share-price-rising-today/"
+            ],
+            [
+              "Inc42 – Eternal's Q2 profit surges 92% YoY to ₹125 Cr (Oct 2026)",
+              "https://inc42.com/buzz/eternals-q2-profit-surges-92-yoy-to-₹125-cr/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 331.0,
+            "date": "2026-10-27",
+            "researchPrice": 331.0,
+            "researchDate": "2026-10-27",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹891 cr (min ₹100 cr), price ₹331.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹321.59"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +1.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+55.7% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.9 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.11% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.11,
+            "sma20": 321.59,
+            "sma50": 324.27,
+            "sma200": 279.69,
+            "rs1m": 1.62,
+            "rs3m": 16.15,
+            "fromHigh52": -4.47,
+            "fromLow52": 55.69,
+            "avgValue20": 8914991798,
+            "extAtr": 0.91
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – Stock market today (Oct. 27, 2026): Dow, S&P 500, Nasdaq rise as tech gains for second day, chip stocks rally",
+          "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-october-27-dow-sp-500-nasdaq-tech-sector-160557664.html"
+        ],
+        [
+          "CNBC – S&P 500 posts back-to-back winning days as chips rally and oil prices slide (Oct. 27, 2026)",
+          "https://www.cnbc.com/2026/10/26/stock-market-today-live-updates.html"
+        ],
+        [
+          "Business Standard – Stock Market Close: Sensex ends flat, Nifty at 22,750; pharma, realty, consumer durables outperform (Oct 27, 2026)",
+          "https://www.business-standard.com/markets/news/stock-market-live-october-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-ipo-listing-price-126102700086_1.html"
+        ]
+      ]
+    },
+    {
       "id": "2026-10-27-daily",
       "horizon": "daily",
       "date": "2026-10-27",
@@ -12391,6 +13375,146 @@ window.ARCHIVE["2026-10"] = {
       "^NSEI": {
         "markPrice": 22749.75,
         "returnPct": -0.02
+      }
+    },
+    "2026-10-29-daily": {
+      "HCA": {
+        "status": "Target hit",
+        "exitPrice": 478.48,
+        "exitDate": "2026-10-29",
+        "maxHigh": 478.6600036621094,
+        "minLow": 464.9200134277344,
+        "markPrice": 478.48,
+        "returnPct": 3.29,
+        "periodClose": 478.08,
+        "periodCloseDate": "2026-10-29",
+        "periodFinal": true,
+        "closeReturnPct": 3.21,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "ADANIPORTS.NS": {
+        "status": "Target hit",
+        "exitPrice": 1814.15,
+        "exitDate": "2026-10-29",
+        "maxHigh": 1872.0,
+        "minLow": 1775.0999755859375,
+        "markPrice": 1814.15,
+        "returnPct": 3.0,
+        "periodClose": 1872.0,
+        "periodCloseDate": "2026-10-29",
+        "periodFinal": true,
+        "closeReturnPct": 6.29,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7720.39,
+        "returnPct": -0.3
+      },
+      "^NSEI": {
+        "markPrice": 22936.75,
+        "returnPct": 1.05
+      }
+    },
+    "2026-10-28-daily": {
+      "SNPS": {
+        "status": "Expired",
+        "exitPrice": 481.8900146484375,
+        "exitDate": "2026-10-28",
+        "maxHigh": 487.3599853515625,
+        "minLow": 467.239990234375,
+        "markPrice": 481.89,
+        "returnPct": 1.57,
+        "periodClose": 481.89,
+        "periodCloseDate": "2026-10-28",
+        "periodFinal": true,
+        "closeReturnPct": 1.57,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "NTAP": {
+        "status": "Expired",
+        "exitPrice": 223.66000366210938,
+        "exitDate": "2026-10-28",
+        "maxHigh": 230.0,
+        "minLow": 222.9199981689453,
+        "markPrice": 223.66,
+        "returnPct": -1.72,
+        "periodClose": 223.66,
+        "periodCloseDate": "2026-10-28",
+        "periodFinal": true,
+        "closeReturnPct": -1.72,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "TMO": {
+        "status": "Expired",
+        "exitPrice": 704.1500244140625,
+        "exitDate": "2026-10-28",
+        "maxHigh": 710.8400268554688,
+        "minLow": 691.030029296875,
+        "markPrice": 704.15,
+        "returnPct": 1.61,
+        "periodClose": 704.15,
+        "periodCloseDate": "2026-10-28",
+        "periodFinal": true,
+        "closeReturnPct": 1.61,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "DIVISLAB.NS": {
+        "status": "Expired",
+        "exitPrice": 9558.5,
+        "exitDate": "2026-10-28",
+        "maxHigh": 9699.5,
+        "minLow": 9370.0,
+        "markPrice": 9558.5,
+        "returnPct": 0.56,
+        "periodClose": 9558.5,
+        "periodCloseDate": "2026-10-28",
+        "periodFinal": true,
+        "closeReturnPct": 0.56,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "PERSISTENT.NS": {
+        "status": "Stopped out",
+        "exitPrice": 5665.8,
+        "exitDate": "2026-10-28",
+        "maxHigh": 5872.5,
+        "minLow": 5650.0,
+        "markPrice": 5665.8,
+        "returnPct": -2.86,
+        "periodClose": 5848.0,
+        "periodCloseDate": "2026-10-28",
+        "periodFinal": true,
+        "closeReturnPct": 0.27,
+        "targetHit": false,
+        "stopHit": true
+      },
+      "ETERNAL.NS": {
+        "status": "Expired",
+        "exitPrice": 326.0,
+        "exitDate": "2026-10-28",
+        "maxHigh": 331.75,
+        "minLow": 323.79998779296875,
+        "markPrice": 326.0,
+        "returnPct": -1.51,
+        "periodClose": 326.0,
+        "periodCloseDate": "2026-10-28",
+        "periodFinal": true,
+        "closeReturnPct": -1.51,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7743.98,
+        "returnPct": 0.28
+      },
+      "^NSEI": {
+        "markPrice": 22698.85,
+        "returnPct": -0.22
       }
     }
   }

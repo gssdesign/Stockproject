@@ -5,6 +5,54 @@ window.ARCHIVE_INDEX = {
       "month": "2026-10",
       "batches": [
         {
+          "id": "2026-10-29-daily",
+          "horizon": "daily",
+          "date": "2026-10-29",
+          "expires": "2026-10-29",
+          "markets": {
+            "US": {
+              "n": 1,
+              "priced": 1,
+              "finished": 1,
+              "hits": 1,
+              "sumExpected": 3.2943,
+              "sumCloseRet": 3.208
+            },
+            "IN": {
+              "n": 1,
+              "priced": 1,
+              "finished": 1,
+              "hits": 1,
+              "sumExpected": 3.0006,
+              "sumCloseRet": 6.2851
+            }
+          }
+        },
+        {
+          "id": "2026-10-28-daily",
+          "horizon": "daily",
+          "date": "2026-10-28",
+          "expires": "2026-10-28",
+          "markets": {
+            "US": {
+              "n": 3,
+              "priced": 3,
+              "finished": 3,
+              "hits": 0,
+              "sumExpected": 11.1088,
+              "sumCloseRet": 1.4581
+            },
+            "IN": {
+              "n": 3,
+              "priced": 3,
+              "finished": 3,
+              "hits": 0,
+              "sumExpected": 10.4502,
+              "sumCloseRet": -0.6872
+            }
+          }
+        },
+        {
           "id": "2026-10-27-daily",
           "horizon": "daily",
           "date": "2026-10-27",

@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-14-daily",
+      "horizon": "daily",
+      "date": "2026-12-14",
+      "horizonDays": 1,
+      "expires": "2026-12-14",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7066.17,
+          "summary": "Risk-off: the S&P 500 closed at 7,066.17 on 2026-12-11 (+0.3%), below its 50-day (7,510) and 200-day (7,374) averages. This is a Plan B list (max 3 in risk-off): no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). The learned daily US target (1.12 ATR) is in force. Accenture, Micron, Nike and General Mills report on 17 Dec."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25921.8,
+          "summary": "Risk-on: the Nifty 50 closed at 25,921.80 on 2026-12-11 (+0.8%), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "SN",
+          "yahoo": "SN",
+          "name": "SharkNinja",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 241.23,
+          "refDate": "2026-12-11",
+          "buyLow": 237.46,
+          "buyHigh": 243.11,
+          "target": 250.89,
+          "stop": 233.22,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): the strongest 3-month leader in the screen, now back within 1 ATR of its 20-day average.",
+          "reasons": [
+            "Up 49.5 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $241.23 on 2026-12-11, 0.3 ATR above its 20-day average ($238.11).",
+            "Fell 2.3% on 11 Dec while the S&P 500 edged up 0.3% to 7,066.17; it is up about 50 pts on the S&P 500 over 3 months after a strong Q3 and new product launches."
+          ],
+          "data": [
+            [
+              "Close (12/11)",
+              "$241.23"
+            ],
+            [
+              "3-month vs index",
+              "+49.5 pts"
+            ],
+            [
+              "20-day avg",
+              "$238.11"
+            ],
+            [
+              "11/12 move",
+              "-2.3%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Accenture, Micron, Nike and General Mills report on 17 Dec, which can move the wider market later this week.",
+          "sources": [
+            [
+              "Yahoo Finance – SharkNinja (SN) quote",
+              "https://finance.yahoo.com/quote/SN/"
+            ],
+            [
+              "SharkNinja – Investor relations",
+              "https://ir.sharkninja.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "DD",
+          "yahoo": "DD",
+          "name": "DuPont",
+          "sector": "Industrials",
+          "currency": "USD",
+          "refPrice": 154.78,
+          "refDate": "2026-12-11",
+          "buyLow": 153.07,
+          "buyHigh": 155.64,
+          "target": 159.17,
+          "stop": 151.14,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a materials leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 31.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $154.78 on 2026-12-11, 0.2 ATR above its 20-day average ($154.08).",
+            "Rose 1.8% on 11 Dec as the S&P 500 edged up 0.3% to 7,066.17; it has held its 3-month gains through the market pullback."
+          ],
+          "data": [
+            [
+              "Close (12/11)",
+              "$154.78"
+            ],
+            [
+              "3-month vs index",
+              "+31.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$154.08"
+            ],
+            [
+              "11/12 move",
+              "+1.8%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Accenture, Micron, Nike and General Mills report on 17 Dec, which can move the wider market later this week.",
+          "sources": [
+            [
+              "Yahoo Finance – DuPont (DD) quote",
+              "https://finance.yahoo.com/quote/DD/"
+            ],
+            [
+              "DuPont – Investor relations",
+              "https://www.investors.dupont.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "EW",
+          "yahoo": "EW",
+          "name": "Edwards Lifesciences",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 105.83,
+          "refDate": "2026-12-11",
+          "buyLow": 104.86,
+          "buyHigh": 106.32,
+          "target": 108.32,
+          "stop": 103.77,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a heart-valve leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 31.0 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $105.83 on 2026-12-11, 0.1 ATR above its 20-day average ($105.65).",
+            "Rose 0.7% on 11 Dec as the S&P 500 edged up 0.3% to 7,066.17; health care has held up better than the index this month."
+          ],
+          "data": [
+            [
+              "Close (12/11)",
+              "$105.83"
+            ],
+            [
+              "3-month vs index",
+              "+31.0 pts"
+            ],
+            [
+              "20-day avg",
+              "$105.65"
+            ],
+            [
+              "11/12 move",
+              "+0.7%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Accenture, Micron, Nike and General Mills report on 17 Dec, which can move the wider market later this week.",
+          "sources": [
+            [
+              "Yahoo Finance – Edwards Lifesciences (EW) quote",
+              "https://finance.yahoo.com/quote/EW/"
+            ],
+            [
+              "Edwards Lifesciences – Investor relations",
+              "https://ir.edwards.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "LAURUSLABS",
+          "yahoo": "LAURUSLABS.NS",
+          "name": "Laurus Labs Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 2724.0,
+          "refDate": "2026-12-11",
+          "buyLow": 2692.55,
+          "buyHigh": 2739.75,
+          "target": 2814.45,
+          "stop": 2657.15,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 30 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹2,724.00 on 2026-12-11, above a rising 50-day average (₹2,291.64).",
+            "Relative strength: +30.2 pts vs the Nifty 50 over 3 months and +9.5 pts over 1 month.",
+            "Position: 2.7 ATR above its 20-day average (₹2,511.80), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/11)",
+              "₹2,724.00"
+            ],
+            [
+              "3-month vs index",
+              "+30.2 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.5 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.7 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Laurus Labs Ltd. (LAURUSLABS.NS) quote",
+              "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "PNB",
+          "yahoo": "PNB.NS",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 150.95,
+          "refDate": "2026-12-11",
+          "buyLow": 149.25,
+          "buyHigh": 151.8,
+          "target": 155.9,
+          "stop": 147.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 20 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹150.95 on 2026-12-11, above a rising 50-day average (₹132.15).",
+            "Relative strength: +20.4 pts vs the Nifty 50 over 3 months and +6.4 pts over 1 month.",
+            "Position: 0.3 ATR above its 20-day average (₹149.57), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/11)",
+              "₹150.95"
+            ],
+            [
+              "3-month vs index",
+              "+20.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+6.4 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+              "https://finance.yahoo.com/quote/PNB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "BANKINDIA",
+          "yahoo": "BANKINDIA.NS",
+          "name": "Bank of India",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 179.1,
+          "refDate": "2026-12-11",
+          "buyLow": 176.85,
+          "buyHigh": 180.25,
+          "target": 185.6,
+          "stop": 174.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 17 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹179.10 on 2026-12-11, above a rising 50-day average (₹147.10).",
+            "Relative strength: +17.5 pts vs the Nifty 50 over 3 months and +16.3 pts over 1 month.",
+            "Position: 2.4 ATR above its 20-day average (₹165.33), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/11)",
+              "₹179.10"
+            ],
+            [
+              "3-month vs index",
+              "+17.5 pts"
+            ],
+            [
+              "1-month vs index",
+              "+16.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Bank of India (BANKINDIA.NS) quote",
+              "https://finance.yahoo.com/quote/BANKINDIA.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-14-weekly",
       "horizon": "weekly",
       "date": "2026-12-14",

@@ -80,7 +80,65 @@ window.PICKS = {
               "Yahoo Finance – S&P 500 (^GSPC) quote",
               "https://finance.yahoo.com/quote/%5EGSPC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 241.23,
+            "date": "2026-12-11",
+            "researchPrice": 241.23,
+            "researchDate": "2026-12-11",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $630M (min $50M), price $241.23"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $238.11"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +13.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+149.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.91% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.91,
+            "sma20": 238.11,
+            "sma50": 215.82,
+            "sma200": 158.41,
+            "rs1m": 13.56,
+            "rs3m": 49.49,
+            "fromHigh52": -10.43,
+            "fromLow52": 149.05,
+            "avgValue20": 629745554,
+            "extAtr": 0.33
+          }
         },
         {
           "market": "US",
@@ -136,7 +194,65 @@ window.PICKS = {
               "Yahoo Finance – S&P 500 (^GSPC) quote",
               "https://finance.yahoo.com/quote/%5EGSPC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 154.78,
+            "date": "2026-12-11",
+            "researchPrice": 154.78,
+            "researchDate": "2026-12-11",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $206M (min $50M), price $154.78"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $154.08"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.7 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+28.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.77% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.77,
+            "sma20": 154.08,
+            "sma50": 144.78,
+            "sma200": 140.17,
+            "rs1m": 6.73,
+            "rs3m": 31.8,
+            "fromHigh52": -4.81,
+            "fromLow52": 28.41,
+            "avgValue20": 206196790,
+            "extAtr": 0.16
+          }
         },
         {
           "market": "US",
@@ -192,7 +308,65 @@ window.PICKS = {
               "Yahoo Finance – S&P 500 (^GSPC) quote",
               "https://finance.yahoo.com/quote/%5EGSPC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 105.83,
+            "date": "2026-12-11",
+            "researchPrice": 105.83,
+            "researchDate": "2026-12-11",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $397M (min $50M), price $105.83"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $105.65"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +7.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+41.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.29% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.29,
+            "sma20": 105.65,
+            "sma50": 97.47,
+            "sma200": 88.77,
+            "rs1m": 7.28,
+            "rs3m": 31.02,
+            "fromHigh52": -2.85,
+            "fromLow52": 41.75,
+            "avgValue20": 397159526,
+            "extAtr": 0.08
+          }
         },
         {
           "market": "IN",
@@ -240,7 +414,65 @@ window.PICKS = {
               "Yahoo Finance – Laurus Labs Ltd. (LAURUSLABS.NS) quote",
               "https://finance.yahoo.com/quote/LAURUSLABS.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 2724.0,
+            "date": "2026-12-11",
+            "researchPrice": 2724.0,
+            "researchDate": "2026-12-11",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹637 cr (min ₹100 cr), price ₹2,724.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹2511.8"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +9.5 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+196.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.7 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.89% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.89,
+            "sma20": 2511.8,
+            "sma50": 2291.64,
+            "sma200": 1653.62,
+            "rs1m": 9.5,
+            "rs3m": 30.23,
+            "fromHigh52": -1.89,
+            "fromLow52": 196.75,
+            "avgValue20": 6374212804,
+            "extAtr": 2.7
+          }
         },
         {
           "market": "IN",
@@ -288,7 +520,65 @@ window.PICKS = {
               "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
               "https://finance.yahoo.com/quote/PNB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 150.95,
+            "date": "2026-12-11",
+            "researchPrice": 150.95,
+            "researchDate": "2026-12-11",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹532 cr (min ₹100 cr), price ₹150.95"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹149.57"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+53.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.85% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.85,
+            "sma20": 149.57,
+            "sma50": 132.15,
+            "sma200": 116.89,
+            "rs1m": 6.36,
+            "rs3m": 20.45,
+            "fromHigh52": -3.54,
+            "fromLow52": 53.25,
+            "avgValue20": 5324664379,
+            "extAtr": 0.32
+          }
         },
         {
           "market": "IN",
@@ -336,7 +626,65 @@ window.PICKS = {
               "Yahoo Finance – Bank of India (BANKINDIA.NS) quote",
               "https://finance.yahoo.com/quote/BANKINDIA.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 179.1,
+            "date": "2026-12-11",
+            "researchPrice": 179.1,
+            "researchDate": "2026-12-11",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹257 cr (min ₹100 cr), price ₹179.1"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹165.33"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +16.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+44.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.4 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.17% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.66 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.17,
+            "sma20": 165.33,
+            "sma50": 147.1,
+            "sma200": 145.86,
+            "rs1m": 16.28,
+            "rs3m": 17.47,
+            "fromHigh52": -2.66,
+            "fromLow52": 44.86,
+            "avgValue20": 2572755913,
+            "extAtr": 2.43
+          }
         }
       ],
       "marketSources": [

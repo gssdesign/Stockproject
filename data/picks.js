@@ -4,6 +4,39 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-14-weekly",
+      "horizon": "weekly",
+      "date": "2026-12-14",
+      "horizonDays": 7,
+      "expires": "2026-12-21",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7066.17,
+          "summary": "Risk-off: the S&P 500 closed at 7,066.17 on 2026-12-11, below its 50-day (7,510) and 200-day (7,374) averages after a 2.9% drop on 10 Dec. No picks this week: no stock that passes every weekly check had a dated catalyst we could confirm from a reputable source within the last 7 days (the analyst upgrades found were for stocks outside the screen, failing a hard check, or not confirmable as this week's news), and the list is never padded. Accenture, General Mills, Micron and Nike report on 17 Dec."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25921.8,
+          "summary": "Risk-on: the Nifty 50 closed at 25,921.80 on 2026-12-11, above its rising 50-day (24,188) and 200-day (24,008) averages. No picks this week: no stock that passes every weekly check had a fresh, dated catalyst confirmed by a reputable source, and the list is never padded."
+        }
+      },
+      "picks": [],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-11-daily",
       "horizon": "daily",
       "date": "2026-12-11",

@@ -414,7 +414,65 @@ window.PICKS = {
               "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
               "https://finance.yahoo.com/quote/DIVISLAB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 12895.0,
+            "date": "2026-12-14",
+            "researchPrice": 12895.0,
+            "researchDate": "2026-12-14",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹762 cr (min ₹100 cr), price ₹12,895.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹12028.48"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +9.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+128.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.8 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.44% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.44,
+            "sma20": 12028.48,
+            "sma50": 10647.36,
+            "sma200": 8099.13,
+            "rs1m": 9.78,
+            "rs3m": 25.24,
+            "fromHigh52": -0.73,
+            "fromLow52": 128.33,
+            "avgValue20": 7616686967,
+            "extAtr": 2.76
+          }
         },
         {
           "market": "IN",

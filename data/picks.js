@@ -4,6 +4,505 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-16-daily",
+      "horizon": "daily",
+      "date": "2026-12-16",
+      "horizonDays": 1,
+      "expires": "2026-12-16",
+      "criteriaVersion": "2026-09-30",
+      "auto": true,
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 6893.46,
+          "summary": "Risk-off: the S&P 500 closed at 6,893.46 on 2026-12-15 (-1.3%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the momentum ranking with no news check. They are the lowest-conviction picks on the site. Learned rule in force: daily target 1.12.",
+          "chartSkipped": {}
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25900.6,
+          "summary": "Risk-on: the Nifty 50 closed at 25,900.60 on 2026-12-15 (-0.1%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the momentum ranking with no news check. They are the lowest-conviction picks on the site. NSE surveillance (ASM/GSM) and F&O-ban lists are not checked by the automatic run.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "SN",
+          "yahoo": "SN",
+          "name": "SharkNinja",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 243.33,
+          "refDate": "2026-12-15",
+          "buyLow": 239.56,
+          "buyHigh": 245.21,
+          "target": 252.98,
+          "stop": 235.32,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 51 pts more than the S&P 500 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at $243.33 on 2026-12-15, above a rising 50-day average ($218.16).",
+            "Relative strength: +51.3 pts vs the S&P 500 over 3 months and +16.3 pts over 1 month.",
+            "Position: 0.4 ATR above its 20-day average ($239.75), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/15)",
+              "$243.33"
+            ],
+            [
+              "3-month vs index",
+              "+51.3 pts"
+            ],
+            [
+              "1-month vs index",
+              "+16.3 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – SharkNinja (SN) quote",
+              "https://finance.yahoo.com/quote/SN/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 243.33,
+            "date": "2026-12-15",
+            "researchPrice": 243.33,
+            "researchDate": "2026-12-15",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $637M (min $50M), price $243.33"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $239.75"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +16.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+151.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.4 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.87% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.87,
+            "sma20": 239.75,
+            "sma50": 218.16,
+            "sma200": 159.61,
+            "rs1m": 16.32,
+            "rs3m": 51.29,
+            "fromHigh52": -9.65,
+            "fromLow52": 151.22,
+            "avgValue20": 637487926,
+            "extAtr": 0.38
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "PTC",
+          "yahoo": "PTC",
+          "name": "PTC Inc.",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 196.3,
+          "refDate": "2026-12-15",
+          "buyLow": 195.92,
+          "buyHigh": 196.49,
+          "target": 199.15,
+          "stop": 194.24,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 58 pts more than the S&P 500 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at $196.30 on 2026-12-15, above a rising 50-day average ($195.22).",
+            "Relative strength: +58.4 pts vs the S&P 500 over 3 months and +9.0 pts over 1 month.",
+            "Position: 0.1 ATR above its 20-day average ($196.25), not stretched."
+          ],
+          "data": [
+            [
+              "Close (12/15)",
+              "$196.30"
+            ],
+            [
+              "3-month vs index",
+              "+58.4 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.0 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.1 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – PTC Inc. (PTC) quote",
+              "https://finance.yahoo.com/quote/PTC/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 196.3,
+            "date": "2026-12-15",
+            "researchPrice": 196.3,
+            "researchDate": "2026-12-15",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $282M (min $50M), price $196.3"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $196.25"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +9.0 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+80.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 0.49% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 0.49,
+            "sma20": 196.25,
+            "sma50": 195.22,
+            "sma200": 153.04,
+            "rs1m": 8.99,
+            "rs3m": 58.38,
+            "fromHigh52": -0.43,
+            "fromLow52": 80.92,
+            "avgValue20": 281694849,
+            "extAtr": 0.06
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "BIIB",
+          "yahoo": "BIIB",
+          "name": "Biogen",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 294.4,
+          "refDate": "2026-12-15",
+          "buyLow": 290.32,
+          "buyHigh": 296.44,
+          "target": 304.85,
+          "stop": 285.74,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 45 pts more than the S&P 500 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at $294.40 on 2026-12-15, above a rising 50-day average ($256.32).",
+            "Relative strength: +45.0 pts vs the S&P 500 over 3 months and +25.0 pts over 1 month.",
+            "Position: 1.8 ATR above its 20-day average ($276.57), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/15)",
+              "$294.40"
+            ],
+            [
+              "3-month vs index",
+              "+45.0 pts"
+            ],
+            [
+              "1-month vs index",
+              "+25.0 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.8 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Biogen (BIIB) quote",
+              "https://finance.yahoo.com/quote/BIIB/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 294.4,
+            "date": "2026-12-15",
+            "researchPrice": 294.4,
+            "researchDate": "2026-12-15",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $419M (min $50M), price $294.4"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $276.57"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +25.0 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+83.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.8 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.46% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.46,
+            "sma20": 276.57,
+            "sma50": 256.32,
+            "sma200": 214.08,
+            "rs1m": 25.02,
+            "rs3m": 45.01,
+            "fromHigh52": -5.29,
+            "fromLow52": 83.59,
+            "avgValue20": 418986657,
+            "extAtr": 1.75
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 12920.0,
+          "refDate": "2026-12-15",
+          "buyLow": 12799.05,
+          "buyHigh": 12980.5,
+          "target": 13267.75,
+          "stop": 12662.95,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 27 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹12,920.00 on 2026-12-15, above a rising 50-day average (₹10,719.93).",
+            "Relative strength: +26.6 pts vs the Nifty 50 over 3 months and +9.9 pts over 1 month.",
+            "Position: 2.6 ATR above its 20-day average (₹12,120.48), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/15)",
+              "₹12,920.00"
+            ],
+            [
+              "3-month vs index",
+              "+26.6 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.9 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.6 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "GLENMARK",
+          "yahoo": "GLENMARK.NS",
+          "name": "Glenmark Pharmaceuticals Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 3083.1,
+          "refDate": "2026-12-15",
+          "buyLow": 3045.05,
+          "buyHigh": 3102.1,
+          "target": 3192.45,
+          "stop": 3002.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 17 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹3,083.10 on 2026-12-15, above a rising 50-day average (₹2,558.24).",
+            "Relative strength: +17.3 pts vs the Nifty 50 over 3 months and +13.8 pts over 1 month.",
+            "Position: 2.4 ATR above its 20-day average (₹2,854.50), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/15)",
+              "₹3,083.10"
+            ],
+            [
+              "3-month vs index",
+              "+17.3 pts"
+            ],
+            [
+              "1-month vs index",
+              "+13.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Glenmark Pharmaceuticals Ltd. (GLENMARK.NS) quote",
+              "https://finance.yahoo.com/quote/GLENMARK.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MAHABANK",
+          "yahoo": "MAHABANK.NS",
+          "name": "Bank of Maharashtra",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 104.26,
+          "refDate": "2026-12-15",
+          "buyLow": 102.85,
+          "buyHigh": 104.95,
+          "target": 108.35,
+          "stop": 101.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 13 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹104.26 on 2026-12-15, above a rising 50-day average (₹89.50).",
+            "Relative strength: +13.3 pts vs the Nifty 50 over 3 months and +10.7 pts over 1 month.",
+            "Position: 1.2 ATR above its 20-day average (₹99.85), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/15)",
+              "₹104.26"
+            ],
+            [
+              "3-month vs index",
+              "+13.3 pts"
+            ],
+            [
+              "1-month vs index",
+              "+10.7 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Bank of Maharashtra (MAHABANK.NS) quote",
+              "https://finance.yahoo.com/quote/MAHABANK.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-15-daily",
       "horizon": "daily",
       "date": "2026-12-15",

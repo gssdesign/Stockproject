@@ -462,7 +462,65 @@ window.PICKS = {
               "Yahoo Finance – Bank of India (BANKINDIA.NS) quote",
               "https://finance.yahoo.com/quote/BANKINDIA.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 173.11,
+            "date": "2026-12-14",
+            "researchPrice": 173.11,
+            "researchDate": "2026-12-14",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹255 cr (min ₹100 cr), price ₹173.11"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹166.28"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +11.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+40.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.34% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.67 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.34,
+            "sma20": 166.28,
+            "sma50": 147.96,
+            "sma200": 145.86,
+            "rs1m": 11.83,
+            "rs3m": 12.05,
+            "fromHigh52": -5.92,
+            "fromLow52": 40.01,
+            "avgValue20": 2546070457,
+            "extAtr": 1.18
+          }
         },
         {
           "market": "IN",
@@ -510,7 +568,65 @@ window.PICKS = {
               "Yahoo Finance – Bank of Maharashtra (MAHABANK.NS) quote",
               "https://finance.yahoo.com/quote/MAHABANK.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 103.98,
+            "date": "2026-12-14",
+            "researchPrice": 103.98,
+            "researchDate": "2026-12-14",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹255 cr (min ₹100 cr), price ₹103.98"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹99.24"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +10.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+87.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.51% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.70 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.51,
+            "sma20": 99.24,
+            "sma50": 89.01,
+            "sma200": 81.19,
+            "rs1m": 10.78,
+            "rs3m": 12.3,
+            "fromHigh52": -3.33,
+            "fromLow52": 87.32,
+            "avgValue20": 2553125437,
+            "extAtr": 1.3
+          }
         }
       ],
       "marketSources": [

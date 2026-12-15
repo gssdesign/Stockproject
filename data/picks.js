@@ -4,6 +4,357 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-15-daily",
+      "horizon": "daily",
+      "date": "2026-12-15",
+      "horizonDays": 1,
+      "expires": "2026-12-15",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 6984.58,
+          "summary": "Risk-off: the S&P 500 closed at 6,984.58 on 2026-12-14 (−1.2%), below its 50-day (7,495) and 200-day (7,375) averages. This is a Plan B list (max 3 in risk-off): no screen stock had a fresh catalyst for today, so these are 3-month leaders resting near their 20-day averages ('setup' basis). Only 60 stocks passed the daily screen. The learned daily US target (1.12 ATR) is in force. Accenture, Micron, Nike and General Mills report on 17 Dec."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25931.5,
+          "summary": "Risk-on: the Nifty 50 closed at 25,931.50 on 2026-12-14 (flat), still above its rising 50- and 200-day averages. This is a Chart-only list (CRITERIA §10): no stock had fresh news and fewer than 3 met the Plan B limits, so these are the top 3 of the momentum ranking with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "PTC",
+          "yahoo": "PTC",
+          "name": "PTC Inc.",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 196.45,
+          "refDate": "2026-12-14",
+          "buyLow": 196.05,
+          "buyHigh": 196.65,
+          "target": 199.29,
+          "stop": 194.39,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a design-software leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 55.9 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $196.45 on 2026-12-14, 0.2 ATR above its 20-day average ($196.25).",
+            "Rose 0.1% on 14 Dec while the S&P 500 fell 1.2% to 6,984.58; it is up about 56 pts on the S&P 500 over 3 months."
+          ],
+          "data": [
+            [
+              "Close (12/14)",
+              "$196.45"
+            ],
+            [
+              "3-month vs index",
+              "+55.9 pts"
+            ],
+            [
+              "20-day avg",
+              "$196.25"
+            ],
+            [
+              "14/12 move",
+              "+0.1%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Accenture, Micron, Nike and General Mills report on 17 Dec, which can move the wider market later this week. Its buy zone is very narrow.",
+          "sources": [
+            [
+              "Yahoo Finance – PTC Inc. (PTC) quote",
+              "https://finance.yahoo.com/quote/PTC/"
+            ],
+            [
+              "PTC – Investor relations",
+              "https://investor.ptc.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "DLTR",
+          "yahoo": "DLTR",
+          "name": "Dollar Tree",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 145.93,
+          "refDate": "2026-12-14",
+          "buyLow": 143.72,
+          "buyHigh": 147.04,
+          "target": 151.6,
+          "stop": 141.23,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): a discount-retail leader sitting right on its 20-day average.",
+          "reasons": [
+            "Up 37.3 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $145.93 on 2026-12-14, 0.0 ATR above its 20-day average ($145.83).",
+            "Fell 1.3% on 14 Dec as the S&P 500 fell 1.2% to 6,984.58; discount retailers tend to hold up when shoppers trade down."
+          ],
+          "data": [
+            [
+              "Close (12/14)",
+              "$145.93"
+            ],
+            [
+              "3-month vs index",
+              "+37.3 pts"
+            ],
+            [
+              "20-day avg",
+              "$145.83"
+            ],
+            [
+              "14/12 move",
+              "-1.3%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Accenture, Micron, Nike and General Mills report on 17 Dec, which can move the wider market later this week.",
+          "sources": [
+            [
+              "Yahoo Finance – Dollar Tree (DLTR) quote",
+              "https://finance.yahoo.com/quote/DLTR/"
+            ],
+            [
+              "Dollar Tree – Investor relations",
+              "https://corporate.dollartree.com/investors"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "CBOE",
+          "yahoo": "CBOE",
+          "name": "Cboe Global Markets",
+          "sector": "Financials",
+          "currency": "USD",
+          "refPrice": 367.36,
+          "refDate": "2026-12-14",
+          "buyLow": 362.98,
+          "buyHigh": 369.55,
+          "target": 378.57,
+          "stop": 358.06,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "setup",
+          "thesis": "Plan B (setup): an exchange operator sitting exactly on its 20-day average as volatility rises.",
+          "reasons": [
+            "Up 43.8 pts vs the S&P 500 over 3 months with a rising 50-day average.",
+            "Closed at $367.36 on 2026-12-14, 0.0 ATR above its 20-day average ($367.34).",
+            "Fell 1.9% on 14 Dec as the S&P 500 fell 1.2% to 6,984.58; exchange volumes typically rise when markets swing."
+          ],
+          "data": [
+            [
+              "Close (12/14)",
+              "$367.36"
+            ],
+            [
+              "3-month vs index",
+              "+43.8 pts"
+            ],
+            [
+              "20-day avg",
+              "$367.34"
+            ],
+            [
+              "14/12 move",
+              "-1.9%"
+            ]
+          ],
+          "watch": "Plan B: no fresh stock-specific news, so size it smaller. Skip if it opens outside the buy zone. Accenture, Micron, Nike and General Mills report on 17 Dec, which can move the wider market later this week.",
+          "sources": [
+            [
+              "Yahoo Finance – Cboe Global Markets (CBOE) quote",
+              "https://finance.yahoo.com/quote/CBOE/"
+            ],
+            [
+              "Cboe Global Markets – Investor relations",
+              "https://ir.cboe.com/"
+            ],
+            [
+              "Yahoo Finance – S&P 500 (^GSPC) quote",
+              "https://finance.yahoo.com/quote/%5EGSPC/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 12895.0,
+          "refDate": "2026-12-14",
+          "buyLow": 12769.3,
+          "buyHigh": 12957.85,
+          "target": 13256.4,
+          "stop": 12627.85,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 25 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #1 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹12,895.00 on 2026-12-14, above a rising 50-day average (₹10,647.36).",
+            "Relative strength: +25.2 pts vs the Nifty 50 over 3 months and +9.8 pts over 1 month.",
+            "Position: 2.8 ATR above its 20-day average (₹12,028.48), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/14)",
+              "₹12,895.00"
+            ],
+            [
+              "3-month vs index",
+              "+25.2 pts"
+            ],
+            [
+              "1-month vs index",
+              "+9.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+2.8 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "BANKINDIA",
+          "yahoo": "BANKINDIA.NS",
+          "name": "Bank of India",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 173.11,
+          "refDate": "2026-12-14",
+          "buyLow": 170.8,
+          "buyHigh": 174.25,
+          "target": 179.75,
+          "stop": 168.2,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 12 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #2 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹173.11 on 2026-12-14, above a rising 50-day average (₹147.96).",
+            "Relative strength: +12.1 pts vs the Nifty 50 over 3 months and +11.8 pts over 1 month.",
+            "Position: 1.2 ATR above its 20-day average (₹166.28), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/14)",
+              "₹173.11"
+            ],
+            [
+              "3-month vs index",
+              "+12.1 pts"
+            ],
+            [
+              "1-month vs index",
+              "+11.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Bank of India (BANKINDIA.NS) quote",
+              "https://finance.yahoo.com/quote/BANKINDIA.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "MAHABANK",
+          "yahoo": "MAHABANK.NS",
+          "name": "Bank of Maharashtra",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 103.98,
+          "refDate": "2026-12-14",
+          "buyLow": 102.5,
+          "buyHigh": 104.7,
+          "target": 108.2,
+          "stop": 100.9,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 12 pts more than the Nifty 50 over 3 months, with a rising 50-day average (ranked #3 by the momentum score).",
+          "reasons": [
+            "Trend: closed at ₹103.98 on 2026-12-14, above a rising 50-day average (₹89.01).",
+            "Relative strength: +12.3 pts vs the Nifty 50 over 3 months and +10.8 pts over 1 month.",
+            "Position: 1.3 ATR above its 20-day average (₹99.24), stretched, so the score is penalised."
+          ],
+          "data": [
+            [
+              "Close (12/14)",
+              "₹103.98"
+            ],
+            [
+              "3-month vs index",
+              "+12.3 pts"
+            ],
+            [
+              "1-month vs index",
+              "+10.8 pts"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Bank of Maharashtra (MAHABANK.NS) quote",
+              "https://finance.yahoo.com/quote/MAHABANK.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Yahoo Finance – Punjab National Bank (PNB.NS) quote",
+          "https://finance.yahoo.com/quote/PNB.NS/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-14-daily",
       "horizon": "daily",
       "date": "2026-12-14",

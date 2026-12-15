@@ -5,6 +5,30 @@ window.ARCHIVE_INDEX = {
       "month": "2026-10",
       "batches": [
         {
+          "id": "2026-10-30-daily",
+          "horizon": "daily",
+          "date": "2026-10-30",
+          "expires": "2026-10-30",
+          "markets": {
+            "US": {
+              "n": 1,
+              "priced": 1,
+              "finished": 1,
+              "hits": 0,
+              "sumExpected": 1.8877,
+              "sumCloseRet": 0.3634
+            },
+            "IN": {
+              "n": 1,
+              "priced": 1,
+              "finished": 1,
+              "hits": 1,
+              "sumExpected": 3.2323,
+              "sumCloseRet": 5.4373
+            }
+          }
+        },
+        {
           "id": "2026-10-29-daily",
           "horizon": "daily",
           "date": "2026-10-29",
@@ -642,6 +666,34 @@ window.ARCHIVE_INDEX = {
           },
           "superseded": {
             "by": "2026-10-01-weekly",
+            "reason": "Replaced on 30 Sep 2026 after the stock-selection review: prices were checked against official exchange closes, and several picks failed the new rule checks (trend, relative strength, falling-knife, earnings-risk) in CRITERIA.md."
+          }
+        },
+        {
+          "id": "2026-09-30-monthly",
+          "horizon": "monthly",
+          "date": "2026-09-30",
+          "expires": "2026-10-30",
+          "markets": {
+            "US": {
+              "n": 5,
+              "priced": 5,
+              "finished": 5,
+              "hits": 2,
+              "sumExpected": 40.1008,
+              "sumCloseRet": 8.1923
+            },
+            "IN": {
+              "n": 5,
+              "priced": 5,
+              "finished": 5,
+              "hits": 2,
+              "sumExpected": 35.1751,
+              "sumCloseRet": 4.1621
+            }
+          },
+          "superseded": {
+            "by": "2026-10-01-monthly",
             "reason": "Replaced on 30 Sep 2026 after the stock-selection review: prices were checked against official exchange closes, and several picks failed the new rule checks (trend, relative strength, falling-knife, earnings-risk) in CRITERIA.md."
           }
         }

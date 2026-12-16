@@ -10358,6 +10358,763 @@ window.ARCHIVE["2026-10"] = {
       ]
     },
     {
+      "id": "2026-10-01-monthly",
+      "horizon": "monthly",
+      "date": "2026-10-01",
+      "horizonDays": 30,
+      "expires": "2026-10-31",
+      "criteriaVersion": "2026-09-30",
+      "revisionOf": "2026-09-30-monthly",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7670.84,
+          "summary": "Risk-on: the S&P 500 closed at 7,670.84 on 2026-09-29, above its rising 50-day average (1-month -0.5%, 3-month +2.3%). Leadership is in software/AI, refiners and healthcare. Picks come only from stocks that pass every rule check and have a fresh analyst or business catalyst. Prices are exact exchange closes and will be re-anchored to the 30 Sep close automatically after the US session."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 22620.45,
+          "summary": "Risk-off: the Nifty 50 closed at 22,620.45 on 2026-09-30, below both its 50-day (23,902) and 200-day (24,373) averages (3-month -6.4%), with FIIs selling. Only stocks beating the falling index with a dated catalyst qualify, so this list is shorter than usual. NSE is closed Fri 2 Oct (Gandhi Jayanti)."
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "MSFT",
+          "yahoo": "MSFT",
+          "name": "Microsoft",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 512.9,
+          "refDate": "2026-09-30",
+          "buyLow": 503.92,
+          "buyHigh": 515.89,
+          "target": 551.82,
+          "stop": 488.95,
+          "risk": "Low",
+          "thesis": "One of the last holdout analysts turned bullish, and targets are rising, with steady, low-volatility gains.",
+          "reasons": [
+            "Stifel upgraded it to Buy from Hold on 23 Sep (target $575 from $530), citing Azure growth, Microsoft 365 Copilot adoption and OpenAI-related revenue.",
+            "Piper Sandler raised its target to $610 from $550 on 29 Sep. 52 of 55 analysts rate it Buy (avg target ≈ $576).",
+            "It's up about 34 pts vs the S&P 500 over 3 months and above a rising 50-day average, with low volatility (ATR 2.3%)."
+          ],
+          "data": [
+            [
+              "Close (09/29)",
+              "$508.96"
+            ],
+            [
+              "3-month vs index",
+              "+34.1 pts"
+            ],
+            [
+              "Stifel",
+              "Upgrade to Buy, $575"
+            ],
+            [
+              "Piper target",
+              "$610 (29 Sep)"
+            ]
+          ],
+          "watch": "Q1 FY27 results come in late October, inside this window: reassess before the report. AI capex headlines can swing the stock.",
+          "sources": [
+            [
+              "CNBC – Microsoft will get a boost from Azure and Copilot, Stifel says",
+              "https://www.cnbc.com/2026/09/23/microsoft-will-get-a-boost-from-azure-and-copilot-stifel-says.html"
+            ],
+            [
+              "Bloomberg – Microsoft rises as one of last analyst holdouts gets bullish",
+              "https://www.bloomberg.com/news/articles/2026-09-23/microsoft-rises-as-one-of-last-analyst-holdouts-turns-bullish"
+            ],
+            [
+              "TheStreet – Stifel upgrades Microsoft",
+              "https://www.thestreet.com/investing/stocks/stifel-upgrades-microsoft-stock-rating-price-target-msft"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 512.9,
+            "date": "2026-09-30",
+            "researchPrice": 508.96,
+            "researchDate": "2026-09-29",
+            "diffPct": -0.77,
+            "original": {
+              "refPrice": 508.96,
+              "refDate": "2026-09-29",
+              "buyLow": 500.05,
+              "buyHigh": 511.93,
+              "target": 547.58,
+              "stop": 485.19
+            },
+            "status": "adjusted",
+            "corrected": {
+              "from": 518.19,
+              "note": "reference had been taken while the session was still trading; corrected to the official close"
+            }
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $10,711M (min $50M), price $512.9"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $482.56, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +31.2 pts"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+46.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.3% of price (max 4.5% for monthly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 2.00 (min 2.0)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.3,
+            "sma20": 500.5,
+            "sma50": 482.56,
+            "sma200": 432.45,
+            "rs1m": 1.56,
+            "rs3m": 31.22,
+            "fromHigh52": -7.37,
+            "fromLow52": 46.88,
+            "avgValue20": 10710936229
+          },
+          "eventRisk": "Earnings on 2026-10-28, inside the holding window"
+        },
+        {
+          "market": "US",
+          "symbol": "TMO",
+          "yahoo": "TMO",
+          "name": "Thermo Fisher Scientific",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 675.05,
+          "refDate": "2026-09-30",
+          "buyLow": 661.72,
+          "buyHigh": 677.17,
+          "target": 723.5,
+          "stop": 642.43,
+          "risk": "Low–Medium",
+          "thesis": "A low-volatility healthcare leader with an upgrade and target raises this month.",
+          "reasons": [
+            "UBS upgraded it to Buy from Neutral (8 Sep), raising its target to $730 from $540. Deutsche Bank raised its target to $720 from $635 (25 Sep).",
+            "Management keeps FY26 EPS guidance of $24.93–25.33. The stock is up 47% in a year.",
+            "It's up about 33 pts vs the S&P 500 over 3 months, above a rising 50-day average, with ATR of only 2.3%."
+          ],
+          "data": [
+            [
+              "Close (09/29)",
+              "$679.61"
+            ],
+            [
+              "3-month vs index",
+              "+33.3 pts"
+            ],
+            [
+              "UBS",
+              "Upgrade to Buy, $730"
+            ],
+            [
+              "Deutsche target",
+              "$720 (25 Sep)"
+            ]
+          ],
+          "watch": "Q3 results on 21 Oct fall inside this window: reassess before the report. Bernstein stays at Hold (26 Sep).",
+          "sources": [
+            [
+              "Yahoo Finance – Why analysts are watching Thermo Fisher",
+              "https://finance.yahoo.com/news/why-analysts-closely-watching-thermo-020838610.html"
+            ],
+            [
+              "Thermo Fisher – Investor relations",
+              "https://ir.thermofisher.com/investors/overview/default.aspx"
+            ],
+            [
+              "Simply Wall St – Thermo Fisher forecast",
+              "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nyse-tmo/thermo-fisher-scientific/future"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 675.05,
+            "date": "2026-09-30",
+            "researchPrice": 679.61,
+            "researchDate": "2026-09-29",
+            "diffPct": 0.68,
+            "status": "adjusted",
+            "original": {
+              "refPrice": 681.37,
+              "refDate": "2026-09-30",
+              "buyLow": 667.92,
+              "buyHigh": 683.51,
+              "target": 730.27,
+              "stop": 648.44
+            },
+            "corrected": {
+              "from": 681.37,
+              "note": "reference had been taken while the session was still trading; corrected to the official close"
+            }
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,472M (min $50M), price $675.05"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $613.28, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +29.2 pts"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+55.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+2.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.27% of price (max 4.5% for monthly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 2.00 (min 2.0)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.27,
+            "sma20": 642.25,
+            "sma50": 613.28,
+            "sma200": 541.81,
+            "rs1m": 9.84,
+            "rs3m": 29.25,
+            "fromHigh52": -1.26,
+            "fromLow52": 55.09,
+            "avgValue20": 1472330249
+          },
+          "eventRisk": "Earnings on 2026-10-21, inside the holding window"
+        },
+        {
+          "market": "US",
+          "symbol": "MPC",
+          "yahoo": "MPC",
+          "name": "Marathon Petroleum",
+          "sector": "Energy / Refining",
+          "currency": "USD",
+          "refPrice": 395.42,
+          "refDate": "2026-09-30",
+          "buyLow": 384.48,
+          "buyHigh": 399.06,
+          "target": 442.79,
+          "stop": 366.27,
+          "risk": "Medium",
+          "thesis": "The leader in the market's strongest sector, while refining margins sit near records.",
+          "reasons": [
+            "The US 3-2-1 crack spread was about $73/bbl on 22 Sep, near the all-time record. The August average ($65.61) was the highest monthly figure since 2006.",
+            "It's up about 51 pts vs the S&P 500 over 3 months, and within 1 ATR of its 20-day average after a pullback from the Sep high.",
+            "Q3 profits will reflect record margins. Results come after this window (early November)."
+          ],
+          "data": [
+            [
+              "Close (09/29)",
+              "$392.03"
+            ],
+            [
+              "3-month vs index",
+              "+51.0 pts"
+            ],
+            [
+              "3-2-1 crack (22 Sep)",
+              "$73.12/bbl"
+            ],
+            [
+              "From 52-week high",
+              "-9.1%"
+            ]
+          ],
+          "watch": "A Gulf ceasefire or a US diesel-export ban would compress margins fast. Don't also hold PSX (weekly) in size.",
+          "sources": [
+            [
+              "thetrading.tools – 3-2-1 crack spread",
+              "https://www.thetrading.tools/crack-spread"
+            ],
+            [
+              "Seeking Alpha – biggest one-month energy gainers (Sep)",
+              "https://seekingalpha.com/news/4647494-these-10-energy-stocks-posted-the-biggest-one-month-gains-as-september-ends"
+            ],
+            [
+              "Forbes – Refining stocks soar as crack spread hits record",
+              "https://www.forbes.com/sites/garthfriesen/2026/07/23/refining-stocks-soar-as-crack-spread-hits-record-high-in-2026/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 395.42,
+            "date": "2026-09-30",
+            "researchPrice": 392.03,
+            "researchDate": "2026-09-29",
+            "diffPct": -0.86,
+            "original": {
+              "refPrice": 392.03,
+              "refDate": "2026-09-29",
+              "buyLow": 381.19,
+              "buyHigh": 395.64,
+              "target": 439.0,
+              "stop": 363.13
+            },
+            "status": "adjusted",
+            "corrected": {
+              "from": 398.83,
+              "note": "reference had been taken while the session was still trading; corrected to the official close"
+            }
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $1,216M (min $50M), price $395.42"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $361.16, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +47.0 pts"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+144.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "-0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.61% of price (max 4.5% for monthly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 2.00 (min 2.0)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.61,
+            "sma20": 397.95,
+            "sma50": 361.16,
+            "sma200": 259.36,
+            "rs1m": 6.37,
+            "rs3m": 47.04,
+            "fromHigh52": -8.27,
+            "fromLow52": 144.19,
+            "avgValue20": 1215955455
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "GILD",
+          "yahoo": "GILD",
+          "name": "Gilead Sciences",
+          "sector": "Health Care / Biotech",
+          "currency": "USD",
+          "refPrice": 149.05,
+          "refDate": "2026-09-30",
+          "buyLow": 146.4,
+          "buyHigh": 149.93,
+          "target": 160.54,
+          "stop": 141.98,
+          "risk": "Low–Medium",
+          "thesis": "A steady large-cap biotech with its HIV-prevention franchise widening and a raised target.",
+          "reasons": [
+            "HSBC raised its target to $175 from $155 (10 Sep).",
+            "It expanded lenacapavir licensing to a once-yearly PrEP formulation (16 Sep) and agreed a PAHO access pathway for 14 countries (15 Sep).",
+            "It's up about 17 pts vs the S&P 500 over 3 months and above a rising 50-day average, with ATR of 2.4%."
+          ],
+          "data": [
+            [
+              "Close (09/29)",
+              "$151.28"
+            ],
+            [
+              "3-month vs index",
+              "+17.4 pts"
+            ],
+            [
+              "HSBC target",
+              "$175 (from $155)"
+            ],
+            [
+              "Lenacapavir",
+              "Once-yearly PrEP in Phase 3"
+            ]
+          ],
+          "watch": "Q3 results come in late October, inside this window: reassess before them. Drug-pricing policy headlines are the main risk.",
+          "sources": [
+            [
+              "Gilead – Newsroom",
+              "https://www.gilead.com/news"
+            ],
+            [
+              "Yahoo Finance – Can lenacapavir power Gilead's next growth phase?",
+              "https://finance.yahoo.com/healthcare/articles/lenacapavir-power-gilead-sciences-gild-235203626.html"
+            ],
+            [
+              "CNBC – Gilead quote and news",
+              "https://www.cnbc.com/quotes/GILD"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 149.05,
+            "date": "2026-09-30",
+            "researchPrice": 151.28,
+            "researchDate": "2026-09-29",
+            "diffPct": 1.5,
+            "original": {
+              "refPrice": 151.28,
+              "refDate": "2026-09-29",
+              "buyLow": 148.59,
+              "buyHigh": 152.18,
+              "target": 162.94,
+              "stop": 144.1
+            },
+            "status": "adjusted",
+            "corrected": {
+              "from": 150.27,
+              "note": "reference had been taken while the session was still trading; corrected to the official close"
+            }
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $883M (min $50M), price $149.05"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg $142.57, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +16.1 pts"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+37.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "-0.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.35% of price (max 4.5% for monthly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 2.00 (min 2.0)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.35,
+            "sma20": 149.09,
+            "sma50": 142.57,
+            "sma200": 136.44,
+            "rs1m": 2.3,
+            "rs3m": 16.07,
+            "fromHigh52": -5.24,
+            "fromLow52": 37.42,
+            "avgValue20": 883304932
+          },
+          "eventRisk": "Earnings on 2026-10-29, inside the holding window"
+        },
+        {
+          "market": "IN",
+          "symbol": "PAYTM",
+          "yahoo": "PAYTM.NS",
+          "name": "One 97 Communications (Paytm)",
+          "sector": "Financial Services / Fintech",
+          "currency": "INR",
+          "refPrice": 1678.0,
+          "refDate": "2026-09-30",
+          "buyLow": 1633.15,
+          "buyHigh": 1692.95,
+          "target": 1872.4,
+          "stop": 1558.35,
+          "risk": "High",
+          "thesis": "A new UPI merchant fee starts inside this window, and the leader has pulled back from its high.",
+          "reasons": [
+            "NPCI will apply a 0.4% merchant discount rate on person-to-merchant UPI payments above ₹2,000 from 15 Oct 2026. That's a direct revenue line for Paytm.",
+            "Bernstein made it a top pick (target ₹2,200). Jefferies raised to ₹2,100 from ₹1,600, and Ambit rates it Buy (₹2,100).",
+            "It's up about 44 pts vs the Nifty over 3 months and has pulled back about 7% from its 11 Sep post-listing high of ₹1,807.50."
+          ],
+          "data": [
+            [
+              "Close (09/30)",
+              "₹1,678.0"
+            ],
+            [
+              "3-month vs index",
+              "+43.8 pts"
+            ],
+            [
+              "UPI MDR",
+              "0.4% from 15 Oct"
+            ],
+            [
+              "Broker targets",
+              "₹2,100–2,200"
+            ]
+          ],
+          "watch": "It's volatile (ATR 3.6%) and depends on the regulator. If the MDR start is delayed, the thesis weakens. Q2 results come in late October.",
+          "sources": [
+            [
+              "BusinessToday – Paytm hits 52-week high; brokerage expects IPO price",
+              "https://www.businesstoday.in/markets/stocks/story/paytm-shares-hit-52-week-high-brokerage-expects-stock-to-cross-ipo-price-554904-2026-09-11"
+            ],
+            [
+              "BusinessToday – Paytm shares to rally to ₹1,800?",
+              "https://www.businesstoday.in/markets/story/paytm-shares-to-rally-to-rs-1800-analyst-decode-strong-momentum-should-you-buy-551502-2026-08-26"
+            ],
+            [
+              "BusinessToday – Paytm jumps 5%, company clarifies on AI report",
+              "https://www.businesstoday.in/markets/stocks/story/paytm-shares-jump-5-to-hit-52-week-high-company-clarifies-on-ai-report-554234-2026-09-09"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1678.0,
+            "date": "2026-09-30",
+            "researchPrice": 1678.0,
+            "researchDate": "2026-09-30",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹744 cr (min ₹100 cr), price ₹1,678.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg ₹1605.66, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +43.8 pts"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+80.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "-0.9 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.56% of price (max 4.5% for monthly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 2.00 (min 2.0)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.56,
+            "sma20": 1733.73,
+            "sma50": 1605.66,
+            "sma200": 1273.44,
+            "rs1m": 8.78,
+            "rs3m": 43.81,
+            "fromHigh52": -9.57,
+            "fromLow52": 80.31,
+            "avgValue20": 7442140171
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "LAURUSLABS",
+          "yahoo": "LAURUSLABS.NS",
+          "name": "Laurus Labs",
+          "sector": "Healthcare / Pharma CDMO",
+          "currency": "INR",
+          "refPrice": 1980.0,
+          "refDate": "2026-09-30",
+          "buyLow": 1945.25,
+          "buyHigh": 1991.6,
+          "target": 2130.5,
+          "stop": 1887.4,
+          "risk": "Medium",
+          "thesis": "Record highs backed by earnings, with Q2 results due inside the window.",
+          "reasons": [
+            "Q1 FY27 revenue was ₹2,026 cr (+29% YoY) and net profit ₹368 cr (+126% YoY).",
+            "It set successive all-time highs on 21–24 Sep (₹2,050) and closed at ₹1,980 on 30 Sep, a shallow pullback.",
+            "It's up about 35 pts vs the Nifty over 3 months and above a rising 50-day average, in a falling market."
+          ],
+          "data": [
+            [
+              "Close (09/30)",
+              "₹1,980.0"
+            ],
+            [
+              "3-month vs index",
+              "+34.8 pts"
+            ],
+            [
+              "Q1 FY27 profit",
+              "₹368 cr (+126%)"
+            ],
+            [
+              "All-time high",
+              "₹2,050 (24 Sep)"
+            ]
+          ],
+          "watch": "Q2 FY27 results come in late October: reassess before them. After a 96% six-month run, any earnings miss would be punished.",
+          "sources": [
+            [
+              "Business Standard – Laurus Labs company page",
+              "https://www.business-standard.com/company/laurus-labs-45955.html"
+            ],
+            [
+              "Screener – Laurus Labs financials",
+              "https://www.screener.in/company/LAURUSLABS/consolidated/"
+            ],
+            [
+              "Trendlyne – Laurus Labs",
+              "https://trendlyne.com/equity/4984/LAURUSLABS/laurus-labs-ltd/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1980.0,
+            "date": "2026-09-30",
+            "researchPrice": 1980.0,
+            "researchDate": "2026-09-30",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹317 cr (min ₹100 cr), price ₹1,980.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 50-day avg ₹1873.1, 50-day avg rising"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "3-month return vs index +34.8 pts"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+139.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.5 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.34% of price (max 4.5% for monthly)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 2.00 (min 2.0)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.34,
+            "sma20": 1957.37,
+            "sma50": 1873.1,
+            "sma200": 1358.28,
+            "rs1m": 12.42,
+            "rs3m": 34.81,
+            "fromHigh52": -3.66,
+            "fromLow52": 139.35,
+            "avgValue20": 3166146382
+          },
+          "eventRisk": "Earnings on 2026-10-22, inside the holding window"
+        }
+      ],
+      "marketSources": [
+        [
+          "Business Standard – Stock market live, Sep 30, 2026",
+          "https://www.business-standard.com/markets/news/stock-market-live-september-30-sensex-today-nifty-gift-nifty-crude-oil-price-adroit-industries-share-ipo-today-126093000100_1.html"
+        ],
+        [
+          "ZeeBiz – NSE/BSE holidays October 2026",
+          "https://www.zeebiz.com/market-news/news-stock-market-holiday-october-2026-nse-bse-to-remain-closed-for-11-days-check-full-list-402881"
+        ],
+        [
+          "Yahoo Finance – Stock market news for Sep 29, 2026",
+          "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-sep-29-083000758.html"
+        ]
+      ]
+    },
+    {
       "id": "2026-10-01-daily-v2",
       "horizon": "daily",
       "date": "2026-10-01",
@@ -13817,6 +14574,106 @@ window.ARCHIVE["2026-10"] = {
       "^NSEI": {
         "markPrice": 23053.1,
         "returnPct": 0.51
+      }
+    },
+    "2026-10-01-monthly": {
+      "MSFT": {
+        "status": "Expired",
+        "exitPrice": 521.9099731445312,
+        "exitDate": "2026-10-30",
+        "maxHigh": 551.1500244140625,
+        "minLow": 513.6599731445312,
+        "markPrice": 521.91,
+        "returnPct": 1.76,
+        "periodClose": 521.91,
+        "periodCloseDate": "2026-10-30",
+        "periodFinal": true,
+        "closeReturnPct": 1.76,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "TMO": {
+        "status": "Stopped out",
+        "exitPrice": 642.43,
+        "exitDate": "2026-10-08",
+        "maxHigh": 711.8499755859375,
+        "minLow": 635.3200073242188,
+        "markPrice": 642.43,
+        "returnPct": -4.83,
+        "periodClose": 697.0,
+        "periodCloseDate": "2026-10-30",
+        "periodFinal": true,
+        "closeReturnPct": 3.25,
+        "targetHit": false,
+        "stopHit": true
+      },
+      "MPC": {
+        "status": "Target hit",
+        "exitPrice": 442.79,
+        "exitDate": "2026-10-07",
+        "maxHigh": 493.9800109863281,
+        "minLow": 405.57000732421875,
+        "markPrice": 442.79,
+        "returnPct": 11.98,
+        "periodClose": 444.73,
+        "periodCloseDate": "2026-10-30",
+        "periodFinal": true,
+        "closeReturnPct": 12.47,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "GILD": {
+        "status": "Target hit",
+        "exitPrice": 160.54,
+        "exitDate": "2026-10-28",
+        "maxHigh": 175.64999389648438,
+        "minLow": 142.60000610351562,
+        "markPrice": 160.54,
+        "returnPct": 7.71,
+        "periodClose": 170.68,
+        "periodCloseDate": "2026-10-30",
+        "periodFinal": true,
+        "closeReturnPct": 14.51,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "PAYTM.NS": {
+        "status": "Expired",
+        "exitPrice": 1634.300048828125,
+        "exitDate": "2026-10-30",
+        "maxHigh": 1774.0,
+        "minLow": 1558.800048828125,
+        "markPrice": 1634.3,
+        "returnPct": -2.6,
+        "periodClose": 1634.3,
+        "periodCloseDate": "2026-10-30",
+        "periodFinal": true,
+        "closeReturnPct": -2.6,
+        "targetHit": false,
+        "stopHit": false
+      },
+      "LAURUSLABS.NS": {
+        "status": "Target hit",
+        "exitPrice": 2130.5,
+        "exitDate": "2026-10-27",
+        "maxHigh": 2405.5,
+        "minLow": 1933.5,
+        "markPrice": 2130.5,
+        "returnPct": 7.6,
+        "periodClose": 2405.5,
+        "periodCloseDate": "2026-10-30",
+        "periodFinal": true,
+        "closeReturnPct": 21.49,
+        "targetHit": true,
+        "stopHit": false
+      },
+      "^GSPC": {
+        "markPrice": 7580.07,
+        "returnPct": -1.18
+      },
+      "^NSEI": {
+        "markPrice": 23053.1,
+        "returnPct": 1.91
       }
     }
   }

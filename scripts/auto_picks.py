@@ -24,7 +24,7 @@ import sys
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-from marketlib import CHART_COUNT, DATA, chart_ranking, levels, load_market, read_assigned
+from marketlib import CHART_COUNT, DATA, RULES_SINCE, chart_ranking, levels, load_market, read_assigned
 
 PICKS_JS = DATA / "picks.js"
 MARKER = "window.PICKS = "
@@ -60,7 +60,7 @@ def build_pick(t: str, m: dict, mk: str, rank: int) -> dict:
     ext = m.get("extAtr") or 0.0
     md = m["date"][5:].replace("-", "/")
     if ext > 1.0:
-        pos = f"{ext:.1f} ATR above its 20-day average ({money(m['sma20'], mk)}), stretched, so the score is penalised."
+        pos = f"{ext:.1f} ATR above its 20-day average ({money(m['sma20'], mk)}), stretched (the score penalises this)."
     else:
         pos = f"{ext:.1f} ATR above its 20-day average ({money(m['sma20'], mk)}), not stretched."
     return {
@@ -69,16 +69,20 @@ def build_pick(t: str, m: dict, mk: str, rank: int) -> dict:
         "refPrice": lv["refPrice"], "refDate": lv["refDate"],
         "buyLow": lv["buyLow"], "buyHigh": lv["buyHigh"], "target": lv["target"], "stop": lv["stop"],
         "risk": "Medium", "planB": True, "planBBasis": "chart",
-        "thesis": (f"Chart-only: up {m['rs3m']:.0f} pts more than the {idx} over 3 months, with a rising 50-day "
-                   f"average (ranked #{rank} by the momentum score)."),
+        "thesis": (f"Chart-only: {'a leader on a pullback' if (m.get('changePct') or 0) < 0 else 'a calm leader'}, up {m['rs3m']:.0f} pts more than the {idx} over 3 months, "
+                   f"{abs(m.get('fromHigh52') or 0):.0f}% off its 52-week high, {m.get('changePct', 0):+.1f}% yesterday "
+                   f"(ranked #{rank} by the pullback score)."),
         "reasons": [
-            f"Trend: closed at {money(m['close'], mk)} on {m['date']}, above a rising 50-day average "
-            f"({money(m['sma50'], mk)}).",
-            f"Relative strength: {m['rs3m']:+.1f} pts vs the {idx} over 3 months and {m['rs1m']:+.1f} pts over 1 month.",
-            f"Position: {pos}",
+            f"Leader: {m['rs3m']:+.1f} pts vs the {idx} over 3 months, rising 50-day average "
+            f"({money(m['sma50'], mk)}), {m.get('fromHigh52', 0):+.1f}% from its 52-week high.",
+            (f"Pullback: closed {m.get('changePct', 0):+.1f}% on {m['date']} at {money(m['close'], mk)}; after a down day, "
+             f"leaders have tended to bounce the next session (short-term reversal)." if (m.get('changePct') or 0) < 0 else
+             f"Not chasing: closed {m.get('changePct', 0):+.1f}% on {m['date']} at {money(m['close'], mk)}, a quiet day; "
+             f"the score prefers leaders that didn't just spike."),
+            f"Position: {pos} Typical daily move {m.get('atrPct', 0):.1f}%.",
         ],
         "data": [[f"Close ({md})", money(m["close"], mk)], ["3-month vs index", f"{m['rs3m']:+.1f} pts"],
-                 ["1-month vs index", f"{m['rs1m']:+.1f} pts"], ["vs 20-day avg", f"{ext:+.1f} ATR"]],
+                 ["Yesterday", f"{m.get('changePct', 0):+.1f}%"], ["vs 20-day avg", f"{ext:+.1f} ATR"]],
         "watch": ("Chart-only, picked automatically: no news check was done, so look for company news before "
                   "buying, and size it small. Skip if it opens outside the buy zone."),
         "sources": [[f"Yahoo Finance – {m.get('name') or t} ({t}) quote", f"https://finance.yahoo.com/quote/{t}/"]],
@@ -100,7 +104,7 @@ def context(mk: str, market: dict, closed: bool, skipped: dict) -> dict:
              if tuned else "")
     nse = " NSE surveillance (ASM/GSM) and F&O-ban lists are not checked by the automatic run." if mk == "IN" else ""
     ctx["summary"] = (f"{first} This is an automatic Chart-only list (CRITERIA §10): no researched list was "
-                      f"published today, so the free scheduled job lists the top {CHART_COUNT} of the momentum "
+                      f"published today, so the free scheduled job lists the top {CHART_COUNT} of the pullback "
                       f"ranking with no news check. They are the lowest-conviction picks on the site.{nse}{extra}")
     ctx["chartSkipped"] = skipped
     return ctx
@@ -148,7 +152,7 @@ def main() -> int:
             print(f"::warning::{mk} snapshot's latest session is {latest.get(mk)}, expected {need}: no list published.")
             return 0
         skipped, chosen, sectors = {}, [], Counter()
-        for t in chart_ranking(market, mk):
+        for t in chart_ranking(market, mk, day >= RULES_SINCE):
             if len(chosen) == CHART_COUNT:
                 break
             m = stocks[t]
@@ -162,7 +166,7 @@ def main() -> int:
             chosen.append(t)
             sectors[sector] += 1
         batch_ctx[mk] = context(mk, market, False, skipped)
-        ranked = chart_ranking(market, mk)
+        ranked = chart_ranking(market, mk, day >= RULES_SINCE)
         for t in chosen:
             batch_picks.append(build_pick(t, stocks[t], mk, ranked.index(t) + 1))
         names[mk] = [t.removesuffix(".NS") for t in chosen]

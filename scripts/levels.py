@@ -19,7 +19,8 @@ import datetime as dt
 import json
 import sys
 
-from marketlib import CHART_COUNT, HORIZONS, chart_ranking, chart_score, checks, levels, load_market, market_of
+from marketlib import (CHART_COUNT, HORIZONS, SI_MIN, chart_ranking, chart_score, checks, levels, load_market, load_scores,
+                       market_of, si_of)
 from marketlib import tuning as load_tuning
 
 
@@ -30,7 +31,12 @@ def describe(t: str, m: dict, horizon: str) -> dict:
     mk = market_of(t)
     lv = levels(m, horizon, mk)
     ch = checks(m, horizon, mk, lv)
-    return {"ticker": t, "market": mk, "name": m.get("name"), "sector": m.get("sector"),
+    scores = load_scores()
+    si = si_of(scores, t)
+    if scores:   # CRITERIA.md section 11: minimum SI Score per holding period
+        ch = ch + [{"name": "SI Score", "pass": si is not None and si >= SI_MIN[horizon],
+                    "detail": f"SI {si if si is not None else 'unrated'} (min {SI_MIN[horizon]})"}]
+    return {"ticker": t, "market": mk, "name": m.get("name"), "sector": m.get("sector"), "si": si,
             "levels": lv, "checks": ch, "allPass": all(c["pass"] for c in ch), "metrics": m,
             "stale": LATEST.get(mk) if m.get("date", "") < LATEST.get(mk, "") else None}
 
@@ -97,13 +103,13 @@ def main() -> int:
                        for i, t in enumerate(ranked[: args.top])], sys.stdout, indent=2, ensure_ascii=False)
             print()
             return 0
-        print(f"\nChart-only ranking, {args.chart} ({len(ranked)} daily-screen stocks with 3-month RS > 0 and a rising "
-              f"50-day avg). Publish the top {CHART_COUNT}; skip one only for earnings during/just before the session, "
+        print(f"\nChart-only ranking, {args.chart} ({len(ranked)} daily-screen stocks with 3-month RS > 0, a rising "
+              f"50-day avg, within 10% of the 52-week high, SI >= {SI_MIN['daily']}). Publish the top {CHART_COUNT}; skip one only for earnings during/just before the session, "
               f"a surveillance/F&O-ban listing or the 2-per-sector cap, and name it in context.{args.chart}.chartSkipped.")
-        print("  score = RS3m + RS1m - 6 x max(0, ATRs above 20-day avg - 1)")
+        print("  score = RS3m/11 + (% from 52-week high)/9 - (yesterday's % change)/1.5 - ATR%/0.6 - (ATRs above 20-day avg)/0.7")
         for i, t in enumerate(ranked[: args.top], 1):
             m, lv = stocks[t], levels(stocks[t], "daily", args.chart)
-            print(f"  {i:>2}. {t:<14} {str(m.get('name') or '')[:26]:<26} score {chart_score(m):>6}  RS3m {m.get('rs3m')!s:>6}  "
+            print(f"  {i:>2}. {t:<14} {str(m.get('name') or '')[:26]:<26} score {chart_score(m):>6}  SI {si_of(load_scores(), t)!s:>3}  RS3m {m.get('rs3m')!s:>6}  "
                   f"RS1m {m.get('rs1m')!s:>5}  ext {m.get('extAtr')!s:>5} ATR  [{(m.get('sector') or '')[:18]}]  "
                   f"buy {lv['buyLow']:,}-{lv['buyHigh']:,} tgt {lv['target']:,} stop {lv['stop']:,}")
         return 0
@@ -126,7 +132,8 @@ def main() -> int:
         for d in rows:
             m, lv = d["metrics"], d["levels"]
             print(f"  {d['ticker']:<14} {str(d.get('name') or '')[:28]:<28} close {m['close']:>10,} ({m['date']})  "
-                  f"RS3m {m.get('rs3m')!s:>6}  ATR% {m['atrPct']:>4}  tgt {lv['targetPct']:+.1f}% stop {lv['stopPct']:+.1f}%")
+                  f"SI {d.get('si')!s:>4}{'' if d['allPass'] else '!'}  RS3m {m.get('rs3m')!s:>6}  ATR% {m['atrPct']:>4}  "
+                  f"tgt {lv['targetPct']:+.1f}% stop {lv['stopPct']:+.1f}%")
     else:
         for d in rows:
             show(d)

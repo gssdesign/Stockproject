@@ -17,8 +17,13 @@ from __future__ import annotations
 import sys
 from collections import Counter
 
-from marketlib import (CHART_COUNT, DATA, HORIZONS, chart_ranking, chart_score, checks, levels, load_market,
-                       market_of, read_assigned)
+from marketlib import (CHART_COUNT, DATA, HORIZONS, MAX_PICKS, RULES_SINCE, SI_MIN, chart_ranking, chart_score, checks, levels,
+                       load_market, load_scores, market_of, read_assigned, si_of)
+
+
+# Sections 10-12 (SI Score gate, daily cap of 3, Plan B retired, pullback ranking) apply to
+# batches dated from RULES_SINCE on; older batches are checked against the rules of their day.
+SI_SINCE = RULES_SINCE
 
 
 def main() -> int:
@@ -89,18 +94,30 @@ def main() -> int:
             problems.append(f"{tag}: missing thesis or watch note")
         if p.get("risk") not in ("Low", "Low–Medium", "Medium", "High"):
             problems.append(f"{tag}: risk must be Low, Low–Medium, Medium or High")
+        # CRITERIA.md section 11: no junk. Every pick needs a minimum SI Score.
+        scores = load_scores()
+        if scores and batch["date"] >= SI_SINCE:
+            si = si_of(scores, t)
+            if si is None:
+                problems.append(f"{tag}: no SI Score (not enough data to rate it); choose a rated stock")
+            elif si < SI_MIN[horizon]:
+                problems.append(f"{tag}: SI Score {si} is below the {horizon} minimum {SI_MIN[horizon]}")
+        if p.get("planB") and p.get("planBBasis") != "chart" and batch["date"] >= SI_SINCE:
+            problems.append(f"{tag}: Plan B (sector/setup/older-catalyst) is retired (CRITERIA.md section 9); "
+                            "use the Chart-only list instead")
 
     for mk in ("US", "IN"):
         lst = [p for p in batch["picks"] if p["market"] == mk]
         # CRITERIA.md section 10: every open market gets a daily list. Only an exchange
         # holiday (context.<mk>.closed = true) may leave a market without picks.
         if horizon == "daily" and not lst and not ((batch.get("context") or {}).get(mk) or {}).get("closed"):
-            ranked = chart_ranking(market, mk)[:CHART_COUNT]
+            ranked = chart_ranking(market, mk, batch["date"] >= SI_SINCE)[:CHART_COUNT]
             problems.append(f"{mk}: no daily picks. Every open market needs a list: if no standard or Plan B list "
                             f"qualifies, publish the Chart-only top {CHART_COUNT} ({', '.join(ranked) or 'ranking empty'}; "
                             f"see levels.py daily --chart {mk}). If {mk} is closed today, set context.{mk}.closed = true")
-        if len(lst) > 5:
-            problems.append(f"{mk}: {len(lst)} picks (max 5)")
+        cap_n = MAX_PICKS[horizon] if batch["date"] >= SI_SINCE else 5
+        if len(lst) > cap_n:
+            problems.append(f"{mk}: {len(lst)} picks (max {cap_n} for {horizon} lists)")
         for sector, n in Counter(p.get("sector", "").split("/")[0].strip() for p in lst).items():
             if n > 2:
                 problems.append(f"{mk}: {n} picks in sector '{sector}' (max 2)")
@@ -122,11 +139,11 @@ def main() -> int:
                 # Section 10: exactly the top-ranked stocks, skipping only those named in
                 # context.<mk>.chartSkipped with a reason (earnings, surveillance list, sector cap).
                 skipped = ((batch.get("context") or {}).get(mk) or {}).get("chartSkipped") or {}
-                ranking = [t for t in chart_ranking(market, mk) if t not in skipped]
+                ranking = [t for t in chart_ranking(market, mk, batch["date"] >= SI_SINCE) if t not in skipped]
                 expect = ranking[:CHART_COUNT]
                 got = [p["yahoo"] for p in chart]
                 if sorted(got) != sorted(expect):
-                    top = ", ".join(f"{t} ({chart_score(stocks[t])})" for t in ranking[:6])
+                    top = ", ".join(f"{t} ({chart_score(stocks[t], batch['date'] >= SI_SINCE)})" for t in ranking[:6])
                     problems.append(f"{mk}: Chart-only picks must be the top {len(expect)} by chart score after skips; "
                                     f"expected {', '.join(expect) or 'none'}, got {', '.join(got)}. Ranking: {top}")
                 for t, why in skipped.items():

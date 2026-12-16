@@ -73,12 +73,12 @@ def finished(batches: list[dict], tracking: dict, h: str, mk: str) -> list[dict]
         tr = tracking.get(b["id"], {})
         for p in b["picks"]:
             t = tr.get(p["yahoo"]) or {}
-            if p["market"] != mk or not t.get("periodFinal") or p.get("planB"):
+            if p["market"] != mk or not t.get("periodFinal") or p.get("planB") or t.get("skipped"):
                 continue  # Plan B picks (CRITERIA.md section 9) never tune the standard rules
             m = p.get("metricsAtPick") or {}
             ref, atr_pct = p["refPrice"], m.get("atrPct")
             row = {"date": b["date"], "hit": bool(t.get("targetHit")), "stop": bool(t.get("stopHit")),
-                   "ret": t.get("closeReturnPct"), "atrPct": atr_pct, "rs": m.get("rs1m" if h == "daily" else "rs3m"),
+                   "ret": t.get("followReturnPct", t.get("closeReturnPct")), "atrPct": atr_pct, "rs": m.get("rs1m" if h == "daily" else "rs3m"),
                    "ext": m.get("extAtr")}
             if row["ext"] is None and atr_pct and m.get("sma20"):
                 row["ext"] = (ref - m["sma20"]) / (atr_pct / 100 * ref)

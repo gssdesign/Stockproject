@@ -21,7 +21,9 @@ DATA = ROOT / "data"
 # ---------------------------------------------------------------------------
 HORIZONS = {
     # buy zone = close - zl*ATR .. close + zh*ATR; stop/target in ATR from zone mid
-    "daily":   {"zl": 0.40, "zh": 0.20, "stop": 0.75, "target": 1.25, "stop_pct": (1.0, 3.5),
+    # daily stop/target widened 17 Dec 2026 (CRITERIA.md section 4): over ~10,000 screened stock-days the
+    # old 0.75/1.25 ATR pair was hit 24% / 7-10% of the time and tighter stops only lowered expectancy.
+    "daily":   {"zl": 0.40, "zh": 0.20, "stop": 1.00, "target": 1.50, "stop_pct": (1.0, 3.5),
                 "min_rr": 1.5, "max_atr_pct": 4.0},
     "weekly":  {"zl": 0.50, "zh": 0.25, "stop": 1.25, "target": 2.25, "stop_pct": (2.0, 7.0),
                 "min_rr": 1.8, "max_atr_pct": 5.0},
@@ -232,20 +234,64 @@ def checks(m: dict, horizon: str, market: str, pick: dict | None = None) -> list
 # ---------------------------------------------------------------------------
 CHART_EXT_PENALTY = 6.0
 CHART_COUNT = 3
+RULES_SINCE = "2026-12-17"   # first daily list under CRITERIA.md sections 10-12 (set to the go-live date)
+# "Pullback leader" score (CRITERIA.md section 10, from RULES_SINCE). Each input is divided by its
+# typical spread across the daily screen (median cross-sectional std, Sep-Dec 2026) so they weigh
+# about equally: strong 3-month leaders near their 52-week high (momentum, George & Hwang 2004)
+# that fell yesterday, are calm and not stretched (short-term reversal, Jegadeesh 1990; low
+# volatility, Ang et al. 2006). The old score added 1-month strength, which the record showed
+# works against a one-session hold.
+PULLBACK_SCALE = {"rs3m": 11.0, "fromHigh52": 9.0, "changePct": 1.5, "atrPct": 0.6, "extAtr": 0.7}
 
 
-def chart_score(m: dict) -> float:
+def chart_score(m: dict, v2: bool = True) -> float:
     ext = m.get("extAtr") or 0.0
-    return round((m.get("rs3m") or 0.0) + (m.get("rs1m") or 0.0) - CHART_EXT_PENALTY * max(0.0, ext - 1.0), 2)
+    if not v2:   # rule for daily lists dated before RULES_SINCE
+        return round((m.get("rs3m") or 0.0) + (m.get("rs1m") or 0.0) - CHART_EXT_PENALTY * max(0.0, ext - 1.0), 2)
+    k = PULLBACK_SCALE
+    return round((m.get("rs3m") or 0.0) / k["rs3m"] + (m.get("fromHigh52") or -50.0) / k["fromHigh52"]
+                 - (m.get("changePct") or 0.0) / k["changePct"] - (m.get("atrPct") or 0.0) / k["atrPct"]
+                 - ext / k["extAtr"], 3)
 
 
-def chart_ranking(market: dict, mk: str) -> list[str]:
-    """Daily-screen stocks (every daily hard check passed) in a 3-month uptrend
-    vs the index with a rising 50-day average, best chart score first."""
+def chart_ranking(market: dict, mk: str, si_gate: bool = True) -> list[str]:
+    """Daily-screen stocks (every daily hard check passed) in a 3-month uptrend vs the index with a
+    rising 50-day average. With si_gate (lists from RULES_SINCE on) also: SI Score at or above the
+    daily minimum (section 11) and within 10% of the 52-week high, ranked by the pullback score;
+    otherwise the pre-RULES_SINCE chart score."""
     stocks = market.get("stocks", {})
+    si = load_scores()
+    floor = SI_MIN["daily"]
     pool = [t for t in market.get("screen", {}).get(mk, {}).get("daily", [])
-            if t in stocks and (stocks[t].get("rs3m") or 0) > 0 and stocks[t].get("sma50Rising")]
-    return sorted(pool, key=lambda t: (-chart_score(stocks[t]), t))
+            if t in stocks and (stocks[t].get("rs3m") or 0) > 0 and stocks[t].get("sma50Rising")
+            and (not si_gate or ((not si or (si_of(si, t) or 0) >= floor)
+                                 and (stocks[t].get("fromHigh52") if stocks[t].get("fromHigh52") is not None else -99) >= -10))]
+    return sorted(pool, key=lambda t: (-chart_score(stocks[t], si_gate), t))
+
+
+# ---------------------------------------------------------------------------
+# SI Score gate (CRITERIA.md section 11; scores built by scripts/si_score.py)
+# ---------------------------------------------------------------------------
+SI_MIN = {"daily": 40, "weekly": 50, "monthly": 50}   # minimum SI Score per holding period
+MAX_PICKS = {"daily": 3, "weekly": 5, "monthly": 5}   # per market per list
+_SCORES: dict | None = None
+
+
+def load_scores() -> dict:
+    """{ticker: [SI, Q, V, M, G, S, rank, name, sector, flagged]} or {} if scores.js is missing."""
+    global _SCORES
+    if _SCORES is None:
+        path = DATA / "scores.js"
+        try:
+            _SCORES = read_assigned(path, "window.SCORES = ").get("all", {}) if path.exists() else {}
+        except Exception:
+            _SCORES = {}
+    return _SCORES
+
+
+def si_of(scores: dict, ticker: str):
+    row = scores.get(ticker)
+    return row[0] if row else None
 
 
 # ---------------------------------------------------------------------------

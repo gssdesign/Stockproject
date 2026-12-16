@@ -3,7 +3,8 @@
 
 Writes data/prices.js (window.PRICES = {...}) which index.html reads.
 
-Scoring rules for each pick (entry = the pick's reference close):
+Scoring rules for each pick (legacy fields: entry = the pick's reference close; the
+"follow*" fields from follower() use an entry a reader could actually get, CRITERIA.md section 12):
   * Walk daily bars from the day after the pick date up to the expiry date.
     Daily batches are dated with the session they are for, so that day
     itself is included.
@@ -63,6 +64,59 @@ def in_window(day: str, batch: dict) -> bool:
     return batch["date"] < day <= batch["expires"]
 
 
+FILL_SESSIONS = {"daily": 1, "weekly": 2, "monthly": 2}   # sessions a buy-limit order stays live
+
+
+def follower(pick: dict, window: list[dict], batch: dict, final: bool) -> dict:
+    """What someone following the published plan could actually have got (CRITERIA.md section 12).
+
+    The legacy fields above enter at the reference close, which nobody can trade: picks are
+    published before the open, so the overnight gap is not available. Here the entry is
+      * the first session's open, if it opens inside the buy zone;
+      * otherwise a buy-limit at the top of the buy zone, filled if the price trades down to it
+        within FILL_SESSIONS sessions (1 for daily, 2 for weekly/monthly);
+      * otherwise the pick is "skipped" (it never offered the published price) and is left out
+        of every average.
+    Exits: stop or target as before, but a session that opens beyond a level exits at the open
+    (a gap through the stop costs more than the stop). If stop and target are both touched in
+    one session, the stop counts.
+    """
+    h = batch.get("horizon") or "monthly"
+    if not window or window[0].get("open") is None:
+        return {}
+    first = window[0]
+    gap = round((first["open"] / pick["refPrice"] - 1) * 100, 2)
+    fill = fill_i = None
+    for i, b in enumerate(window[: FILL_SESSIONS.get(h, 1)]):
+        if i == 0 and pick["buyLow"] <= b["open"] <= pick["buyHigh"]:
+            fill, fill_i, how = b["open"], 0, "open"
+            break
+        if b["open"] < pick["buyLow"]:
+            break                               # opened below the zone: the plan says skip
+        if b["low"] <= pick["buyHigh"]:
+            fill, fill_i, how = min(b["open"], pick["buyHigh"]), i, "limit"
+            break
+    if fill is None:
+        done = final or len(window) >= FILL_SESSIONS.get(h, 1)
+        return {"gapPct": gap, "skipped": done,
+                "skipReason": ("opened below the buy zone" if first["open"] < pick["buyLow"]
+                               else "never traded back into the buy zone") if done else None}
+    status, exit_px, exit_d = "Open", None, None
+    for b in window[fill_i:]:
+        if b["low"] <= pick["stop"]:
+            status, exit_px = "Stopped out", min(b["open"], pick["stop"]) if b is not window[fill_i] or how == "open" else pick["stop"]
+            exit_d = b["date"]; break
+        if b["high"] >= pick["target"]:
+            status, exit_px = "Target hit", max(b["open"], pick["target"]) if b is not window[fill_i] else pick["target"]
+            exit_d = b["date"]; break
+    if status == "Open" and final:
+        status, exit_px, exit_d = "Expired", window[-1]["close"], window[-1]["date"]
+    mark = exit_px if exit_px is not None else window[-1]["close"]
+    return {"gapPct": gap, "skipped": False, "fillPrice": round(fill, 2), "fillDate": window[fill_i]["date"],
+            "fillHow": how, "followStatus": status, "followExit": round(mark, 2),
+            "followReturnPct": round((mark / fill - 1) * 100, 2)}
+
+
 def score(pick: dict, bars: list[dict], batch: dict, today: str) -> dict:
     expires = batch["expires"]
     window = [b for b in bars if in_window(b["date"], batch)]
@@ -88,6 +142,7 @@ def score(pick: dict, bars: list[dict], batch: dict, today: str) -> dict:
     mark = result["exitPrice"] if result["exitPrice"] is not None else (bars[-1]["close"] if bars else entry)
     result["markPrice"] = round(mark, 2)
     result["returnPct"] = round((mark / entry - 1) * 100, 2)
+    result.update(follower(pick, window, batch, final))
     # Plain buy-and-hold view for the "Past picks" table: the close on the last
     # session of the window (or the latest close so far), and whether the
     # target / stop was touched at any point in the window.

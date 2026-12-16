@@ -5,7 +5,7 @@ must follow it exactly, and the site's Method tab summarizes it. Numbers in §3�
 are implemented in `scripts/marketlib.py` (some are tuned automatically, §7); change both together.
 
 ## 0. Principles
-1. **Accuracy over quantity.** Publish fewer than 5 picks when fewer qualify. Never pad the list.
+1. **Accuracy over quantity.** Publish fewer picks when fewer qualify (daily max 3, weekly/monthly max 5, §11). Never pad the list.
 2. **Every number comes from data, not memory or snippets.** Prices, averages, ATR and
    relative strength come from `data/market.js` (exact exchange closes built nightly by
    the *Market data* GitHub Action) via `scripts/levels.py`.
@@ -73,7 +73,7 @@ stuck at circuit limits, and, for daily picks, stocks in the F&O ban list.
 ## 4. Levels (computed by `levels.py` from the last exact close C and ATR(14))
 | | Buy zone | Stop (below zone middle) | Target (above zone middle) | Stop clamp |
 |---|---|---|---|---|
-| Daily | C − 0.40 ATR … C + 0.20 ATR | 0.75 ATR | 1.25 ATR | 1.0%–3.5% |
+| Daily | C − 0.40 ATR … C + 0.20 ATR | 1.00 ATR (0.75 before 17 Dec 2026) | 1.50 ATR (1.25 before) | 1.0%–3.5% |
 | Weekly | C − 0.50 ATR … C + 0.25 ATR | 1.25 ATR | 2.25 ATR | 2%–7% |
 | Monthly | C − 0.75 ATR … C + 0.25 ATR | 1.75 ATR | 3.5 ATR | 4%–10% |
 
@@ -136,7 +136,13 @@ After you push, the *Market data* Action re-checks every new pick against the re
 (`verified` field) and records its checks. Anything more than 0.3% off is re-anchored
 automatically and shown on the site.
 
-## 9. Plan B picks (daily only, when the standard rules give nothing)
+## 9. Plan B picks (RETIRED from 17 Dec 2026)
+**No longer published.** Over 54 finished Plan B picks (Sep–Dec 2026) they trailed their index by
+about 0.15% per pick before costs (India: target met 5% of the time, stopped out 29%), while the
+Chart-only list beat it. From 17 Dec 2026 a market whose daily list would be empty goes straight to
+the Chart-only list (§10). `check_batch.py` rejects new Plan B picks. The rules below are kept so
+past Plan B picks can still be read in context.
+
 If, after §1–§8, a market's **daily** list would be **empty**, the routine may publish Plan B
 picks for that market so the day isn't blank. They are clearly labelled "Plan B" on the site
 and are lower-conviction ideas, not standard recommendations.
@@ -165,21 +171,25 @@ Extra limits that make up for the weaker catalyst:
 and are left out of the automatic rule tuning (§7), so they never loosen the standard rules.
 
 ## 10. Chart-only picks (daily only, the last resort so a list is never empty)
-If an open market's daily list would still be **empty**, meaning no standard picks and fewer than 3
-Plan B picks can be published, publish a **Chart-only** list for that market instead. (Added
+If an open market's daily list would be **empty** (no standard picks; Plan B is retired, §9), publish a **Chart-only** list for that market instead. (Added
 23 Nov 2026 at the owner's request: every open market gets a daily list.) These rest on price
 data alone, with no news reason to move today, so they are the lowest-conviction picks on the
 site. Their record so far is weaker than news-based picks, and the site says so.
 
 Which stocks: exactly the **top 3** of `python3 scripts/levels.py daily --chart US|IN`. That
 ranking takes the daily screen (every §3 hard check passed), keeps stocks with 3-month relative
-strength > 0 and a rising 50-day average, and sorts them by
+strength > 0, a rising 50-day average, an SI Score of at least 40 (§11) and a close within 10% of
+the 52-week high, and sorts them by the **pullback score** (from 17 Dec 2026):
 
-    score = RS3m + RS1m − 6 × max(0, ATRs above the 20-day average − 1)
+    score = RS3m/11 + (% from 52-week high)/9 − (yesterday's % change)/1.5 − ATR%/0.6 − (ATRs above the 20-day average)/0.7
 
-Momentum picks the leaders (Jegadeesh & Titman, 1993); the penalty avoids buying a stock already
-stretched far above its 20-day average for a one-session trade (Jegadeesh, 1990). There is no
-judgment in the choice. Skip a ranked stock **only** if it reports earnings during or just before
+It buys leaders on a down day: strong 3-month trend near the 52-week high (Jegadeesh & Titman, 1993;
+George & Hwang, 2004), a fall in the last session (one-day reversal, Jegadeesh, 1990), calm and not
+stretched (Ang et al., 2006). Each divisor is that input's typical spread across the daily screen, so
+the five weigh about equally. Why it changed (§12): over Sep–Dec 2026 the old score
+(RS3m + RS1m − 6 × max(0, ATRs above the 20-day average − 1)) had no edge for a one-session hold,
+because 1-month strength predicted the next day *negatively*; the pullback score beat it in India
+in both halves of the sample and roughly matched it in the US. There is no judgment in the choice. Skip a ranked stock **only** if it reports earnings during or just before
 the session, is on an NSE ASM/GSM surveillance list or the F&O ban list, or would be a third pick
 from one sector. Name each skip with its reason in the market's context as
 `"chartSkipped": {"TICKER.NS": "reason"}`, then take the next stock. Fewer than 3 only if the
@@ -204,6 +214,75 @@ skips stocks with an earnings date today (Yahoo calendar) and the sector cap, us
 `data/holidays.json` for closed markets, and must pass `check_batch.py`. It can't check NSE
 surveillance or F&O-ban lists, and its context summary says so.
 
+## 11. SI Score gate and list sizes (from 17 Dec 2026)
+`scripts/si_score.py` (run by the *Market data* Action after `learn.py`) rates every stock in the
+snapshot 1–99 against its own market and writes `data/scores.js`. It blends five factor ranks,
+each the average percentile of its metrics (value half against the market, half against the sector):
+
+| Factor | Weight | Metrics | Evidence |
+|---|---|---|---|
+| Quality | 30% | 4-yr avg and minimum RoE, RoA, operating margin, years of positive FCF and profit, low debt/equity | Asness, Frazzini & Pedersen (2019); Novy-Marx (2013) |
+| Value | 25% | earnings yield, forward earnings yield, FCF yield, book-to-price, dividend yield | Fama & French (1992); Lakonishok, Shleifer & Vishny (1994) |
+| Momentum | 25% | 6-month return ÷ volatility (the NSE momentum-index method), 3-month RS, nearness to the 52-week high, trend alignment | Jegadeesh & Titman (1993); George & Hwang (2004) |
+| Growth | 10% | revenue and profit CAGR, latest revenue growth | Asness, Frazzini & Pedersen (2019) |
+| Safety | 10% | low ATR % (liquidity removed 17 Dec 2026, §12) | Ang et al. (2006); Frazzini & Pedersen (2014) |
+
+A stock needs Quality and Momentum data to be rated. Value and momentum are negatively correlated,
+so the blend is steadier than either alone (Asness, Moskowitz & Pedersen, 2013).
+
+**Gate for trading picks** (`levels.py` shows it as a check; `check_batch.py` enforces it):
+
+| | Daily | Weekly | Monthly |
+|---|---|---|---|
+| Minimum SI Score | 40 | 50 | 50 |
+| Max picks per market | **3** | 5 | 5 |
+
+Why: high-momentum junk (loss-makers, cash burners) is where short-term momentum fails hardest,
+and the record (Results → Edge vs index) shows daily lists of 5 diluted the better ideas. Fewer, better.
+When two candidates are otherwise equal, prefer the higher SI Score.
+
+**SI Top 10** (long-term, the site's home view): per market, the ten highest-rated stocks with no red flag
+(a loss-making year; negative FCF in 2+ years; debt/equity > 2 outside financials; no trailing earnings;
+under ₹20 cr / $20M average daily value; ATR > 5%; below a falling trend), at most 3 per sector. It is a
+model portfolio: equal weight, rebalanced on the first market-data run of each month, fixed in between;
+a holding stays while it ranks in the top 30 (a buffer that cuts turnover, as NSE's factor indices do).
+Every entry and exit is kept in `data/scores.js` → `ledger`, and its return is shown against the index.
+It is research, not a recommendation to buy.
+
+## 12. Evidence and honest scoring (from 17 Dec 2026)
+
+**What the data says** (review of 17 Dec 2026: every market snapshot in the repo's history, Sep 29 –
+Dec 15 2026, about 37,000 stock-days, point in time, nothing looked up later; plus real opening
+prices for 130 published daily picks). Short sample, one market regime: treat these as the current
+best evidence, not laws.
+- **Next-day returns:** the only signal with a clear edge was **one-day reversal** (India: yesterday's
+  biggest gainers lagged the next day, IC −0.07, t ≈ −3). 3-month momentum, the old chart score and
+  52-week-high nearness had about zero edge for one session; 1-month strength was slightly negative.
+- **20-day returns:** momentum and nearness to the 52-week high worked in India (IC +0.13 to +0.17);
+  in the US momentum lost money in this window. **Low volatility** was the most consistent signal
+  in both markets.
+- **Levels:** for daily-screen stocks the next session touched +1.25 ATR only 7–10% of the time and
+  −0.75 ATR 24%; across a grid of stops and targets expectancy hardly moved (±0.03 ATR), and
+  tighter stops always lowered it. Selection, not levels, decides results. Hence §4's wider daily stop.
+- **Scoring was flattering:** entering at the previous close credits the overnight gap, which no
+  reader can trade. 17% of daily picks opened *above* the buy zone (India news picks: 43%), and those
+  untradeable picks were scored at +1.0% on average (+2.2% for India news picks).
+- **SI Score:** point in time, the SI Top 10 beat the equal-weight Indian universe by about 2.4% per
+  20 days; the red-flag filter worked (flagged Indian stocks lagged by 0.5% per 20 days). In the US the
+  liquidity part of Safety acted as a big-company bet and made the score negative, so it was removed (§11).
+
+**Scoring rules** (`scripts/update_prices.py`, `follower()`): a pick's averages use the entry a reader
+could actually get. Entry = the first session's open if it is inside the buy zone; otherwise a
+buy-limit at the top of the zone, filled if the price trades down to it within 1 session (daily) or
+2 sessions (weekly/monthly). A pick that opens below the zone, or never trades back into it, is
+**Skipped** and left out of every average (shown with its gap). A session that opens beyond the stop
+or target exits at the open. The legacy close-based fields stay in `data/prices.js` for comparison.
+
+**India catalyst timing (daily):** news published after the previous close is mostly priced in at the
+open. For India daily standard picks the catalyst must be at least one full session old and the stock
+must have held its reaction (post-announcement drift, Bernard & Thomas, 1989), unless the routine
+expects the opening gap to stay inside the buy zone and says why.
+
 ## References
 - Bernard, V. & Thomas, J. (1989). Post-earnings-announcement drift. *Journal of Accounting Research*, 27.
 - Jegadeesh, N. (1990). Evidence of predictable behavior of security returns. *Journal of Finance*, 45(3).
@@ -211,3 +290,11 @@ surveillance or F&O-ban lists, and its context summary says so.
 - Moskowitz, T. & Grinblatt, M. (1999). Do industries explain momentum? *Journal of Finance*, 54(4).
 - Womack, K. (1996). Do brokerage analysts' recommendations have investment value? *Journal of Finance*, 51(1).
 - Wilder, J. W. (1978). *New Concepts in Technical Trading Systems* (average true range).
+- Asness, C., Moskowitz, T. & Pedersen, L. (2013). Value and momentum everywhere. *Journal of Finance*, 68(3).
+- Asness, C., Frazzini, A. & Pedersen, L. (2019). Quality minus junk. *Review of Accounting Studies*, 24(1).
+- George, T. & Hwang, C. (2004). The 52-week high and momentum investing. *Journal of Finance*, 59(5).
+- Novy-Marx, R. (2013). The other side of value: the gross profitability premium. *Journal of Financial Economics*, 108(1).
+- Fama, E. & French, K. (1992). The cross-section of expected stock returns. *Journal of Finance*, 47(2).
+- Ang, A., Hodrick, R., Xing, Y. & Zhang, X. (2006). The cross-section of volatility and expected returns. *Journal of Finance*, 61(1).
+- NSE Indices, Nifty200 Momentum 30 methodology (6- and 12-month returns adjusted for volatility).
+- Lou, D., Polk, C. & Skouras, S. (2019). A tug of war: overnight versus intraday expected returns. *Journal of Financial Economics*, 134(1).

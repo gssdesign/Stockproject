@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stock SI</title>
-<meta name="description" content="Stock SI: daily, weekly and monthly stock ideas for the US and Indian markets, with reasons, data, buy/sell levels and a permanent record of how every past pick performed.">
+<meta name="description" content="Stock SI: every US and Indian stock rated 1-99 on quality, value, momentum, growth and safety; an SI Top 10 model portfolio; daily, weekly and monthly trade ideas with buy/sell levels; and an honest record of how every pick did against the index.">
 <meta name="theme-color" content="#0e1116">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -197,6 +197,56 @@
   .result-box { margin-top: 14px; background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; font-size: 13.5px; }
   .empty { color: var(--muted); padding: 18px 4px; }
 
+  /* ---------- SI Score + SI Top 10 ---------- */
+  .si { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 700; padding: 1px 7px; border-radius: 999px; letter-spacing: .02em; vertical-align: 1px; }
+  .si.Elite, .si.Strong { background: var(--up-soft); color: var(--up); }
+  .si.Fair { background: var(--warn-soft); color: var(--warn); }
+  .si.Weak, .si.Avoid { background: var(--down-soft); color: var(--down); }
+  .si.Unrated { background: var(--surface-2); color: var(--faint); }
+  .dial { --v: 50; --c: var(--accent); width: 52px; height: 52px; border-radius: 50%; flex: none; display: grid; place-items: center;
+    background: conic-gradient(var(--c) calc(var(--v) * 1%), var(--surface-2) 0); }
+  .dial span { width: 40px; height: 40px; border-radius: 50%; background: var(--surface); display: grid; place-items: center; font-weight: 750; font-size: 16px; line-height: 1; }
+  .dial small { display: block; font-size: 8.5px; font-weight: 700; color: var(--faint); letter-spacing: .06em; margin-top: 1px; }
+  .dial.Elite, .dial.Strong { --c: var(--up); } .dial.Fair { --c: var(--warn); } .dial.Weak, .dial.Avoid { --c: var(--down); }
+  .fbars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin-top: 14px; }
+  .fbar { font-size: 10.5px; color: var(--faint); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; min-width: 0; }
+  .fbar i { display: block; height: 6px; border-radius: 4px; background: var(--surface-2); margin: 4px 0 2px; overflow: hidden; }
+  .fbar i b { display: block; height: 100%; border-radius: 4px; background: var(--accent); }
+  .fbar.hi i b { background: var(--up); } .fbar.lo i b { background: var(--down); }
+  .fbar em { font-style: normal; font-size: 12.5px; color: var(--text); font-variant-numeric: tabular-nums; }
+  .tc > summary { padding: 14px 16px 12px; display: block; }
+  .tc .p-head { align-items: center; }
+  .tc .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+  .tc .kpis div { background: var(--surface-2); border-radius: 10px; padding: 6px 8px; font-size: 11px; color: var(--muted); min-width: 0; }
+  .tc .kpis b { display: block; font-size: 13.5px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tc .pros { margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--muted); }
+  .tc .pros li { padding-left: 18px; position: relative; margin-bottom: 3px; }
+  .tc .pros li::before { content: "✓"; position: absolute; left: 0; color: var(--up); font-weight: 700; }
+  .tc .pros li.con::before { content: "!"; color: var(--warn); left: 4px; }
+  .mv { font-size: 11px; font-weight: 700; margin-left: 4px; } .mv.up { color: var(--up); } .mv.down { color: var(--down); }
+  .tag2 { font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); letter-spacing: .03em; }
+  .deck { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  .deck th { text-align: left; font-size: 11px; color: var(--faint); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  .deck td { padding: 9px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .deck td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .deck .nm b { display: block; } .deck .nm small { color: var(--faint); font-size: 11.5px; }
+  .deck .fx { white-space: nowrap; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  @media (max-width: 560px) { .deck .hide-s { display: none; } }
+  .section-h { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 22px 2px 10px; }
+  .section-h h2 { font-size: 16px; margin: 0; } .section-h span { font-size: 12.5px; color: var(--faint); text-align: right; }
+  .lookup { padding: 14px 16px; }
+  .lookup input { width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); min-height: 44px; }
+  .lookup .res1 { margin-top: 12px; }
+  .how { font-size: 13px; color: var(--muted); background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; margin: 12px 0 0; }
+  .how b { color: var(--text); }
+  .edge { padding: 16px; margin: 0 0 16px; }
+  .edge h3 { margin: 0 0 4px; font-size: 15px; } .edge p { margin: 4px 0 10px; font-size: 13px; color: var(--muted); }
+  .edge .verdict { font-weight: 700; } .edge .verdict.up { color: var(--up); } .edge .verdict.down { color: var(--down); } .edge .verdict.flat { color: var(--warn); }
+  .edge table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .edge th { text-align: right; font-size: 10.5px; color: var(--faint); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 6px 4px; border-bottom: 1px solid var(--line); }
+  .edge th:first-child, .edge td:first-child { text-align: left; }
+  .edge td { text-align: right; padding: 7px 4px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
   /* ---------- results ---------- */
   .chips { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 12px; margin: 0 -2px; scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
@@ -346,20 +396,21 @@
   <canvas id="rain" aria-hidden="true"></canvas>
   <div class="center">
     <div class="msg" id="introMsg"></div>
-    <div class="timer" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19"/><circle class="arc" cx="22" cy="22" r="19"/></svg><span id="introCount">5</span></div>
+    <div class="timer" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19"/><circle class="arc" cx="22" cy="22" r="19"/></svg><span id="introCount">3</span></div>
     <div class="skip"><span id="introLabel">LOADING…</span> · TAP TO SKIP</div>
   </div>
 </div>
 <script>
 // Matrix-style welcome: code rain, then the message decodes letter by letter.
-// Plays on every load (website and app); tap to skip; reduced motion = static.
+// Plays once per visit (not on every reload or tab switch); tap to skip; reduced motion = static.
 (function () {
   const MSG = "Mr. Sandhu Welcomes you to Super Intelligence stock suggestion world.";
   const intro = document.getElementById("intro"), msgEl = document.getElementById("introMsg");
+  try { if (sessionStorage.getItem("si-intro") === "1") { intro.remove(); return; } sessionStorage.setItem("si-intro", "1"); } catch (e) {}
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const COUNT_MS = 5000;  // countdown runs only after the text has fully loaded
+  const COUNT_MS = 3000;  // countdown runs only after the text has fully loaded
   let done = false, raf = 0, timer = 0;
-  // 5-second countdown (number + draining ring), started once the text is shown.
+  // 3-second countdown (number + draining ring), started once the text is shown.
   const countEl = document.getElementById("introCount"), labelEl = document.getElementById("introLabel");
   const timerEl = intro.querySelector(".timer");
   function startCountdown() {
@@ -452,7 +503,8 @@
         <option value="kedia" data-mk="IN">Vijay Kedia style</option>
       </select></div>
       <nav class="tabs-top" role="tablist" aria-label="Sections">
-        <button role="tab" data-view="picks">Today</button>
+        <button role="tab" data-view="top">SI Top 10</button>
+        <button role="tab" data-view="picks">Trades</button>
         <button role="tab" data-view="history">Results</button>
         <button role="tab" data-view="funds">Mutual funds</button>
         <button role="tab" data-view="method">How it works</button>
@@ -477,8 +529,14 @@
 <main class="wrap">
   <div class="notice" id="notice" hidden><span><b>Not financial advice.</b> Research ideas from public news and official closing prices. Check the live price with your broker before buying, and size trades so a stop-loss doesn't hurt much.</span><button id="noticeX" aria-label="Dismiss">×</button></div>
 
-  <!-- TODAY -->
-  <section id="view-picks" role="tabpanel">
+  <!-- SI TOP 10 (scripts/si_score.py, CRITERIA.md section 11) -->
+  <section id="view-top" role="tabpanel">
+    <div class="card hero" id="topHero"></div>
+    <div id="topBody"></div>
+  </section>
+
+  <!-- TRADES -->
+  <section id="view-picks" role="tabpanel" hidden>
     <div id="pickBanner"></div>
     <div class="card hero" id="hero"></div>
     <div class="list-title"><h2 id="listTitle"></h2><span id="listSub"></span></div>
@@ -490,9 +548,10 @@
     <div class="note" id="histNote" hidden></div>
     <div class="chips" id="histChips" role="group" aria-label="Period"></div>
     <div class="card score" id="score" hidden></div>
+    <div class="card edge" id="edge" hidden></div>
     <p class="scope" id="histScope"></p>
     <div id="batches"></div>
-    <p class="scope">Scoring is conservative: if the stop and the target are touched on the same day, the stop counts. Returns are from each pick's reference close and exclude brokerage and taxes.</p>
+    <p class="scope">Scoring is conservative: if the stop and the target are touched on the same day, the stop counts, and a gap through the stop exits at the open. Averages use the entry a reader could really get: the open if it was inside the buy zone, or a buy-limit at the top of the zone. Picks that never traded in the zone are marked Skipped and left out. Older archived months and picks scored before 17 Dec 2026 used the previous close as the entry. Returns exclude brokerage and taxes.</p>
   </section>
 
   <!-- MUTUAL FUNDS -->
@@ -504,9 +563,34 @@
   <!-- METHOD -->
   <section id="view-method" role="tabpanel" hidden>
     <div class="card prose" id="learning" style="margin-bottom:16px"></div>
+    <div class="card prose" id="lab" style="margin-bottom:16px" hidden></div>
+    <div class="card prose" style="margin-bottom:16px">
+      <h3>The SI Score <span class="badge">new</span></h3>
+      <p>Every stock in the S&amp;P 500 and Nifty 500 universe gets one number from <b>1 to 99</b>: its percentile against the rest of its own market on five evidence-backed factors. 90+ means it beats 90% of its market on the blend.</p>
+      <div class="tbl"><table>
+        <tr><th>Factor</th><th>Weight</th><th>What it measures</th></tr>
+        <tr><td><b>Quality</b></td><td>30%</td><td>High and steady return on equity and assets, margins, years of positive cash flow and profit, low debt</td></tr>
+        <tr><td><b>Value</b></td><td>25%</td><td>Earnings, forward-earnings, cash-flow, book and dividend yields, half vs the market and half vs its own sector</td></tr>
+        <tr><td><b>Momentum</b></td><td>25%</td><td>6-month return divided by volatility (NSE's momentum-index method), 3-month strength vs the index, nearness to the 52-week high, trend</td></tr>
+        <tr><td><b>Growth</b></td><td>10%</td><td>Revenue and profit growth over up to 4 years</td></tr>
+        <tr><td><b>Safety</b></td><td>10%</td><td>Calm price action (low volatility)</td></tr>
+      </table></div>
+      <p><b>Why blend?</b> Each factor has paid off for decades on its own, but value and momentum tend to zig when the other zags, so a blend is steadier than any one style. This is the same idea behind AQR's research, Stockopedia's StockRanks and NSE's factor indices.</p>
+      <p><b>SI Top 10</b> = the 10 highest-rated stocks per market with no red flag (a loss-making year, cash burn, heavy debt, no earnings, thin trading, extreme volatility or a falling trend), max 3 per sector. It works like a model portfolio: equal weight, rebalanced on the 1st of each month, fixed in between, and a holding stays while it ranks in the top 30 so it doesn't churn. Every entry and exit is recorded and compared with the index.</p>
+      <p><b>It also guards the trade ideas:</b> a daily pick needs SI ≥ 40 and a weekly or monthly pick SI ≥ 50, so no junk gets in just because its chart looks hot. Daily lists are capped at 3 per market, and the old Plan B list was retired after it trailed the index over 54 picks.</p>
+      <p class="muted" style="font-size:13px">Limits: the score uses reported financials (up to 4 years) and price data; it can't see management quality, governance or news, and past factor premiums can shrink. It was built in Dec 2026, so its live record starts then: judge it by the model portfolio's results, not by the backtests behind the research.</p>
+      <ul style="font-size:13px">
+        <li>Asness, Moskowitz &amp; Pedersen (2013), <i>Value and Momentum Everywhere</i>, Journal of Finance.</li>
+        <li>Asness, Frazzini &amp; Pedersen (2019), <i>Quality Minus Junk</i>, Review of Accounting Studies.</li>
+        <li>George &amp; Hwang (2004), <i>The 52-Week High and Momentum Investing</i>, Journal of Finance.</li>
+        <li>Novy-Marx (2013), <i>The Other Side of Value: The Gross Profitability Premium</i>, Journal of Financial Economics.</li>
+        <li>Ang, Hodrick, Xing &amp; Zhang (2006), <i>The Cross-Section of Volatility and Expected Returns</i>, Journal of Finance.</li>
+        <li>NSE Indices, <i>Nifty200 Momentum 30</i> methodology.</li>
+      </ul>
+    </div>
     <div class="card prose">
-      <h3>How picks are chosen</h3>
-      <p>All three holding periods follow one rulebook (<span class="num">CRITERIA.md</span> in the repo). A stock is published only if it passes <b>every</b> check below and has a dated reason to move. If fewer than 5 qualify, fewer are published; the list is never padded.</p>
+      <h3>How trade ideas are chosen</h3>
+      <p>All three holding periods follow one rulebook (<span class="num">CRITERIA.md</span> in the repo). A stock is published only if it passes <b>every</b> check below, clears the SI Score minimum and has a dated reason to move. At most 3 daily and 5 weekly or monthly picks per market; if fewer qualify, fewer are published. The list is never padded.</p>
       <ol>
         <li><b>Read the market mood.</b> The S&amp;P 500 and Nifty 50 are compared with their 50- and 200-day averages. In a weak ("risk-off") market, picks lean to steadier leaders and there are at most 3.</li>
         <li><b>Screen for strength.</b> Liquid stocks in an uptrend that are beating their index. Research shows 3–12-month winners tend to keep winning, while stocks that just spiked tend to give some back, so the screen favours steady leaders over last week's rockets.</li>
@@ -522,13 +606,15 @@
         <tr><td>Not a falling knife</td><td colspan="3">≥ 10% above its 52-week low</td></tr>
         <tr><td>Not overextended</td><td colspan="3">≤ 3 ATRs above its 20-day avg</td></tr>
         <tr><td>Volatility (ATR % of price)</td><td>≤ 4%</td><td>≤ 5%</td><td>≤ 4.5%</td></tr>
-        <tr><td>Stop / target (from buy-zone middle)</td><td>0.75 / 1.25 ATR</td><td>1.25 / 2.25 ATR</td><td>1.75 / 3.5 ATR</td></tr>
+        <tr><td>Stop / target (from buy-zone middle)</td><td>1.0 / 1.5 ATR</td><td>1.25 / 2.25 ATR</td><td>1.75 / 3.5 ATR</td></tr>
         <tr><td>Minimum reward : risk</td><td>1.5</td><td>1.8</td><td>2.0</td></tr>
+        <tr><td>Minimum SI Score</td><td>40</td><td>50</td><td>50</td></tr>
+        <tr><td>Max picks per market</td><td>3</td><td>5</td><td>5</td></tr>
         <tr><td>New picks</td><td>trading days, ~7 AM IST</td><td>Mondays, ~7 AM IST</td><td>1st of the month, ~7 AM IST</td></tr>
       </table></div>
       <p>Also: at most 2 picks per sector, at most 2 high-risk picks, and no Indian stocks under NSE surveillance (ASM/GSM) or, for daily picks, in the F&amp;O ban list.</p>
-      <p><b>Plan B days.</b> If the standard rules leave a market's daily list empty, at least 3 <span class="planb">PLAN B</span> picks are published instead (up to 5, or 3 in a risk-off market; fewer only if fewer stocks qualify). Only the catalyst rule is loosened: sector leadership, a strong leader pulling back to its 20-day average, or news from 4–7 days ago can count. All price and risk checks still apply, entries must be within 1 ATR of the 20-day average, risk is at least Medium, and Plan B results never feed the automatic rule tuning.</p>
-      <p><b>Chart-only days.</b> If even Plan B can't fill a list of 3, the top 3 stocks of a fixed price-trend ranking are published as <span class="planb">CHART-ONLY</span> picks, so every open market gets a daily list. Score = 3-month strength vs the index + 1-month strength − a penalty for being stretched more than 1 ATR above the 20-day average. There's no hand-picking: the only skips allowed are earnings on the day, an exchange surveillance list, or a third stock from one sector. There's no news behind these picks, so they are the lowest-conviction ideas on the site and never feed the automatic rule tuning.</p>
+      <p><b>Plan B days (retired 17 Dec 2026).</b> Over 54 finished picks, Plan B lists trailed their index, so they are no longer published; past ones stay in Results with their label. Until then, if the standard rules left a market's daily list empty, at least 3 <span class="planb">PLAN B</span> picks were published instead (up to 5, or 3 in a risk-off market; fewer only if fewer stocks qualify). Only the catalyst rule is loosened: sector leadership, a strong leader pulling back to its 20-day average, or news from 4–7 days ago can count. All price and risk checks still apply, entries must be within 1 ATR of the 20-day average, risk is at least Medium, and Plan B results never feed the automatic rule tuning.</p>
+      <p><b>Chart-only days.</b> If no stock has a dated reason to move, the top 3 stocks of a fixed price-trend ranking are published as <span class="planb">CHART-ONLY</span> picks, so every open market gets a daily list. Since 17 Dec 2026 the ranking buys <b>leaders on a pullback</b>: strong 3-month trend, within 10% of the 52-week high, down in the last session, calm and not stretched, among stocks with SI ≥ 40. The old score (3-month + 1-month strength) had no edge for a one-day hold in our own data. There's no hand-picking: the only skips allowed are earnings on the day, an exchange surveillance list, or a third stock from one sector. There's no news behind these picks, so they are the lowest-conviction ideas on the site and never feed the automatic rule tuning.</p>
       <h3>Reading a pick</h3>
       <ul>
         <li><b>Status pill</b>: <b>✓ Buy zone</b> means the last close sits inside the buy zone; <b>Wait</b> means it's above (don't chase); <b>Below zone</b> or <b>Below stop</b> means check why or skip.</li>
@@ -550,7 +636,7 @@
       <h3>Honest limitations</h3>
       <ul>
         <li>Over days or weeks much of a stock's move is noise. The rules improve the odds and cap the damage; they can't make every pick a winner. Judge them by the hit rate in Results.</li>
-        <li>Returns exclude brokerage, taxes and slippage.</li>
+        <li>Per-pick results exclude brokerage, taxes and slippage. The <b>Edge vs index</b> card in Results also shows them after estimated round-trip costs: India 0.10% for a daily trade and 0.25% for delivery (STT is 0.1% on each side), US 0.05%.</li>
       </ul>
       <h3>Research behind the rules</h3>
       <ul style="font-size:13px">
@@ -585,7 +671,8 @@
 </div>
 
 <nav class="tabbar" role="tablist" aria-label="Sections">
-  <button role="tab" data-view="picks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Today</button>
+  <button role="tab" data-view="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>Top 10</button>
+  <button role="tab" data-view="picks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Trades</button>
   <button role="tab" data-view="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Results</button>
   <button role="tab" data-view="funds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>Funds</button>
   <button role="tab" data-view="method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>How it works</button>
@@ -597,13 +684,15 @@
 <script src="data/tuning.js"></script>
 <script src="data/funds.js"></script>
 <script src="data/styles.js"></script>
+<script src="data/scores.js"></script>
+<script src="data/lab.js"></script>
 <script>
 (function () {
   const PICKS = window.PICKS || { batches: [] };
   const PRICES = window.PRICES || {};
   PRICES.quotes = PRICES.quotes || {}; PRICES.tracking = PRICES.tracking || {};
   const AIDX = window.ARCHIVE_INDEX || { months: [] };
-  const state = { view: "picks", market: "IN", horizon: "daily", batch: "", hf: "", style: "claude" };
+  const state = { view: "top", market: "IN", horizon: "daily", batch: "", hf: "", style: "claude" };
   const CHEV = '<svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const CLOSE_LABEL = { daily: "session close", weekly: "week-end close", monthly: "month-end close" };
   const HNAME = { daily: "Daily", weekly: "Weekly", monthly: "Monthly" };
@@ -620,7 +709,7 @@
   // Compact: whole units once a price is 1,000 or more.
   const cmp = (v, c) => fmt(v, c, v == null || Number.isInteger(v) || Math.abs(v) >= 1000 ? 0 : 2);
   const pct = v => v == null || isNaN(v) ? "—" : (v > 0 ? "+" : "") + v.toFixed(1) + "%";
-  const cls = v => v == null ? "" : v > 0 ? "up" : v < 0 ? "down" : "";
+  const cls = v => v == null || Math.abs(v) < 0.05 ? "" : v > 0 ? "up" : "down";
   const d0 = d => new Date(d + "T00:00:00");
   const fdate = d => d ? d0(d).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "—";
   const fdateY = d => d ? d0(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "—";
@@ -707,7 +796,7 @@
   (function init() {
     try { const p = JSON.parse(localStorage.getItem("spd-prefs") || "{}"); if (p.market) state.market = p.market; if (p.horizon) state.horizon = p.horizon; if (["claude", "buffett", "munger", "agrawal", "kedia"].includes(p.style)) state.style = p.style; } catch (e) {}
     const [v, m, h, b] = (location.hash || "").slice(1).split("/");
-    if (["picks", "history", "funds", "method"].includes(v)) state.view = v;
+    if (["top", "picks", "history", "funds", "method"].includes(v)) state.view = v;
     if (["US", "IN"].includes(m)) state.market = m;
     if (["daily", "weekly", "monthly"].includes(h)) state.horizon = h;
     if (b) state.batch = decodeURIComponent(b);
@@ -715,7 +804,7 @@
   })();
   document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => { setState({ view: b.dataset.view }); window.scrollTo(0, 0); }));
   document.querySelectorAll("[data-market]").forEach(b => b.addEventListener("click", () => setState({ market: b.dataset.market })));
-  $("styleSel").addEventListener("change", e => { setState({ style: e.target.value, view: "picks" }); window.scrollTo(0, 0); });
+  $("styleSel").addEventListener("change", e => { setState({ style: e.target.value, view: "top" }); window.scrollTo(0, 0); });
   document.querySelectorAll("[data-horizon]").forEach(b => b.addEventListener("click", () => setState({ horizon: b.dataset.horizon })));
   document.addEventListener("click", e => {
     const a = e.target.closest("[data-goto]");
@@ -756,7 +845,13 @@
     else if (hit) met = ["✅", "Target met"];
     else if (final || !running) met = ["❌", s.status === "Stopped out" ? "Stopped out" : "Target missed"];
     else met = ["⏳", "Running"];
-    return { s, expected, close, closeDate, final, closeRet, vsTarget, hit, met, running, started };
+    // CRITERIA.md section 12: a reader can't buy at yesterday's close. "fret" is the return from the
+    // entry a follower could actually get (open inside the buy zone, or a limit fill); skipped picks
+    // never offered the published price and are left out of every average.
+    const skipped = s.skipped === true;
+    if (skipped) met = ["⏭", "Skipped"];
+    const fret = skipped ? null : s.followReturnPct != null ? s.followReturnPct : closeRet;
+    return { s, expected, close, closeDate, final, closeRet, vsTarget, hit, met, running, started, skipped, fret };
   }
   function planText(s, c) {
     return s.pending ? "Waiting for price data" :
@@ -802,13 +897,15 @@
       : v.status === "ok" ? `✓ Reference price matches the official ${fdateY(v.date)} close, ${fmt(v.close, c)} (${esc(v.source)}).`
       : `↻ Re-anchored to the official ${fdateY(v.date)} close, ${fmt(v.close, c)}. The research price was ${fmt(v.researchPrice, c)} (${pct(v.diffPct)} off), so the buy zone, target and stop moved by the same percentage (was buy ${fmt((v.original || {}).buyLow, c)}–${fmt((v.original || {}).buyHigh, c)}, target ${fmt((v.original || {}).target, c)}, stop ${fmt((v.original || {}).stop, c)}).`;
     const checks = (p.checks || []).map(ch => `<span class="ck ${ch.pass ? "ok" : "no"}" title="${esc(ch.detail)}">${ch.pass ? "✓" : "✗"} ${esc(ch.name)}</span>`).join("");
+    const follow = o.skipped ? `<br>⏭ <b>Skipped:</b> ${esc(o.s.skipReason || "it never traded in the buy zone")} (opened ${pct(o.s.gapPct)} from the reference close), so a reader following the plan never bought it. Not counted in averages.`
+      : o.s.fillPrice != null ? `<br>👤 <b>Real entry:</b> ${fmt(o.s.fillPrice, c)} (${o.s.fillHow === "open" ? "the open" : "buy-limit at the top of the zone"}, ${fdate(o.s.fillDate)}) → <b class="num ${cls(o.s.followReturnPct)}">${pct(o.s.followReturnPct)}</b>${o.s.followStatus && o.s.followStatus !== "Open" ? ` (${esc(o.s.followStatus.toLowerCase())})` : " so far"}. This is the number the averages use.` : "";
     const result = live ? "" : `<div class="result-box">${o.close == null ? "No result yet for this pick." :
-      `<b>${o.met[0]} ${o.met[1]}.</b> Closed at <b class="num">${fmt(o.close, c)}</b> (${o.final ? CLOSE_LABEL[batch.horizon || "monthly"] : "latest so far"}, ${fdate(o.closeDate)}) · actual <b class="num ${cls(o.closeRet)}">${pct(o.closeRet)}</b> vs expected <b class="num up">${pct(o.expected)}</b> · following the plan: ${esc(planText(o.s, c))}`}</div>`;
+      `<b>${o.met[0]} ${o.met[1]}.</b> Closed at <b class="num">${fmt(o.close, c)}</b> (${o.final ? CLOSE_LABEL[batch.horizon || "monthly"] : "latest so far"}, ${fdate(o.closeDate)}) · actual <b class="num ${cls(o.closeRet)}">${pct(o.closeRet)}</b> vs expected <b class="num up">${pct(o.expected)}</b> · following the plan: ${esc(planText(o.s, c))}${follow}`}</div>`;
     const ev = p.eventRisk ? /(\d{4}-\d{2}-\d{2})/.exec(p.eventRisk) : null;
     return `<details class="card pick">
       <summary>
         <div class="p-head"><span class="rank">${i + 1}</span>
-          <span class="p-name"><b>${esc(p.name)}</b><small>${p.planB ? pbTag(p) + " " : ""}${esc(p.symbol)} · ${esc(p.sector)}</small></span>
+          <span class="p-name"><b>${esc(p.name)}</b><small>${p.planB ? pbTag(p) + " " : ""}${siChip(p.yahoo)} ${esc(p.symbol)} · ${esc(p.sector)}</small></span>
           <span class="pill ${pk}">${esc(pt)}</span></div>
         ${ladder(p, lp.price)}
         <div class="levels num">
@@ -866,7 +963,7 @@
     $("pickBanner").innerHTML = isCurrent ? "" : `<div class="banner"><span>${batch.superseded
       ? `↺ <b>Replaced list</b> · ${esc(windowLabel(meta))}. ${esc(batch.superseded.reason || "")}`
       : `📁 <b>Past list</b> · ${esc(windowLabel(meta))}`}</span><button class="btn" data-goto="">Back to today</button></div>`;
-    if (list.some(isChart)) $("pickBanner").innerHTML += `<div class="planb-note">📈 <b>Chart-only list.</b> No ${mktName(state.market)} stock had a fresh, dated reason to move today, and too few qualified for Plan B, so these are the top 3 stocks by price trend alone, ranked by a fixed formula (strong vs the index, not overstretched). There is no news behind them. These are the lowest-conviction picks on the site: size them small, or just watch them.</div>`;
+    if (list.some(isChart)) $("pickBanner").innerHTML += `<div class="planb-note">📈 <b>Chart-only list.</b> No ${mktName(state.market)} stock had a fresh, dated reason to move today, so these are the top 3 stocks by price trend alone, ranked by a fixed formula (strong vs the index, not overstretched) among stocks with an SI Score of 40 or more (since 17 Dec 2026: leaders that pulled back in the last session). There is no news behind them. These are the lowest-conviction picks on the site: size them small, or just watch them.</div>`;
     else if (list.some(p => p.planB)) $("pickBanner").innerHTML += `<div class="planb-note">⚠️ <b>Plan B list.</b> The standard rules found no ${mktName(state.market)} stock with a fresh, dated reason to move today, so these picks come from a looser fallback rule: same price and risk checks, but the catalyst can be sector leadership, a leader pulling back, or news from up to a week ago. Treat them as lower-conviction ideas and size them smaller.</div>`;
 
     const now = new Date(), start = d0(batch.date), end = new Date(batch.expires + "T23:59:59");
@@ -931,7 +1028,7 @@
       <summary>
         <div class="r-head"><span class="ico">${o.met[0]}</span>
           <span class="nm"><b>${esc(p.symbol)}</b>${p.planB ? " " + pbTag(p) : ""}<small>${esc(o.met[1])}</small></span>
-          <span class="ret num ${cls(o.closeRet)}">${pct(o.closeRet)}<small>${o.close == null ? "" : `${pct(o.vsTarget)} vs target`}</small></span></div>
+          <span class="ret num ${cls(o.skipped ? null : o.fret)}">${o.skipped ? "Skipped" : pct(o.fret)}<small>${o.skipped ? `opened ${pct(o.s.gapPct)}` : o.close == null ? "" : `${pct(o.vsTarget)} vs target`}</small></span></div>
         <div class="r-grid num">
           <div>Suggested buy<b>${cmp(p.buyLow, c)}–${cmp(p.buyHigh, c).replace(/^[$₹]/, "")}</b></div>
           <div>Expected<b class="up">${pct(o.expected)}</b></div>
@@ -948,9 +1045,10 @@
       </div></details>` };
   }
   function statsFromRows(rows) {
-    const priced = rows.filter(r => r.closeRet != null), done = priced.filter(r => r.final || r.hit);
+    const priced = rows.filter(r => r.fret != null && !r.skipped), done = priced.filter(r => r.final || r.hit);
     return { n: rows.length, priced: priced.length, finished: done.length, hits: done.filter(r => r.hit).length,
-             sumExpected: rows.reduce((t, r) => t + r.expected, 0), sumCloseRet: priced.reduce((t, r) => t + r.closeRet, 0) };
+             skipped: rows.filter(r => r.skipped).length,
+             sumExpected: rows.reduce((t, r) => t + r.expected, 0), sumCloseRet: priced.reduce((t, r) => t + r.fret, 0) };
   }
   function batchHead(meta, st) {
     const avg = st.priced ? st.sumCloseRet / st.priced : null;
@@ -1042,21 +1140,43 @@
         <div><div class="k">Index, same windows</div><div class="v num ${cls(bench)}">${pct(bench)}</div></div>
         <div><div class="k">Picks scored</div><div class="v num">${totals.priced}</div></div>
       </div>`;
+    renderEdge();
     $("histScope").textContent = !metas.length ? "" : state.hf
       ? `${keys.find(x => x.k === state.hf).label}: ${totals.n} pick${totals.n === 1 ? "" : "s"}. Tap a stock for details.`
       : `${metas.length} finished ${state.horizon} list${metas.length === 1 ? "" : "s"} since ${fdateY(metas[metas.length - 1].date)} · ${CADENCE[state.horizon].replace("New ", "new ")}, kept here permanently.`;
 
     const note = $("histNote");
     const label = { daily: `The ${upcoming ? fday(upcoming.date) : ""} daily list`, weekly: `This week's list${upcoming ? ` (${fdate(upcoming.date)} – ${fdate(upcoming.expires)})` : ""}`, monthly: `This month's list${upcoming ? ` (${fdate(upcoming.date)} – ${fdate(upcoming.expires)})` : ""}` }[state.horizon];
-    const curLine = upcoming ? `🆕 <b>${label}</b> is live now on the Today tab; its result appears here at ${resultAt(upcoming, state.market)}. <button class="btn" data-goto="" style="margin-left:6px">See ${state.horizon === "daily" ? "today's" : state.horizon === "weekly" ? "this week's" : "this month's"} picks →</button>` : "";
+    const curLine = upcoming ? `🆕 <b>${label}</b> is live now on the Trades tab; its result appears here at ${resultAt(upcoming, state.market)}. <button class="btn" data-goto="" style="margin-left:6px">See ${state.horizon === "daily" ? "today's" : state.horizon === "weekly" ? "this week's" : "this month's"} picks →</button>` : "";
     // Always point to the running list, even when a past week/month chip is selected.
     note.hidden = !(curLine || (!done.length && !state.hf));
     note.innerHTML = done.length ? curLine
       : `<b>No ${state.horizon} results yet.</b> ${curLine || "Nothing has been published for this market and holding period yet."}`;
   }
 
+
+  // ---------- rule lab (data/lab.js from scripts/rule_lab.py, CRITERIA.md section 12) ----------
+  function renderLab() {
+    const L = window.LAB, el = $("lab");
+    if (!L || !L.ic) { el.hidden = true; return; }
+    const sig = L.signalNames || {}, show = ["pull", "old", "chg1d", "rs1m", "rs3m", "near52", "atrPct"];
+    const cell = (mk, h, f) => { const r = L.ic.find(x => x.market === mk && x.h === h && x.signal === f);
+      if (!r) return "<td>—</td>"; const strong = r.t != null && Math.abs(r.t) >= 2;
+      return `<td class="num ${strong ? cls(r.ic) : ""}">${strong ? "<b>" : ""}${r.ic > 0 ? "+" : ""}${r.ic.toFixed(2)}${strong ? "</b>" : ""}</td>`; };
+    const rules = mk => (L.rules || []).filter(r => r.market === mk).map(r => `<tr><td>${esc(r.rule)}</td><td>${r.h} day${r.h > 1 ? "s" : ""}</td><td class="num ${cls(r.avg)}">${pct(r.avg)}</td><td class="num">${Math.round(r.hit * 100)}%</td><td class="num">${pct(r.firstHalf)} / ${pct(r.secondHalf)}</td></tr>`).join("");
+    el.hidden = false;
+    el.innerHTML = `<h3>What the data says <span class="badge">auto</span></h3>
+      <p>Every market snapshot since ${fdateY(L.from)} is replayed exactly as it was that evening (${L.stockDays.toLocaleString("en-IN")} stock-days), and each input is checked against what happened next. The number is the rank correlation (IC) with the return over the index: above 0 means "higher was better", below 0 "lower was better". <b>Bold</b> = statistically clear (|t| ≥ 2). Short sample, one market regime: evidence, not law.</p>
+      <div class="tbl"><table><tr><th>Input</th><th>🇮🇳 next day</th><th>🇮🇳 20 days</th><th>🇺🇸 next day</th><th>🇺🇸 20 days</th></tr>
+      ${show.map(f => `<tr><td>${esc(sig[f] || f)}</td>${cell("IN", 1, f)}${cell("IN", 20, f)}${cell("US", 1, f)}${cell("US", 20, f)}</tr>`).join("")}</table></div>
+      <h3 style="font-size:14.5px">Daily ranking: top 3 vs an average stock</h3>
+      <div class="tbl"><table><tr><th>Rule</th><th>Hold</th><th>Avg per day</th><th>Days ahead</th><th>1st / 2nd half</th></tr>
+      <tr><td colspan="5"><b>🇮🇳 India</b></td></tr>${rules("IN")}<tr><td colspan="5"><b>🇺🇸 US</b></td></tr>${rules("US")}</table></div>
+      <p class="muted" style="font-size:13px">Updated after every market close${L.generated ? ` · last run ${new Date(L.generated).toLocaleString([], { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })}` : ""}. If the current rule stops beating the old one here for a few months, it gets changed back. That's the point of keeping score.</p>`;
+  }
+
   // ---------- learning (data/tuning.js from scripts/learn.py) ----------
-  const DEFAULTS = { daily: { target: 1.25, stop: 0.75 }, weekly: { target: 2.25, stop: 1.25 }, monthly: { target: 3.5, stop: 1.75 } };
+  const DEFAULTS = { daily: { target: 1.5, stop: 1.0 }, weekly: { target: 2.25, stop: 1.25 }, monthly: { target: 3.5, stop: 1.75 } };
   function renderLearning() {
     const T = window.TUNING || {}, rules = T.rules || { minSample: 20, window: 40, cooldownDays: 7 };
     const P = T.params || {}, S = T.stats || {}, log = (T.log || []).slice().reverse();
@@ -1263,6 +1383,136 @@
       <div class="picks">${list.length ? list.map(styleCard).join("") : `<p class="empty">No ${mktName(state.market)} stock meets every ${esc(SNAME[state.style])} rule right now. ${esc(((S.notes || {})[state.style] || {})[state.market] || "")}</p>`}</div>`;
   }
 
+
+  // ---------- SI Score + SI Top 10 (data/scores.js from scripts/si_score.py) ----------
+  const FKEYS = [["q", "Quality"], ["v", "Value"], ["m", "Momentum"], ["g", "Growth"], ["s", "Safety"]];
+  const tierOf = si => si == null ? "Unrated" : si >= 90 ? "Elite" : si >= 75 ? "Strong" : si >= 50 ? "Fair" : si >= 25 ? "Weak" : "Avoid";
+  const siRow = t => ((window.SCORES || {}).all || {})[t] || null;
+  function siChip(t) {
+    const r = siRow(t);
+    if (!window.SCORES) return "";
+    const si = r ? r[0] : null, tr = tierOf(si);
+    return `<span class="si ${tr}" title="SI Score: ${si == null ? "not enough data to rate" : `${si}/99, ${tr}`} (quality, value, momentum, growth, safety vs its market)">SI ${si == null ? "–" : si}</span>`;
+  }
+  const dial = (si, tr) => `<div class="dial ${tr}" style="--v:${si || 0}" role="img" aria-label="SI Score ${si}"><span><div>${si == null ? "–" : si}<small>SI</small></div></span></div>`;
+  const fbars = f => `<div class="fbars">${FKEYS.map(([k, n]) => { const v = f[k]; return `<div class="fbar ${v == null ? "" : v >= 70 ? "hi" : v < 30 ? "lo" : ""}" title="${n} ${v == null ? "n/a" : v + "/99"}"><span style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${n}</span><i><b style="width:${v || 0}%"></b></i><em>${v == null ? "–" : v}</em></div>`; }).join("")}</div>`;
+  const pctF = (x, d = 0) => x == null ? "—" : (x * 100).toFixed(d) + "%";
+  const curFor = mk => mk === "US" ? "USD" : "INR";
+  function tradeSet(mk) {
+    const out = new Set();
+    ["daily", "weekly", "monthly"].forEach(h => { const m = metasFor(h).find(x => !x.superseded && x.batch && new Date() <= new Date(x.expires + "T23:59:59")); if (m) m.batch.picks.forEach(p => p.market === mk && out.add(p.yahoo)); });
+    return out;
+  }
+  function topCard(c, i, hold, trades, mk) {
+    const cur = curFor(mk), tr = tierOf(c.si);
+    const mv = c.prevRank && c.rank && c.prevRank !== c.rank ? `<span class="mv ${c.prevRank > c.rank ? "up" : "down"}">${c.prevRank > c.rank ? "▲" : "▼"}${Math.abs(c.prevRank - c.rank)}</span>` : "";
+    const peTxt = c.pe == null ? "—" : c.pe.toFixed(0) + (c.secPe ? `<span class="muted" style="font-weight:500"> / ${c.secPe.toFixed(0)}</span>` : "");
+    const held = hold ? `<div class="kpis" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div>In model since<b>${fdate(hold.addedOn)}</b></div><div>Return<b class="${cls(hold.ret)}">${pct(hold.ret)}</b></div><div>Index same period<b class="${cls(hold.benchRet)}">${pct(hold.benchRet)}</b></div></div>` : "";
+    return `<details class="card pick tc">
+      <summary>
+        <div class="p-head"><span class="rank">${i + 1}</span>
+          <span class="p-name"><b>${esc(c.name)}</b><small>${esc(c.t.replace(/\.NS$/, ""))} · ${esc(c.sector || "")}${c.rank ? ` · live rank #${c.rank}` : ""}${mv}${trades.has(c.t) ? ' <span class="tag2">IN TRADES</span>' : ""}</small></span>
+          ${dial(c.si, tr)}</div>
+        ${fbars(c.f)}
+        <div class="kpis num">
+          <div>Price<b>${cmp(c.close, cur)}</b></div>
+          <div>6 months<b class="${cls(c.ret6m)}">${pct(c.ret6m)}</b></div>
+          <div>P/E · sector<b>${peTxt}</b></div>
+          <div>Avg ROE<b>${pctF(c.roe)}</b></div>
+        </div>
+        <ul class="pros">${(c.pros || []).map(x => `<li>${esc(x)}</li>`).join("")}${c.con ? `<li class="con">${esc(c.con)}</li>` : ""}</ul>
+        <div class="p-foot"><span class="si ${tr}">${tr}</span><span class="num">Close ${fdate(c.date)}${c.chg != null ? ` · <span class="${cls(c.chg)}">${pct(c.chg)}</span>` : ""}</span>
+          <span class="more"><span class="lbl-open">More</span><span class="lbl-close">Less</span>${CHEV}</span></div>
+      </summary>
+      <div class="p-body">
+        ${held ? `<h4>Model portfolio</h4>${held}` : ""}
+        <h4>Key numbers</h4>
+        <table class="kv num">
+          <tr><td>Revenue growth / yr</td><td>${pctF(c.revCagr)}</td></tr>
+          <tr><td>Profit growth / yr</td><td>${pctF(c.profitCagr)}</td></tr>
+          <tr><td>Debt / equity</td><td>${c.de == null ? "—" : c.de.toFixed(2)}</td></tr>
+          <tr><td>Dividend yield</td><td>${c.divY == null ? "—" : c.divY.toFixed(2) + "%"}</td></tr>
+          <tr><td>3-month strength vs index</td><td class="${cls(c.rs3m)}">${c.rs3m == null ? "—" : (c.rs3m > 0 ? "+" : "") + c.rs3m.toFixed(1) + " pts"}</td></tr>
+          <tr><td>From 52-week high</td><td>${pct(c.fromHigh52)}</td></tr>
+          <tr><td>Typical daily move (ATR)</td><td>${c.atrPct == null ? "—" : c.atrPct.toFixed(1) + "%"}</td></tr>
+        </table>
+        <h4>How to use it</h4>
+        <div class="watch">A long-term research idea, not a trade: no stop or target. If you invest, spread money over time (SIP-style), keep each stock a small slice of your portfolio, and check the rank monthly: the model only sells when a stock drops out of the top 30. Read the latest results and news before buying.</div>
+        <p style="margin:12px 0 0;font-size:13px"><a href="https://${mk === "US" ? "finance.yahoo.com/quote/" + encodeURIComponent(c.t) : "www.nseindia.com/get-quotes/equity?symbol=" + encodeURIComponent(c.t.replace(/\.NS$/, ""))}" target="_blank" rel="noopener">${mk === "US" ? "Yahoo Finance quote" : "NSE quote"} →</a></p>
+      </div></details>`;
+  }
+  function lookupHTML(q, mk) {
+    const S = window.SCORES; if (!S || !q) return "";
+    const ql = q.trim().toLowerCase(); if (ql.length < 2) return "";
+    const hits = Object.entries(S.all).filter(([t, r]) => (mk === "IN" ? t.endsWith(".NS") : !t.endsWith(".NS")) &&
+      (t.toLowerCase().replace(/\.ns$/, "").startsWith(ql) || String(r[7]).toLowerCase().includes(ql))).slice(0, 6);
+    if (!hits.length) return `<p class="muted" style="margin:10px 0 0">No ${mktName(mk)} stock matches “${esc(q)}”. The universe is the S&amp;P 500 and Nifty 500.</p>`;
+    return `<table class="deck res1"><tr><th>Stock</th><th style="text-align:right">SI</th><th class="hide-s">Q · V · M · G · S</th><th style="text-align:right">Rank</th></tr>${hits.map(([t, r]) => {
+      const tr = tierOf(r[0]);
+      return `<tr><td class="nm"><b>${esc(r[7])}</b><small>${esc(t.replace(/\.NS$/, ""))} · ${esc(r[8])}</small></td><td class="n"><span class="si ${tr}">${r[0] == null ? "–" : r[0]}</span></td>
+        <td class="fx hide-s">${[1, 2, 3, 4, 5].map(k => r[k] == null ? "–" : r[k]).join(" · ")}</td>
+        <td class="n">${r[6] ? "#" + r[6] : `<span class="muted" title="Has a red flag (loss year, cash burn, heavy debt, no earnings, thin trading, high volatility or a falling trend), so it can't enter the Top 10">${r[0] == null ? "unrated" : "flagged"}</span>`}</td></tr>`;
+    }).join("")}</table>`;
+  }
+  function renderTop() {
+    const S = window.SCORES, mk = state.market;
+    if (!S || !S.markets || !S.markets[mk]) {
+      $("topHero").innerHTML = `<p class="empty">The SI Score data isn't available yet. It's built after each market close.</p>`; $("topBody").innerHTML = ""; return;
+    }
+    const M = S.markets[mk], P = M.portfolio || { holdings: [] }, B = M.benchmark || {};
+    const cards = {}; (M.top || []).forEach(c => cards[c.t] = c); Object.assign(cards, M.extra || {});
+    const trades = tradeSet(mk);
+    const holds = P.holdings.filter(h => cards[h.t]);
+    const heldSet = new Set(holds.map(h => h.t));
+    const deck = (M.top || []).filter(c => !heldSet.has(c.t)).slice(0, 15);
+    const regime = B.regime ? (B.regime === "risk-on" ? ["on", "● Risk-on"] : B.regime === "risk-off" ? ["off", "● Risk-off"] : ["neutral", "● Neutral"]) : null;
+    const avgSi = holds.length ? Math.round(holds.reduce((t, h) => t + (cards[h.t].si || 0), 0) / holds.length) : null;
+    const started = P.since && P.since < (B.date || "");
+    $("topHero").innerHTML = `
+      <div class="hero-top"><div><h1>SI Top 10 · ${mktName(mk)}</h1>
+        <div class="when">Long-term model portfolio · ${holds.length} stocks, equal weight · rebalanced monthly · next ${fdateY(P.nextRebalance)}</div>
+        <div class="when">Rated ${M.rated} of ${M.universe} stocks · ${M.eligible} pass every red-flag check · prices ${fdate(B.date)}</div></div>
+        ${regime ? `<span class="mood ${regime[0]}">${regime[1]}</span>` : ""}</div>
+      <div class="stats">
+        <div class="stat"><div class="v num">${avgSi ?? "—"}</div><div class="k">avg SI Score</div></div>
+        <div class="stat"><div class="v num ${cls(started ? P.avgRet : null)}">${started ? pct(P.avgRet) : "Day 1"}</div><div class="k">since ${fdate(P.since)}</div></div>
+        <div class="stat"><div class="v num ${cls(started ? P.benchRet : null)}">${started ? pct(P.benchRet) : "—"}</div><div class="k">${esc(B.name || "index")}</div></div>
+      </div>
+      <div class="how">🧭 <b>Start here.</b> These are the ${holds.length} best-rated ${mktName(mk)} stocks right now on quality, value, momentum, growth and safety, with no red flags. Think SIP basket, not hot tip: the list only changes on the 1st of the month. Short-term trades live in the <a href="#" data-gview="picks" data-goto="">Trades</a> tab.</div>`;
+    $("topBody").innerHTML = `
+      <div class="section-h"><h2>The ${holds.length}</h2><span>Ranked by SI Score · tap for numbers</span></div>
+      <div class="picks">${holds.map(h => cards[h.t]).sort((a, b) => (b.si || 0) - (a.si || 0)).map((c, i) => topCard(c, i, holds.find(h => h.t === c.t), trades, mk)).join("")}</div>
+      <div class="section-h"><h2>On deck</h2><span>Live ranks 11–25</span></div>
+      <div class="card" style="padding:4px 10px"><table class="deck">
+        <tr><th>#</th><th>Stock</th><th style="text-align:right">SI</th><th class="hide-s">Q · V · M · G · S</th><th style="text-align:right">6m</th></tr>
+        ${deck.map(c => `<tr><td class="n" style="text-align:left">${c.rank}</td><td class="nm"><b>${esc(c.name)}</b><small>${esc(c.t.replace(/\.NS$/, ""))} · ${esc(c.sector || "")}${trades.has(c.t) ? ' · <span class="tag2">IN TRADES</span>' : ""}</small></td>
+          <td class="n"><span class="si ${tierOf(c.si)}">${c.si}</span></td><td class="fx hide-s">${FKEYS.map(([k]) => c.f[k] ?? "–").join(" · ")}</td><td class="n ${cls(c.ret6m)}">${pct(c.ret6m)}</td></tr>`).join("")}
+      </table></div>
+      <div class="section-h"><h2>Check any stock</h2><span>${mktName(mk)} universe</span></div>
+      <div class="card lookup"><input id="siQ" type="search" placeholder="Type a name or symbol, e.g. ${mk === "US" ? "Apple or AAPL" : "Infosys or INFY"}" autocomplete="off" aria-label="Find a stock's SI Score"><div id="siRes"></div></div>
+      ${(S.ledger || []).filter(x => x.market === mk).length ? `<div class="section-h"><h2>Past holdings</h2><span>Every exit, kept permanently</span></div>
+        <div class="card" style="padding:4px 10px"><table class="deck"><tr><th>Stock</th><th>Held</th><th style="text-align:right">Return</th><th class="hide-s">Why it left</th></tr>
+        ${S.ledger.filter(x => x.market === mk).slice().reverse().map(x => `<tr><td class="nm"><b>${esc(x.t.replace(/\.NS$/, ""))}</b></td><td class="fx">${fdate(x.addedOn)} – ${fdate(x.removedOn)}</td><td class="n ${cls(x.ret)}">${pct(x.ret)}</td><td class="fx hide-s">${esc(x.reason || "")}</td></tr>`).join("")}</table></div>` : ""}
+      <p class="scope">SI Score = each stock's percentile within its own market on Quality 30%, Value 25%, Momentum 25%, Growth 10%, Safety 10%. Financials as of ${S.fundamentalsAsOf ? fdateY(S.fundamentalsAsOf.slice(0, 10)) : "—"}; prices are official closes. Research only, not a recommendation: past factor returns don't guarantee future ones. Full method in <a href="#" data-gview="method" data-goto="">How it works</a>.</p>`;
+    const q = $("siQ"); q.addEventListener("input", () => { $("siRes").innerHTML = lookupHTML(q.value, mk); });
+  }
+
+  // ---------- Results: edge vs index (data/scores.js "edge") ----------
+  function renderEdge() {
+    const E = ((window.SCORES || {}).edge || []).filter(e => e.horizon === state.horizon && e.market === state.market);
+    const all = E.find(e => e.kind === "all");
+    if (!all) { $("edge").hidden = true; return; }
+    const v = all.alphaAfterCost;
+    const [vc, vt] = v == null ? ["flat", "Not enough data"] : v > 0.15 ? ["up", "Beating the index"] : v < -0.15 ? ["down", "Trailing the index"] : ["flat", "Roughly matching the index"];
+    const KN = { all: "All picks", standard: "Standard (news catalyst)", planB: "Plan B (retired)", chart: "Chart-only" };
+    const rows = ["all", "standard", "chart", "planB"].map(k => E.find(e => e.kind === k)).filter(e => e && (e.kind === "all" || e.n < all.n));
+    $("edge").hidden = false;
+    $("edge").innerHTML = `<h3>Edge vs index · <span class="verdict ${vc}">${vt}</span></h3>
+      <p>Per pick, ${HNAME[state.horizon].toLowerCase()} ${mktName(state.market)}: the stock's return over its window minus the ${state.market === "US" ? "S&amp;P 500" : "Nifty 50"}'s over the same window, after an estimated ${all.cost.toFixed(2)}% round-trip cost. A positive number means following the picks added value over just owning the index.</p>
+      <div style="overflow-x:auto"><table><tr><th>Type</th><th>Picks</th><th>Avg return</th><th>After cost</th><th>Index</th><th>Edge</th><th>Beat index</th></tr>
+      ${rows.map(e => `<tr><td>${KN[e.kind]}</td><td>${e.n}</td><td class="${cls(e.avgRet)}">${pct(e.avgRet)}</td><td class="${cls(e.avgAfterCost)}">${pct(e.avgAfterCost)}</td><td class="${cls(e.avgIdx)}">${pct(e.avgIdx)}</td><td class="${cls(e.alphaAfterCost)}"><b>${pct(e.alphaAfterCost)}</b></td><td>${e.beatRate == null ? "—" : Math.round(e.beatRate * 100) + "%"}</td></tr>`).join("")}</table></div>
+      <p style="margin-top:10px">${all.skipped ? `${all.skipped} more pick${all.skipped === 1 ? "" : "s"} never traded at the published price (opened outside the buy zone) and ${all.skipped === 1 ? "is" : "are"} left out. ` : ""}${all.n < 30 ? `Only ${all.n} finished picks so far: too few to tell skill from luck. ` : ""}"Avg return" follows each pick's plan (target, stop or hold to the end); "Edge" compares the window-end close with the index. Covers every finished, non-replaced list.</p>`;
+  }
   // ---------- render ----------
   function render() {
     // Investor-style lists replace the tabs with one long-term list per market.
@@ -1274,19 +1524,21 @@
     $("view-style").hidden = !styleMode;
     document.querySelectorAll("[data-market]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.market === state.market)));
     if (styleMode) {
-      ["picks", "history", "funds", "method"].forEach(v => $("view-" + v).hidden = true);
+      ["top", "picks", "history", "funds", "method"].forEach(v => $("view-" + v).hidden = true);
       $("filters").hidden = false;
       renderStyle();
       return;
     }
     document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-selected", String(b.dataset.view === state.view)));
-    ["picks", "history", "funds", "method"].forEach(v => $("view-" + v).hidden = v !== state.view);
+    ["top", "picks", "history", "funds", "method"].forEach(v => $("view-" + v).hidden = v !== state.view);
     $("filters").hidden = state.view === "method" || state.view === "funds";
+    document.querySelector(".seg.h").hidden = state.view === "top";
     document.querySelectorAll("[data-market]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.market === state.market)));
     document.querySelectorAll("[data-horizon]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.horizon === state.horizon)));
+    if (state.view === "top") renderTop();
     if (state.view === "picks") renderPicks();
     if (state.view === "history") renderHistory();
-    if (state.view === "method") renderLearning();
+    if (state.view === "method") { renderLearning(); renderLab(); }
     if (state.view === "funds") renderFunds();
   }
   render();
@@ -1337,7 +1589,7 @@
   // republished), then this site's own copy. Files are parsed as JSON, never run.
   const DATA_SOURCES = ["https://raw.githubusercontent.com/gssdesign/Stockproject/HEAD/", ""];
   const DATA_FILES = { PICKS: "data/picks.js", PRICES: "data/prices.js", ARCHIVE_INDEX: "data/archive/index.js",
-                       TUNING: "data/tuning.js", FUNDS: "data/funds.js", STYLES: "data/styles.js" };
+                       TUNING: "data/tuning.js", FUNDS: "data/funds.js", STYLES: "data/styles.js", SCORES: "data/scores.js", LAB: "data/lab.js" };
   function parseAssigned(text, marker) {
     const at = text.indexOf(marker);
     if (at < 0) throw new Error("no " + marker);
@@ -1363,7 +1615,7 @@
     replaceInPlace(PRICES, d.PRICES);
     PRICES.quotes = PRICES.quotes || {}; PRICES.tracking = PRICES.tracking || {};
     if (d.ARCHIVE_INDEX) replaceInPlace(AIDX, d.ARCHIVE_INDEX);
-    ["TUNING", "FUNDS", "STYLES"].forEach(n => { if (d[n]) window[n] = d[n]; });
+    ["TUNING", "FUNDS", "STYLES", "SCORES", "LAB"].forEach(n => { if (d[n]) window[n] = d[n]; });
     window.ARCHIVE = Object.assign(window.ARCHIVE || {}, d.ARCHIVE);
     Object.keys(ARCH_TRACK).forEach(k => delete ARCH_TRACK[k]);
     Object.keys(monthLoads).forEach(k => delete monthLoads[k]);

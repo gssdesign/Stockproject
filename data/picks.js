@@ -603,7 +603,65 @@ window.PICKS = {
               "Yahoo Finance – Indian Hotels Co. Ltd. (INDHOTEL.NS) quote",
               "https://finance.yahoo.com/quote/INDHOTEL.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 907.0,
+            "date": "2026-12-16",
+            "researchPrice": 907.0,
+            "researchDate": "2026-12-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹294 cr (min ₹100 cr), price ₹907.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹904.63"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +0.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+60.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.38% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.38,
+            "sma20": 904.63,
+            "sma50": 841.88,
+            "sma200": 724.34,
+            "rs1m": 0.88,
+            "rs3m": 16.54,
+            "fromHigh52": -2.9,
+            "fromLow52": 60.53,
+            "avgValue20": 2940704957,
+            "extAtr": 0.11
+          }
         }
       ],
       "marketSources": [

@@ -73,7 +73,65 @@ window.PICKS = {
               "Yahoo Finance – PTC Inc. (PTC) quote",
               "https://finance.yahoo.com/quote/PTC/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 196.49,
+            "date": "2026-12-16",
+            "researchPrice": 196.49,
+            "researchDate": "2026-12-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $273M (min $50M), price $196.49"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $196.29"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +8.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+81.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 0.48% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 0.48,
+            "sma20": 196.29,
+            "sma50": 195.29,
+            "sma200": 153.2,
+            "rs1m": 8.9,
+            "rs3m": 54.87,
+            "fromHigh52": -0.33,
+            "fromLow52": 81.1,
+            "avgValue20": 272759311,
+            "extAtr": 0.21
+          }
         },
         {
           "market": "US",
@@ -121,7 +179,65 @@ window.PICKS = {
               "Yahoo Finance – Tyson Foods (TSN) quote",
               "https://finance.yahoo.com/quote/TSN/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 63.33,
+            "date": "2026-12-16",
+            "researchPrice": 63.33,
+            "researchDate": "2026-12-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $257M (min $50M), price $63.33"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $63.29"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +7.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+26.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.45% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.45,
+            "sma20": 63.29,
+            "sma50": 59.47,
+            "sma200": 59.38,
+            "rs1m": 7.87,
+            "rs3m": 29.9,
+            "fromHigh52": -8.85,
+            "fromLow52": 26.76,
+            "avgValue20": 257333307,
+            "extAtr": 0.02
+          }
         },
         {
           "market": "US",
@@ -169,7 +285,65 @@ window.PICKS = {
               "Yahoo Finance – SharkNinja (SN) quote",
               "https://finance.yahoo.com/quote/SN/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 242.65,
+            "date": "2026-12-16",
+            "researchPrice": 242.65,
+            "researchDate": "2026-12-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $642M (min $50M), price $242.65"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $240.88"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +17.5 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+150.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.82% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.82,
+            "sma20": 240.88,
+            "sma50": 219.32,
+            "sma200": 160.24,
+            "rs1m": 17.51,
+            "rs3m": 54.75,
+            "fromHigh52": -9.91,
+            "fromLow52": 150.52,
+            "avgValue20": 641831677,
+            "extAtr": 0.19
+          }
         },
         {
           "market": "IN",

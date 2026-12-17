@@ -391,7 +391,65 @@ window.PICKS = {
               "Yahoo Finance – DLF Ltd. (DLF.NS) quote",
               "https://finance.yahoo.com/quote/DLF.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 797.0,
+            "date": "2026-12-16",
+            "researchPrice": 797.0,
+            "researchDate": "2026-12-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹210 cr (min ₹100 cr), price ₹797.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹795.07"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +4.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+62.9% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.37% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.37,
+            "sma20": 795.07,
+            "sma50": 734.53,
+            "sma200": 646.6,
+            "rs1m": 4.11,
+            "rs3m": 13.96,
+            "fromHigh52": -2.33,
+            "fromLow52": 62.85,
+            "avgValue20": 2097341683,
+            "extAtr": 0.1
+          }
         },
         {
           "market": "IN",
@@ -439,7 +497,65 @@ window.PICKS = {
               "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
               "https://finance.yahoo.com/quote/DIVISLAB.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 12602.0,
+            "date": "2026-12-16",
+            "researchPrice": 12602.0,
+            "researchDate": "2026-12-16",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹734 cr (min ₹100 cr), price ₹12,602.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹12193.08"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +12.2 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+123.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.53% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.53,
+            "sma20": 12193.08,
+            "sma50": 10786.99,
+            "sma200": 8163.8,
+            "rs1m": 12.25,
+            "rs3m": 25.49,
+            "fromHigh52": -3.35,
+            "fromLow52": 123.14,
+            "avgValue20": 7336792831,
+            "extAtr": 1.28
+          }
         },
         {
           "market": "IN",

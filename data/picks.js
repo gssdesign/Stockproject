@@ -4,6 +4,330 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-17-daily",
+      "horizon": "daily",
+      "date": "2026-12-17",
+      "horizonDays": 1,
+      "expires": "2026-12-17",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 6974.08,
+          "summary": "Risk-off: the S&P 500 closed at 6,974.08 on 2026-12-16 (+1.2%), below its 50-day (7,460) and 200-day (7,375) averages. This is a Chart-only list (CRITERIA §10): no screen stock had a fresh catalyst we could confirm, and Plan B is retired from today, so these are the top 3 of the new pullback ranking (SI Score ≥ 40) with no judgment applied. They are the lowest-conviction picks on the site. Daily levels now use a 1.0 ATR stop and 1.5 ATR target. Accenture and General Mills report before today's open and Micron and Nike after the close; none is in this list.",
+          "chartSkipped": {}
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25666.7,
+          "summary": "Risk-on: the Nifty 50 closed at 25,666.70 on 2026-12-16 (-0.9%), above its rising 50-day (24,383) and 200-day (24,011) averages. This is a Chart-only list (CRITERIA §10): no stock had a fresh catalyst we could confirm, so these are the top 3 of the new pullback ranking (SI Score ≥ 40) with no judgment applied. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "PTC",
+          "yahoo": "PTC",
+          "name": "PTC Inc.",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 196.49,
+          "refDate": "2026-12-16",
+          "buyLow": 196.11,
+          "buyHigh": 196.68,
+          "target": 199.34,
+          "stop": 194.43,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 55 pts more than the S&P 500 over 3 months with a rising 50-day average, 0.3% below its 52-week high (ranked #1 by the pullback score; SI Score 96).",
+          "reasons": [
+            "Trend: closed at $196.49 on 2026-12-16 (+0.1% that day), above a rising 50-day average ($195.29) and 0.3% below its 52-week high.",
+            "Relative strength: +54.8 pts vs the S&P 500 over 3 months and +6.0 pts over 1 month.",
+            "Position: 0.2 ATR above its 20-day average ($196.29); typical daily move (ATR) 0.5% of price."
+          ],
+          "data": [
+            [
+              "Close (12/16)",
+              "$196.49"
+            ],
+            [
+              "3-month vs index",
+              "+54.8 pts"
+            ],
+            [
+              "From 52-week high",
+              "-0.3%"
+            ],
+            [
+              "SI Score",
+              "96"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – PTC Inc. (PTC) quote",
+              "https://finance.yahoo.com/quote/PTC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "TSN",
+          "yahoo": "TSN",
+          "name": "Tyson Foods",
+          "sector": "Consumer Staples",
+          "currency": "USD",
+          "refPrice": 63.33,
+          "refDate": "2026-12-16",
+          "buyLow": 62.71,
+          "buyHigh": 63.64,
+          "target": 65.5,
+          "stop": 61.62,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 30 pts more than the S&P 500 over 3 months with a rising 50-day average, 8.8% below its 52-week high (ranked #2 by the pullback score; SI Score 51).",
+          "reasons": [
+            "Trend: closed at $63.33 on 2026-12-16 (-0.1% that day), above a rising 50-day average ($59.47) and 8.8% below its 52-week high.",
+            "Relative strength: +29.9 pts vs the S&P 500 over 3 months and +5.0 pts over 1 month.",
+            "Position: 0.0 ATR above its 20-day average ($63.29); typical daily move (ATR) 2.5% of price."
+          ],
+          "data": [
+            [
+              "Close (12/16)",
+              "$63.33"
+            ],
+            [
+              "3-month vs index",
+              "+29.9 pts"
+            ],
+            [
+              "From 52-week high",
+              "-8.8%"
+            ],
+            [
+              "SI Score",
+              "51"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Tyson Foods (TSN) quote",
+              "https://finance.yahoo.com/quote/TSN/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "SN",
+          "yahoo": "SN",
+          "name": "SharkNinja",
+          "sector": "Consumer Discretionary",
+          "currency": "USD",
+          "refPrice": 242.65,
+          "refDate": "2026-12-16",
+          "buyLow": 238.94,
+          "buyHigh": 244.5,
+          "target": 254.41,
+          "stop": 233.26,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 55 pts more than the S&P 500 over 3 months with a rising 50-day average, 9.9% below its 52-week high (ranked #3 by the pullback score; SI Score 75).",
+          "reasons": [
+            "Trend: closed at $242.65 on 2026-12-16 (-0.3% that day), above a rising 50-day average ($219.32) and 9.9% below its 52-week high.",
+            "Relative strength: +54.7 pts vs the S&P 500 over 3 months and +14.6 pts over 1 month.",
+            "Position: 0.2 ATR above its 20-day average ($240.88); typical daily move (ATR) 3.8% of price."
+          ],
+          "data": [
+            [
+              "Close (12/16)",
+              "$242.65"
+            ],
+            [
+              "3-month vs index",
+              "+54.7 pts"
+            ],
+            [
+              "From 52-week high",
+              "-9.9%"
+            ],
+            [
+              "SI Score",
+              "75"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – SharkNinja (SN) quote",
+              "https://finance.yahoo.com/quote/SN/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "DLF",
+          "yahoo": "DLF.NS",
+          "name": "DLF Ltd.",
+          "sector": "Realty",
+          "currency": "INR",
+          "refPrice": 797.0,
+          "refDate": "2026-12-16",
+          "buyLow": 789.45,
+          "buyHigh": 800.75,
+          "target": 823.4,
+          "stop": 776.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 14 pts more than the Nifty 50 over 3 months with a rising 50-day average, 2.3% below its 52-week high (ranked #1 by the pullback score; SI Score 77).",
+          "reasons": [
+            "Trend: closed at ₹797.00 on 2026-12-16 (-1.6% that day), above a rising 50-day average (₹734.53) and 2.3% below its 52-week high.",
+            "Relative strength: +14.0 pts vs the Nifty 50 over 3 months and +4.1 pts over 1 month.",
+            "Position: 0.1 ATR above its 20-day average (₹795.07); typical daily move (ATR) 2.4% of price."
+          ],
+          "data": [
+            [
+              "Close (12/16)",
+              "₹797.00"
+            ],
+            [
+              "3-month vs index",
+              "+14.0 pts"
+            ],
+            [
+              "From 52-week high",
+              "-2.3%"
+            ],
+            [
+              "SI Score",
+              "77"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – DLF Ltd. (DLF.NS) quote",
+              "https://finance.yahoo.com/quote/DLF.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 12602.0,
+          "refDate": "2026-12-16",
+          "buyLow": 12474.45,
+          "buyHigh": 12665.8,
+          "target": 13048.5,
+          "stop": 12251.15,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 25 pts more than the Nifty 50 over 3 months with a rising 50-day average, 3.4% below its 52-week high (ranked #2 by the pullback score; SI Score 87).",
+          "reasons": [
+            "Trend: closed at ₹12,602.00 on 2026-12-16 (-2.5% that day), above a rising 50-day average (₹10,786.99) and 3.4% below its 52-week high.",
+            "Relative strength: +25.5 pts vs the Nifty 50 over 3 months and +12.2 pts over 1 month.",
+            "Position: 1.3 ATR above its 20-day average (₹12,193.08); typical daily move (ATR) 2.5% of price."
+          ],
+          "data": [
+            [
+              "Close (12/16)",
+              "₹12,602.00"
+            ],
+            [
+              "3-month vs index",
+              "+25.5 pts"
+            ],
+            [
+              "From 52-week high",
+              "-3.4%"
+            ],
+            [
+              "SI Score",
+              "87"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "INDHOTEL",
+          "yahoo": "INDHOTEL.NS",
+          "name": "Indian Hotels Co. Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 907.0,
+          "refDate": "2026-12-16",
+          "buyLow": 898.35,
+          "buyHigh": 911.3,
+          "target": 937.25,
+          "stop": 883.2,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 17 pts more than the Nifty 50 over 3 months with a rising 50-day average, 2.9% below its 52-week high (ranked #3 by the pullback score; SI Score 90).",
+          "reasons": [
+            "Trend: closed at ₹907.00 on 2026-12-16 (-0.5% that day), above a rising 50-day average (₹841.88) and 2.9% below its 52-week high.",
+            "Relative strength: +16.5 pts vs the Nifty 50 over 3 months and +0.9 pts over 1 month.",
+            "Position: 0.1 ATR above its 20-day average (₹904.63); typical daily move (ATR) 2.4% of price."
+          ],
+          "data": [
+            [
+              "Close (12/16)",
+              "₹907.00"
+            ],
+            [
+              "3-month vs index",
+              "+16.5 pts"
+            ],
+            [
+              "From 52-week high",
+              "-2.9%"
+            ],
+            [
+              "SI Score",
+              "90"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Indian Hotels Co. Ltd. (INDHOTEL.NS) quote",
+              "https://finance.yahoo.com/quote/INDHOTEL.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-16-daily",
       "horizon": "daily",
       "date": "2026-12-16",

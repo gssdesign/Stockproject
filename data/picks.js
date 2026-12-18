@@ -497,7 +497,65 @@ window.PICKS = {
               "Yahoo Finance – Kotak Mahindra Bank Ltd. (KOTAKBANK.NS) quote",
               "https://finance.yahoo.com/quote/KOTAKBANK.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 518.9,
+            "date": "2026-12-17",
+            "researchPrice": 518.9,
+            "researchDate": "2026-12-17",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹773 cr (min ₹100 cr), price ₹518.9"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹515.17"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +3.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+50.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.17% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.17,
+            "sma20": 515.17,
+            "sma50": 480.41,
+            "sma200": 413.57,
+            "rs1m": 3.28,
+            "rs3m": 15.63,
+            "fromHigh52": -3.38,
+            "fromLow52": 50.19,
+            "avgValue20": 7726666361,
+            "extAtr": 0.33
+          }
         },
         {
           "market": "IN",

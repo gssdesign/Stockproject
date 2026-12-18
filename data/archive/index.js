@@ -101,6 +101,30 @@ window.ARCHIVE_INDEX = {
           }
         },
         {
+          "id": "2026-10-26-weekly",
+          "horizon": "weekly",
+          "date": "2026-10-26",
+          "expires": "2026-11-02",
+          "markets": {
+            "US": {
+              "n": 2,
+              "priced": 2,
+              "finished": 2,
+              "hits": 0,
+              "sumExpected": 12.5946,
+              "sumCloseRet": -4.5069
+            },
+            "IN": {
+              "n": 3,
+              "priced": 3,
+              "finished": 3,
+              "hits": 3,
+              "sumExpected": 17.4711,
+              "sumCloseRet": 22.1265
+            }
+          }
+        },
+        {
           "id": "2026-10-26-daily",
           "horizon": "daily",
           "date": "2026-10-26",

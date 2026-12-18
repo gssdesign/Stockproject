@@ -4,6 +4,330 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-18-daily",
+      "horizon": "daily",
+      "date": "2026-12-18",
+      "horizonDays": 1,
+      "expires": "2026-12-18",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7196.6,
+          "summary": "Risk-off: the S&P 500 closed at 7,196.60 on 2026-12-17 (+3.2%), below its 50-day (7,448) and 200-day (7,377) averages. This is a Chart-only list (CRITERIA §10): no screen stock had a fresh catalyst we could confirm, so these are the top 3 of the new pullback ranking (SI Score ≥ 40) with no judgment applied. They are the lowest-conviction picks on the site. None of the three reports earnings today.",
+          "chartSkipped": {}
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25660.25,
+          "summary": "Risk-on: the Nifty 50 closed at 25,660.25 on 2026-12-17 (-0.0%), above its rising 50-day (24,445) and 200-day (24,011) averages. This is a Chart-only list (CRITERIA §10): no stock had a fresh catalyst we could confirm, so these are the top 3 of the new pullback ranking (SI Score ≥ 40) with no judgment applied. They are the lowest-conviction picks on the site. Kotak and Axis are both banks (the 2-per-sector limit). None reports results today; today's NSE F&O ban list could not be fetched, though these are large-cap F&O names with very wide position limits.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "PTC",
+          "yahoo": "PTC",
+          "name": "PTC Inc.",
+          "sector": "Information Technology",
+          "currency": "USD",
+          "refPrice": 196.69,
+          "refDate": "2026-12-17",
+          "buyLow": 196.33,
+          "buyHigh": 196.87,
+          "target": 199.55,
+          "stop": 194.63,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 51 pts more than the S&P 500 over 3 months with a rising 50-day average, 0.2% below its 52-week high (ranked #1 by the pullback score; SI Score 97).",
+          "reasons": [
+            "Trend: closed at $196.69 on 2026-12-17 (+0.1% that day), above a rising 50-day average ($195.35) and 0.2% below its 52-week high.",
+            "Relative strength: +50.7 pts vs the S&P 500 over 3 months and +2.5 pts over 1 month.",
+            "Position: 0.4 ATR above its 20-day average ($196.33); typical daily move (ATR) 0.5% of price."
+          ],
+          "data": [
+            [
+              "Close (12/17)",
+              "$196.69"
+            ],
+            [
+              "3-month vs index",
+              "+50.7 pts"
+            ],
+            [
+              "From 52-week high",
+              "-0.2%"
+            ],
+            [
+              "SI Score",
+              "97"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – PTC Inc. (PTC) quote",
+              "https://finance.yahoo.com/quote/PTC/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "LYV",
+          "yahoo": "LYV",
+          "name": "Live Nation Entertainment",
+          "sector": "Communication Services",
+          "currency": "USD",
+          "refPrice": 188.12,
+          "refDate": "2026-12-17",
+          "buyLow": 186.34,
+          "buyHigh": 189.01,
+          "target": 194.36,
+          "stop": 183.22,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 18 pts more than the S&P 500 over 3 months with a rising 50-day average, 4.8% below its 52-week high (ranked #2 by the pullback score; SI Score 57).",
+          "reasons": [
+            "Trend: closed at $188.12 on 2026-12-17 (-2.3% that day), above a rising 50-day average ($180.43) and 4.8% below its 52-week high.",
+            "Relative strength: +18.5 pts vs the S&P 500 over 3 months and +8.7 pts over 1 month.",
+            "Position: 0.0 ATR above its 20-day average ($188.06); typical daily move (ATR) 2.4% of price."
+          ],
+          "data": [
+            [
+              "Close (12/17)",
+              "$188.12"
+            ],
+            [
+              "3-month vs index",
+              "+18.5 pts"
+            ],
+            [
+              "From 52-week high",
+              "-4.8%"
+            ],
+            [
+              "SI Score",
+              "57"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Live Nation Entertainment (LYV) quote",
+              "https://finance.yahoo.com/quote/LYV/"
+            ]
+          ]
+        },
+        {
+          "market": "US",
+          "symbol": "IDXX",
+          "yahoo": "IDXX",
+          "name": "Idexx Laboratories",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 706.9,
+          "refDate": "2026-12-17",
+          "buyLow": 699.49,
+          "buyHigh": 710.6,
+          "target": 732.82,
+          "stop": 686.53,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 44 pts more than the S&P 500 over 3 months with a rising 50-day average, 3.7% below its 52-week high (ranked #3 by the pullback score; SI Score 92).",
+          "reasons": [
+            "Trend: closed at $706.90 on 2026-12-17 (+1.1% that day), above a rising 50-day average ($648.97) and 3.7% below its 52-week high.",
+            "Relative strength: +44.1 pts vs the S&P 500 over 3 months and +4.4 pts over 1 month.",
+            "Position: 0.0 ATR above its 20-day average ($706.71); typical daily move (ATR) 2.6% of price."
+          ],
+          "data": [
+            [
+              "Close (12/17)",
+              "$706.90"
+            ],
+            [
+              "3-month vs index",
+              "+44.1 pts"
+            ],
+            [
+              "From 52-week high",
+              "-3.7%"
+            ],
+            [
+              "SI Score",
+              "92"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Idexx Laboratories (IDXX) quote",
+              "https://finance.yahoo.com/quote/IDXX/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "INDIGO",
+          "yahoo": "INDIGO.NS",
+          "name": "InterGlobe Aviation Ltd.",
+          "sector": "Services",
+          "currency": "INR",
+          "refPrice": 5710.0,
+          "refDate": "2026-12-17",
+          "buyLow": 5658.05,
+          "buyHigh": 5735.95,
+          "target": 5891.8,
+          "stop": 5567.15,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 9 pts more than the Nifty 50 over 3 months with a rising 50-day average, 1.9% below its 52-week high (ranked #1 by the pullback score; SI Score 57).",
+          "reasons": [
+            "Trend: closed at ₹5,710.00 on 2026-12-17 (-1.6% that day), above a rising 50-day average (₹5,264.63) and 1.9% below its 52-week high.",
+            "Relative strength: +8.6 pts vs the Nifty 50 over 3 months and +0.7 pts over 1 month.",
+            "Position: 0.5 ATR above its 20-day average (₹5,642.49); typical daily move (ATR) 2.3% of price."
+          ],
+          "data": [
+            [
+              "Close (12/17)",
+              "₹5,710.00"
+            ],
+            [
+              "3-month vs index",
+              "+8.6 pts"
+            ],
+            [
+              "From 52-week high",
+              "-1.9%"
+            ],
+            [
+              "SI Score",
+              "57"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – InterGlobe Aviation Ltd. (INDIGO.NS) quote",
+              "https://finance.yahoo.com/quote/INDIGO.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "KOTAKBANK",
+          "yahoo": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank Ltd.",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 518.9,
+          "refDate": "2026-12-17",
+          "buyLow": 514.4,
+          "buyHigh": 521.15,
+          "target": 534.65,
+          "stop": 506.5,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 16 pts more than the Nifty 50 over 3 months with a rising 50-day average, 3.4% below its 52-week high (ranked #2 by the pullback score; SI Score 63).",
+          "reasons": [
+            "Trend: closed at ₹518.90 on 2026-12-17 (+0.4% that day), above a rising 50-day average (₹480.41) and 3.4% below its 52-week high.",
+            "Relative strength: +15.6 pts vs the Nifty 50 over 3 months and +3.3 pts over 1 month.",
+            "Position: 0.3 ATR above its 20-day average (₹515.17); typical daily move (ATR) 2.2% of price."
+          ],
+          "data": [
+            [
+              "Close (12/17)",
+              "₹518.90"
+            ],
+            [
+              "3-month vs index",
+              "+15.6 pts"
+            ],
+            [
+              "From 52-week high",
+              "-3.4%"
+            ],
+            [
+              "SI Score",
+              "63"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Kotak Mahindra Bank Ltd. (KOTAKBANK.NS) quote",
+              "https://finance.yahoo.com/quote/KOTAKBANK.NS/"
+            ]
+          ]
+        },
+        {
+          "market": "IN",
+          "symbol": "AXISBANK",
+          "yahoo": "AXISBANK.NS",
+          "name": "Axis Bank Ltd.",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 1429.7,
+          "refDate": "2026-12-17",
+          "buyLow": 1417.05,
+          "buyHigh": 1436.05,
+          "target": 1474.0,
+          "stop": 1394.9,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: up 6 pts more than the Nifty 50 over 3 months with a rising 50-day average, 3.5% below its 52-week high (ranked #3 by the pullback score; SI Score 70).",
+          "reasons": [
+            "Trend: closed at ₹1,429.70 on 2026-12-17 (-0.7% that day), above a rising 50-day average (₹1,329.18) and 3.5% below its 52-week high.",
+            "Relative strength: +5.9 pts vs the Nifty 50 over 3 months and +3.4 pts over 1 month.",
+            "Position: 0.2 ATR above its 20-day average (₹1,423.40); typical daily move (ATR) 2.2% of price."
+          ],
+          "data": [
+            [
+              "Close (12/17)",
+              "₹1,429.70"
+            ],
+            [
+              "3-month vs index",
+              "+5.9 pts"
+            ],
+            [
+              "From 52-week high",
+              "-3.5%"
+            ],
+            [
+              "SI Score",
+              "70"
+            ]
+          ],
+          "watch": "Chart-only: no news reason to move today, the lowest-conviction kind of pick, so size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Axis Bank Ltd. (AXISBANK.NS) quote",
+              "https://finance.yahoo.com/quote/AXISBANK.NS/"
+            ]
+          ]
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-17-daily",
       "horizon": "daily",
       "date": "2026-12-17",

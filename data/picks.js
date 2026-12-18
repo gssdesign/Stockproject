@@ -391,7 +391,65 @@ window.PICKS = {
               "Yahoo Finance – InterGlobe Aviation Ltd. (INDIGO.NS) quote",
               "https://finance.yahoo.com/quote/INDIGO.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 5710.0,
+            "date": "2026-12-17",
+            "researchPrice": 5710.0,
+            "researchDate": "2026-12-17",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹447 cr (min ₹100 cr), price ₹5,710.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹5642.49"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +0.7 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+46.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.5 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.27% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.27,
+            "sma20": 5642.49,
+            "sma50": 5264.63,
+            "sma200": 4910.05,
+            "rs1m": 0.69,
+            "rs3m": 8.57,
+            "fromHigh52": -1.92,
+            "fromLow52": 46.59,
+            "avgValue20": 4473128932,
+            "extAtr": 0.52
+          }
         },
         {
           "market": "IN",
@@ -487,7 +545,65 @@ window.PICKS = {
               "Yahoo Finance – Axis Bank Ltd. (AXISBANK.NS) quote",
               "https://finance.yahoo.com/quote/AXISBANK.NS/"
             ]
-          ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1429.7,
+            "date": "2026-12-17",
+            "researchPrice": 1429.7,
+            "researchDate": "2026-12-17",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹1,091 cr (min ₹100 cr), price ₹1,429.7"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1423.4"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +3.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+24.3% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.21% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.21,
+            "sma20": 1423.4,
+            "sma50": 1329.18,
+            "sma200": 1291.84,
+            "rs1m": 3.36,
+            "rs3m": 5.92,
+            "fromHigh52": -3.46,
+            "fromLow52": 24.29,
+            "avgValue20": 10908021383,
+            "extAtr": 0.2
+          }
         }
       ],
       "marketSources": [

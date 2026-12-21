@@ -4,6 +4,590 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-21-daily",
+      "horizon": "daily",
+      "date": "2026-12-21",
+      "horizonDays": 1,
+      "expires": "2026-12-21",
+      "criteriaVersion": "2026-09-30",
+      "auto": true,
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7301.33,
+          "summary": "Risk-off: the S&P 500 closed at 7,301.33 on 2026-12-18 (+1.5%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the pullback ranking with no news check. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {
+            "LH": "would be a third pick from Health Care (2-per-sector cap)"
+          }
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25728.55,
+          "summary": "Risk-on: the Nifty 50 closed at 25,728.55 on 2026-12-18 (+0.3%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the pullback ranking with no news check. They are the lowest-conviction picks on the site. NSE surveillance (ASM/GSM) and F&O-ban lists are not checked by the automatic run.",
+          "chartSkipped": {
+            "M&M.NS": "would be a third pick from Other (2-per-sector cap)",
+            "MANKIND.NS": "would be a third pick from Other (2-per-sector cap)",
+            "EICHERMOT.NS": "would be a third pick from Other (2-per-sector cap)",
+            "AUROPHARMA.NS": "would be a third pick from Other (2-per-sector cap)",
+            "LT.NS": "would be a third pick from Other (2-per-sector cap)",
+            "TATACONSUM.NS": "would be a third pick from Other (2-per-sector cap)",
+            "MOTILALOFS.NS": "would be a third pick from Other (2-per-sector cap)",
+            "TECHM.NS": "would be a third pick from Other (2-per-sector cap)",
+            "HAL.NS": "would be a third pick from Other (2-per-sector cap)",
+            "MAXHEALTH.NS": "would be a third pick from Other (2-per-sector cap)",
+            "BANKINDIA.NS": "would be a third pick from Other (2-per-sector cap)",
+            "BANKBARODA.NS": "would be a third pick from Other (2-per-sector cap)",
+            "MARICO.NS": "would be a third pick from Other (2-per-sector cap)",
+            "COFORGE.NS": "would be a third pick from Other (2-per-sector cap)"
+          }
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "IDXX",
+          "yahoo": "IDXX",
+          "name": "Idexx Laboratories",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 710.73,
+          "refDate": "2026-12-18",
+          "buyLow": 703.32,
+          "buyHigh": 714.44,
+          "target": 736.67,
+          "stop": 690.35,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a calm leader, up 44 pts more than the S&P 500 over 3 months, 3% off its 52-week high, +0.5% yesterday (ranked #1 by the pullback score).",
+          "reasons": [
+            "Leader: +43.9 pts vs the S&P 500 over 3 months, rising 50-day average ($652.92), -3.2% from its 52-week high.",
+            "Not chasing: closed +0.5% on 2026-12-18 at $710.73, a quiet day; the score prefers leaders that didn't just spike.",
+            "Position: 0.2 ATR above its 20-day average ($707.76), not stretched. Typical daily move 2.6%."
+          ],
+          "data": [
+            [
+              "Close (12/18)",
+              "$710.73"
+            ],
+            [
+              "3-month vs index",
+              "+43.9 pts"
+            ],
+            [
+              "Yesterday",
+              "+0.5%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Idexx Laboratories (IDXX) quote",
+              "https://finance.yahoo.com/quote/IDXX/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 710.73,
+            "date": "2026-12-18",
+            "researchPrice": 710.73,
+            "researchDate": "2026-12-18",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $401M (min $50M), price $710.73"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $707.76"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +2.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+42.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.61% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.61,
+            "sma20": 707.76,
+            "sma50": 652.92,
+            "sma200": 580.17,
+            "rs1m": 2.06,
+            "rs3m": 43.9,
+            "fromHigh52": -3.19,
+            "fromLow52": 41.97,
+            "avgValue20": 400927755,
+            "extAtr": 0.16
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "EW",
+          "yahoo": "EW",
+          "name": "Edwards Lifesciences",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 105.9,
+          "refDate": "2026-12-18",
+          "buyLow": 104.95,
+          "buyHigh": 106.37,
+          "target": 109.22,
+          "stop": 103.29,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 26 pts more than the S&P 500 over 3 months, 3% off its 52-week high, -0.4% yesterday (ranked #2 by the pullback score).",
+          "reasons": [
+            "Leader: +25.9 pts vs the S&P 500 over 3 months, rising 50-day average ($99.47), -2.8% from its 52-week high.",
+            "Pullback: closed -0.4% on 2026-12-18 at $105.90; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 0.1 ATR above its 20-day average ($105.66), not stretched. Typical daily move 2.2%."
+          ],
+          "data": [
+            [
+              "Close (12/18)",
+              "$105.90"
+            ],
+            [
+              "3-month vs index",
+              "+25.9 pts"
+            ],
+            [
+              "Yesterday",
+              "-0.4%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.1 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Edwards Lifesciences (EW) quote",
+              "https://finance.yahoo.com/quote/EW/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 105.9,
+            "date": "2026-12-18",
+            "researchPrice": 105.9,
+            "researchDate": "2026-12-18",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $419M (min $50M), price $105.9"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $105.66"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +0.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+41.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.24% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.24,
+            "sma20": 105.66,
+            "sma50": 99.47,
+            "sma200": 89.28,
+            "rs1m": 0.94,
+            "rs3m": 25.85,
+            "fromHigh52": -2.79,
+            "fromLow52": 41.84,
+            "avgValue20": 418590841,
+            "extAtr": 0.1
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "VMRK",
+          "yahoo": "VMRK",
+          "name": "Vivmark Residential",
+          "sector": "Real Estate",
+          "currency": "USD",
+          "refPrice": 65.72,
+          "refDate": "2026-12-18",
+          "buyLow": 65.24,
+          "buyHigh": 65.96,
+          "target": 67.39,
+          "stop": 64.41,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 13 pts more than the S&P 500 over 3 months, 8% off its 52-week high, -0.8% yesterday (ranked #4 by the pullback score).",
+          "reasons": [
+            "Leader: +13.1 pts vs the S&P 500 over 3 months, rising 50-day average ($63.89), -8.1% from its 52-week high.",
+            "Pullback: closed -0.8% on 2026-12-18 at $65.72; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 0.3 ATR above its 20-day average ($65.40), not stretched. Typical daily move 1.8%."
+          ],
+          "data": [
+            [
+              "Close (12/18)",
+              "$65.72"
+            ],
+            [
+              "3-month vs index",
+              "+13.1 pts"
+            ],
+            [
+              "Yesterday",
+              "-0.8%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.3 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Vivmark Residential (VMRK) quote",
+              "https://finance.yahoo.com/quote/VMRK/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 65.72,
+            "date": "2026-12-18",
+            "researchPrice": 65.72,
+            "researchDate": "2026-12-18",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $373M (min $50M), price $65.72"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $65.4"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +3.8 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+14.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.3 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 1.81% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 1.81,
+            "sma20": 65.4,
+            "sma50": 63.89,
+            "sma200": 64.37,
+            "rs1m": 3.76,
+            "rs3m": 13.08,
+            "fromHigh52": -8.08,
+            "fromLow52": 14.16,
+            "avgValue20": 373231575,
+            "extAtr": 0.27
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "DIVISLAB.NS",
+          "sector": "Other",
+          "currency": "INR",
+          "refPrice": 12655.0,
+          "refDate": "2026-12-18",
+          "buyLow": 12533.45,
+          "buyHigh": 12715.75,
+          "target": 13080.35,
+          "stop": 12320.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 27 pts more than the Nifty 50 over 3 months, 3% off its 52-week high, -0.6% yesterday (ranked #1 by the pullback score).",
+          "reasons": [
+            "Leader: +27.4 pts vs the Nifty 50 over 3 months, rising 50-day average (₹10,919.85), -3.0% from its 52-week high.",
+            "Pullback: closed -0.6% on 2026-12-18 at ₹12,655.00; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 1.0 ATR above its 20-day average (₹12,351.17), not stretched. Typical daily move 2.4%."
+          ],
+          "data": [
+            [
+              "Close (12/18)",
+              "₹12,655.00"
+            ],
+            [
+              "3-month vs index",
+              "+27.4 pts"
+            ],
+            [
+              "Yesterday",
+              "-0.6%"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.0 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – DIVISLAB.NS (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 12655.0,
+            "date": "2026-12-18",
+            "researchPrice": 12655.0,
+            "researchDate": "2026-12-18",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹736 cr (min ₹100 cr), price ₹12,655.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹12351.17"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +12.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+124.1% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.4% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.4,
+            "sma20": 12351.17,
+            "sma50": 10919.85,
+            "sma200": 8228.0,
+            "rs1m": 12.56,
+            "rs3m": 27.38,
+            "fromHigh52": -2.95,
+            "fromLow52": 124.08,
+            "avgValue20": 7361246150,
+            "extAtr": 1.0
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "KOTAKBANK",
+          "yahoo": "KOTAKBANK.NS",
+          "name": "KOTAKBANK.NS",
+          "sector": "Other",
+          "currency": "INR",
+          "refPrice": 520.85,
+          "refDate": "2026-12-18",
+          "buyLow": 516.35,
+          "buyHigh": 523.1,
+          "target": 536.55,
+          "stop": 508.55,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a calm leader, up 15 pts more than the Nifty 50 over 3 months, 3% off its 52-week high, +0.4% yesterday (ranked #2 by the pullback score).",
+          "reasons": [
+            "Leader: +14.7 pts vs the Nifty 50 over 3 months, rising 50-day average (₹482.19), -3.0% from its 52-week high.",
+            "Not chasing: closed +0.4% on 2026-12-18 at ₹520.85, a quiet day; the score prefers leaders that didn't just spike.",
+            "Position: 0.4 ATR above its 20-day average (₹516.06), not stretched. Typical daily move 2.1%."
+          ],
+          "data": [
+            [
+              "Close (12/18)",
+              "₹520.85"
+            ],
+            [
+              "3-month vs index",
+              "+14.7 pts"
+            ],
+            [
+              "Yesterday",
+              "+0.4%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.4 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – KOTAKBANK.NS (KOTAKBANK.NS) quote",
+              "https://finance.yahoo.com/quote/KOTAKBANK.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 520.85,
+            "date": "2026-12-18",
+            "researchPrice": 520.85,
+            "researchDate": "2026-12-18",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹775 cr (min ₹100 cr), price ₹520.85"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹516.06"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +3.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+50.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.4 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.15% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.51 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.15,
+            "sma20": 516.06,
+            "sma50": 482.19,
+            "sma200": 414.03,
+            "rs1m": 3.27,
+            "rs3m": 14.7,
+            "fromHigh52": -3.02,
+            "fromLow52": 50.75,
+            "avgValue20": 7753236408,
+            "extAtr": 0.43
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-18-daily",
       "horizon": "daily",
       "date": "2026-12-18",

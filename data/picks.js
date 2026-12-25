@@ -4,6 +4,42 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-25-daily",
+      "horizon": "daily",
+      "date": "2026-12-25",
+      "horizonDays": 1,
+      "expires": "2026-12-25",
+      "criteriaVersion": "2026-09-30",
+      "auto": true,
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7430.93,
+          "closed": true,
+          "summary": "Neutral: the S&P 500 closed at 7,430.93 on 2026-12-24 (+0.7%). The exchange is closed today for a holiday, so there is no list."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25280.4,
+          "closed": true,
+          "summary": "Risk-on: the Nifty 50 closed at 25,280.40 on 2026-12-24 (-1.0%). The exchange is closed today for a holiday, so there is no list."
+        }
+      },
+      "picks": [],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-24-daily",
       "horizon": "daily",
       "date": "2026-12-24",

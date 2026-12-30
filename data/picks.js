@@ -4,6 +4,681 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2026-12-30-daily",
+      "horizon": "daily",
+      "date": "2026-12-30",
+      "horizonDays": 1,
+      "expires": "2026-12-30",
+      "criteriaVersion": "2026-09-30",
+      "auto": true,
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7393.4,
+          "summary": "Risk-off: the S&P 500 closed at 7,393.40 on 2026-12-29 (-0.3%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the pullback ranking with no news check. They are the lowest-conviction picks on the site.",
+          "chartSkipped": {
+            "REGN": "would be a third pick from Health Care (2-per-sector cap)"
+          }
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25274.85,
+          "summary": "Risk-on: the Nifty 50 closed at 25,274.85 on 2026-12-29 (-0.5%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the pullback ranking with no news check. They are the lowest-conviction picks on the site. NSE surveillance (ASM/GSM) and F&O-ban lists are not checked by the automatic run.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "US",
+          "symbol": "IDXX",
+          "yahoo": "IDXX",
+          "name": "Idexx Laboratories",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 729.25,
+          "refDate": "2026-12-29",
+          "buyLow": 723.36,
+          "buyHigh": 732.2,
+          "target": 749.88,
+          "stop": 713.04,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 40 pts more than the S&P 500 over 3 months, 1% off its 52-week high, -0.1% yesterday (ranked #1 by the pullback score).",
+          "reasons": [
+            "Leader: +40.3 pts vs the S&P 500 over 3 months, rising 50-day average ($676.15), -0.8% from its 52-week high.",
+            "Pullback: closed -0.1% on 2026-12-29 at $729.25; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 1.0 ATR above its 20-day average ($715.11), not stretched. Typical daily move 2.0%."
+          ],
+          "data": [
+            [
+              "Close (12/29)",
+              "$729.25"
+            ],
+            [
+              "3-month vs index",
+              "+40.3 pts"
+            ],
+            [
+              "Yesterday",
+              "-0.1%"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.0 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Idexx Laboratories (IDXX) quote",
+              "https://finance.yahoo.com/quote/IDXX/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 729.25,
+            "date": "2026-12-29",
+            "researchPrice": 729.25,
+            "researchDate": "2026-12-29",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $322M (min $50M), price $729.25"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $715.11"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +0.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+45.7% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.0 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.02% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.02,
+            "sma20": 715.11,
+            "sma50": 676.15,
+            "sma200": 584.16,
+            "rs1m": 0.08,
+            "rs3m": 40.33,
+            "fromHigh52": -0.78,
+            "fromLow52": 45.67,
+            "avgValue20": 321684208,
+            "extAtr": 0.96
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "LH",
+          "yahoo": "LH",
+          "name": "Labcorp",
+          "sector": "Health Care",
+          "currency": "USD",
+          "refPrice": 384.04,
+          "refDate": "2026-12-29",
+          "buyLow": 381.52,
+          "buyHigh": 385.3,
+          "target": 392.86,
+          "stop": 377.11,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a calm leader, up 28 pts more than the S&P 500 over 3 months, 1% off its 52-week high, +0.4% yesterday (ranked #2 by the pullback score).",
+          "reasons": [
+            "Leader: +28.0 pts vs the S&P 500 over 3 months, rising 50-day average ($366.93), -1.2% from its 52-week high.",
+            "Not chasing: closed +0.4% on 2026-12-29 at $384.04, a quiet day; the score prefers leaders that didn't just spike.",
+            "Position: 0.6 ATR above its 20-day average ($380.02), not stretched. Typical daily move 1.6%."
+          ],
+          "data": [
+            [
+              "Close (12/29)",
+              "$384.04"
+            ],
+            [
+              "3-month vs index",
+              "+28.0 pts"
+            ],
+            [
+              "Yesterday",
+              "+0.4%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.6 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Labcorp (LH) quote",
+              "https://finance.yahoo.com/quote/LH/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 384.04,
+            "date": "2026-12-29",
+            "researchPrice": 384.04,
+            "researchDate": "2026-12-29",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $230M (min $50M), price $384.04"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $380.02"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +2.4 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+56.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.6 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 1.64% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 1.64,
+            "sma20": 380.02,
+            "sma50": 366.93,
+            "sma200": 307.23,
+            "rs1m": 2.37,
+            "rs3m": 27.98,
+            "fromHigh52": -1.23,
+            "fromLow52": 56.75,
+            "avgValue20": 229926084,
+            "extAtr": 0.64
+          }
+        },
+        {
+          "market": "US",
+          "symbol": "CBOE",
+          "yahoo": "CBOE",
+          "name": "Cboe Global Markets",
+          "sector": "Financials",
+          "currency": "USD",
+          "refPrice": 379.87,
+          "refDate": "2026-12-29",
+          "buyLow": 376.08,
+          "buyHigh": 381.77,
+          "target": 393.15,
+          "stop": 369.43,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a calm leader, up 49 pts more than the S&P 500 over 3 months, 3% off its 52-week high, +1.2% yesterday (ranked #4 by the pullback score).",
+          "reasons": [
+            "Leader: +48.8 pts vs the S&P 500 over 3 months, rising 50-day average ($357.51), -2.9% from its 52-week high.",
+            "Not chasing: closed +1.2% on 2026-12-29 at $379.87, a quiet day; the score prefers leaders that didn't just spike.",
+            "Position: 0.7 ATR above its 20-day average ($372.97), not stretched. Typical daily move 2.5%."
+          ],
+          "data": [
+            [
+              "Close (12/29)",
+              "$379.87"
+            ],
+            [
+              "3-month vs index",
+              "+48.8 pts"
+            ],
+            [
+              "Yesterday",
+              "+1.2%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.7 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Cboe Global Markets (CBOE) quote",
+              "https://finance.yahoo.com/quote/CBOE/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 379.87,
+            "date": "2026-12-29",
+            "researchPrice": 379.87,
+            "researchDate": "2026-12-29",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value $306M (min $50M), price $379.87"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg $372.97"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.9 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+67.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.7 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.5% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.5,
+            "sma20": 372.97,
+            "sma50": 357.51,
+            "sma200": 309.4,
+            "rs1m": 6.88,
+            "rs3m": 48.75,
+            "fromHigh52": -2.94,
+            "fromLow52": 67.23,
+            "avgValue20": 306497612,
+            "extAtr": 0.73
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "EICHERMOT",
+          "yahoo": "EICHERMOT.NS",
+          "name": "Eicher Motors Ltd.",
+          "sector": "Automobile and Auto Components",
+          "currency": "INR",
+          "refPrice": 8400.0,
+          "refDate": "2026-12-29",
+          "buyLow": 8335.75,
+          "buyHigh": 8432.15,
+          "target": 8624.9,
+          "stop": 8223.3,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 5 pts more than the Nifty 50 over 3 months, 2% off its 52-week high, -0.5% yesterday (ranked #1 by the pullback score).",
+          "reasons": [
+            "Leader: +4.9 pts vs the Nifty 50 over 3 months, rising 50-day average (₹7,860.14), -1.5% from its 52-week high.",
+            "Pullback: closed -0.5% on 2026-12-29 at ₹8,400.00; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 0.7 ATR above its 20-day average (₹8,293.45), not stretched. Typical daily move 1.9%."
+          ],
+          "data": [
+            [
+              "Close (12/29)",
+              "₹8,400.00"
+            ],
+            [
+              "3-month vs index",
+              "+4.9 pts"
+            ],
+            [
+              "Yesterday",
+              "-0.5%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.7 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Eicher Motors Ltd. (EICHERMOT.NS) quote",
+              "https://finance.yahoo.com/quote/EICHERMOT.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 8400.0,
+            "date": "2026-12-29",
+            "researchPrice": 8400.0,
+            "researchDate": "2026-12-29",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹312 cr (min ₹100 cr), price ₹8,400.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹8293.45"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.2 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+30.4% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.7 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 1.91% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 1.91,
+            "sma20": 8293.45,
+            "sma50": 7860.14,
+            "sma200": 7495.65,
+            "rs1m": 6.25,
+            "rs3m": 4.87,
+            "fromHigh52": -1.52,
+            "fromLow52": 30.39,
+            "avgValue20": 3116474727,
+            "extAtr": 0.66
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "M&M",
+          "yahoo": "M&M.NS",
+          "name": "Mahindra & Mahindra Ltd.",
+          "sector": "Automobile and Auto Components",
+          "currency": "INR",
+          "refPrice": 3457.2,
+          "refDate": "2026-12-29",
+          "buyLow": 3427.6,
+          "buyHigh": 3472.0,
+          "target": 3560.8,
+          "stop": 3375.8,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a calm leader, up 6 pts more than the Nifty 50 over 3 months, 10% off its 52-week high, +0.1% yesterday (ranked #2 by the pullback score).",
+          "reasons": [
+            "Leader: +6.3 pts vs the Nifty 50 over 3 months, rising 50-day average (₹3,276.08), -10.0% from its 52-week high.",
+            "Not chasing: closed +0.1% on 2026-12-29 at ₹3,457.20, a quiet day; the score prefers leaders that didn't just spike.",
+            "Position: 0.1 ATR above its 20-day average (₹3,448.09), not stretched. Typical daily move 2.1%."
+          ],
+          "data": [
+            [
+              "Close (12/29)",
+              "₹3,457.20"
+            ],
+            [
+              "3-month vs index",
+              "+6.3 pts"
+            ],
+            [
+              "Yesterday",
+              "+0.1%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.1 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Mahindra & Mahindra Ltd. (M&M.NS) quote",
+              "https://finance.yahoo.com/quote/M&M.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 3457.2,
+            "date": "2026-12-29",
+            "researchPrice": 3457.2,
+            "researchDate": "2026-12-29",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹581 cr (min ₹100 cr), price ₹3,457.2"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹3448.09"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +1.5 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+26.0% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.1 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.14% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.14,
+            "sma20": 3448.09,
+            "sma50": 3276.08,
+            "sma200": 3176.29,
+            "rs1m": 1.51,
+            "rs3m": 6.32,
+            "fromHigh52": -9.97,
+            "fromLow52": 25.98,
+            "avgValue20": 5806994117,
+            "extAtr": 0.12
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "INDHOTEL",
+          "yahoo": "INDHOTEL.NS",
+          "name": "Indian Hotels Co. Ltd.",
+          "sector": "Consumer Services",
+          "currency": "INR",
+          "refPrice": 911.0,
+          "refDate": "2026-12-29",
+          "buyLow": 901.2,
+          "buyHigh": 915.9,
+          "target": 945.25,
+          "stop": 884.1,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a calm leader, up 15 pts more than the Nifty 50 over 3 months, 2% off its 52-week high, +1.2% yesterday (ranked #3 by the pullback score).",
+          "reasons": [
+            "Leader: +15.4 pts vs the Nifty 50 over 3 months, rising 50-day average (₹869.43), -2.5% from its 52-week high.",
+            "Not chasing: closed +1.2% on 2026-12-29 at ₹911.00, a quiet day; the score prefers leaders that didn't just spike.",
+            "Position: 0.2 ATR above its 20-day average (₹904.92), not stretched. Typical daily move 2.7%."
+          ],
+          "data": [
+            [
+              "Close (12/29)",
+              "₹911.00"
+            ],
+            [
+              "3-month vs index",
+              "+15.4 pts"
+            ],
+            [
+              "Yesterday",
+              "+1.2%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Indian Hotels Co. Ltd. (INDHOTEL.NS) quote",
+              "https://finance.yahoo.com/quote/INDHOTEL.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 911.0,
+            "date": "2026-12-29",
+            "researchPrice": 911.0,
+            "researchDate": "2026-12-29",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹267 cr (min ₹100 cr), price ₹911.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹904.92"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +4.3 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+61.2% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.69% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.69,
+            "sma20": 904.92,
+            "sma50": 869.43,
+            "sma200": 733.68,
+            "rs1m": 4.26,
+            "rs3m": 15.41,
+            "fromHigh52": -2.47,
+            "fromLow52": 61.24,
+            "avgValue20": 2667754261,
+            "extAtr": 0.25
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-29-daily",
       "horizon": "daily",
       "date": "2026-12-29",

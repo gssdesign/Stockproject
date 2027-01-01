@@ -1,9 +1,9 @@
 // Investor-style lists (STYLES.md): long-term ideas in the style of Warren Buffett and Charlie Munger.
 // Not their picks; not affiliated with them or Berkshire Hathaway. Numbers come from data/fundamentals.js.
 window.STYLES = {
-  "reviewed": "2026-12-01",
-  "nextReview": "2027-01-01",
-  "fundamentalsAsOf": "2026-11-29T03:45+00:00",
+  "reviewed": "2027-01-01",
+  "nextReview": "2027-02-01",
+  "fundamentalsAsOf": "2026-12-27T02:30+00:00",
   "styles": {
     "buffett": {
       "person": "Warren Buffett",
@@ -136,70 +136,25 @@ window.STYLES = {
       "US": [
         {
           "market": "US",
-          "symbol": "TRV",
-          "yahoo": "TRV",
-          "name": "The Travelers Companies, Inc.",
-          "sector": "Financials / Insurance",
-          "currency": "USD",
-          "price": 403.64,
-          "priceDate": "2026-11-30",
-          "addedOn": "2026-10-05",
-          "addedPrice": 360.38,
-          "fairValue": 746.52,
-          "buyBelow": 597.22,
-          "marginOfSafety": 0.2,
-          "metrics": {
-            "avgRoe": 0.1556010112383756,
-            "netMargin": 0.17031999,
-            "debtEquity": 0.2817231105976774,
-            "pe": 10.340258,
-            "fcfYield": 0.07802156682870799,
-            "revCagr": 0.09790109129310776
-          },
-          "moat": "Underwriting discipline and scale in US commercial and personal insurance: decades of data, agent relationships and a strong balance sheet let it price risk better than most rivals, and premiums are invested as float, the model Buffett built Berkshire on.",
-          "thesis": "A disciplined insurer earning high returns with little debt, trading at a large discount to the estimated value of its earnings.",
-          "reasons": [
-            "Q2 2026 core return on equity was 24.9% (24.2% over four quarters), with a combined ratio of 83.6% and record net written premiums of $11.5B; it bought back $1.3B of shares in the quarter.",
-            "Insurance float is Buffett's favourite business model: customers pay premiums up front, and a disciplined underwriter invests that money while still making an underwriting profit.",
-            "Debt is low and the shares trade well below the fair-value estimate based on net income."
-          ],
-          "watch": "Catastrophe losses (hurricanes, wildfires) swing results year to year, and soft pricing in commercial insurance would squeeze margins. The fair value uses net income, which is lumpier for insurers than free cash flow.",
-          "sources": [
-            [
-              "Travelers – Second quarter 2026 results (SEC 8-K)",
-              "https://www.sec.gov/Archives/edgar/data/0000086312/000008631226000143/a991pressrelease63026.htm"
-            ],
-            [
-              "Investing.com – Travelers Q2 2026: core ROE hits 24.9%, beats targets",
-              "https://www.investing.com/news/company-news/travelers-q2-2026-slides-core-roe-hits-249-beats-targets-93CH-4798646"
-            ],
-            [
-              "Insurance Business – Travelers reports Q2 net income of $2.21B",
-              "https://www.insurancebusinessmag.com/ca/news/breaking-news/travelers-reports-q2-net-income-of-us2-21-billion-as-underwriting-and-investment-results-improve-582878.aspx"
-            ]
-          ]
-        },
-        {
-          "market": "US",
           "symbol": "AMP",
           "yahoo": "AMP",
           "name": "Ameriprise Financial, Inc.",
           "sector": "Financials / Wealth Management",
           "currency": "USD",
-          "price": 504.38,
-          "priceDate": "2026-11-30",
+          "price": 470.55,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 490.91,
-          "fairValue": 943.79,
-          "buyBelow": 755.03,
+          "fairValue": 990.27,
+          "buyBelow": 792.22,
           "marginOfSafety": 0.2,
           "metrics": {
             "avgRoe": 0.6407783565494722,
             "netMargin": 0.20668,
             "debtEquity": 0.8950984883188273,
-            "pe": 11.259325,
-            "fcfYield": 0.08093250145606724,
-            "revCagr": 0.09030445218644934
+            "pe": 10.837543,
+            "fcfYield": 0.08462717958951774,
+            "revCagr": 0.09677034218883018
           },
           "moat": "A national network of financial advisers with sticky client relationships: clients rarely move their savings, and fee income grows with the $1.2 trillion of client assets.",
           "thesis": "A capital-light wealth manager with very high returns on equity and steady fee growth, priced like an ordinary financial.",
@@ -231,8 +186,8 @@ window.STYLES = {
           "name": "Brown Forman Inc",
           "sector": "Consumer Staples / Spirits",
           "currency": "USD",
-          "price": 28.31,
-          "priceDate": "2026-11-30",
+          "price": 26.98,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 26.16,
           "fairValue": 36.34,
@@ -240,10 +195,10 @@ window.STYLES = {
           "marginOfSafety": 0.2,
           "metrics": {
             "avgRoe": 0.2315612175060397,
-            "netMargin": 0.18416001,
+            "netMargin": 0.18439,
             "debtEquity": 0.6223880597014926,
-            "pe": 18.890324,
-            "fcfYield": 0.06646548094034975,
+            "pe": 17.788462,
+            "fcfYield": 0.07013006570464338,
             "revCagr": -0.024234406984345203
           },
           "moat": "Jack Daniel's is one of the world's best-known whiskey brands, built over 150 years; aged-spirits inventory and brand loyalty can't be copied quickly, the same kind of brand moat as Coca-Cola.",
@@ -276,19 +231,19 @@ window.STYLES = {
           "name": "Accenture plc",
           "sector": "Technology / IT Services",
           "currency": "USD",
-          "price": 238.35,
-          "priceDate": "2026-11-30",
+          "price": 234.04,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 198.9,
-          "fairValue": 335.05,
-          "buyBelow": 268.04,
+          "fairValue": 335.59,
+          "buyBelow": 268.47,
           "marginOfSafety": 0.2,
           "metrics": {
             "avgRoe": 0.2588635049240464,
-            "netMargin": 0.11279,
+            "netMargin": 0.114779994,
             "debtEquity": 0.424395139064352,
-            "pe": 17.834808,
-            "fcfYield": 0.08134031489858537,
+            "pe": 16.03409,
+            "fcfYield": 0.08727394031910854,
             "revCagr": 0.04984004226771277
           },
           "moat": "The largest IT-services and consulting brand, embedded in the systems of most big companies: switching consultants mid-project is costly, and its scale wins the largest contracts.",
@@ -321,19 +276,19 @@ window.STYLES = {
           "name": "Copart, Inc.",
           "sector": "Industrials / Vehicle Auctions",
           "currency": "USD",
-          "price": 31.95,
-          "priceDate": "2026-11-30",
+          "price": 33.93,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 27.22,
-          "fairValue": 25.95,
-          "buyBelow": 20.76,
+          "fairValue": 27.56,
+          "buyBelow": 22.05,
           "marginOfSafety": 0.2,
           "metrics": {
             "avgRoe": 0.1800041658770286,
-            "netMargin": 0.31809,
+            "netMargin": 0.29808,
             "debtEquity": 0.009713546719107163,
-            "pe": 21.419355,
-            "fcfYield": 0.0411997432874949,
+            "pe": 22.91275,
+            "fcfYield": 0.04255103553059249,
             "revCagr": 0.06439405103667162
           },
           "moat": "The largest online salvage-vehicle auction network: insurers send damaged cars to Copart because it has the land, yards and global buyers, and buyers come because the cars are there, a network that's very hard to replicate.",
@@ -370,8 +325,8 @@ window.STYLES = {
           "name": "ResMed Inc.",
           "sector": "Health Care / Medical Devices",
           "currency": "USD",
-          "price": 239.2,
-          "priceDate": "2026-11-30",
+          "price": 237.44,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 218.89,
           "fairValue": 286.16,
@@ -381,8 +336,8 @@ window.STYLES = {
             "avgRoe": 0.22331341837023094,
             "netMargin": 0.27791,
             "debtEquity": 0.12541681263365756,
-            "pe": 22.368324,
-            "fcfYield": 0.047665539655031765,
+            "pe": 22.150274,
+            "fcfYield": 0.04760870186662069,
             "revCagr": 0.10212508025534905
           },
           "moat": "The global leader in sleep-apnea devices: patients use a ResMed machine every night and replace masks and supplies regularly, so most revenue repeats, and its installed base and connected-device data are hard for rivals to match.",
@@ -415,8 +370,8 @@ window.STYLES = {
           "name": "Alphabet Inc.",
           "sector": "Communication Services / Internet",
           "currency": "USD",
-          "price": 291.78,
-          "priceDate": "2026-11-30",
+          "price": 277.68,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 340.35,
           "fairValue": 324.56,
@@ -426,8 +381,8 @@ window.STYLES = {
             "avgRoe": 0.28019984198868103,
             "netMargin": 0.50031,
             "debtEquity": 0.14277870757227312,
-            "pe": 14.226632,
-            "fcfYield": 0.0218745145413882,
+            "pe": 15.101829,
+            "fcfYield": 0.020606820714944695,
             "revCagr": 0.12511745609215974
           },
           "moat": "Google Search, YouTube, Android and Google Cloud: global scale, data and distribution few can match, now extended with its own AI models.",
@@ -460,8 +415,8 @@ window.STYLES = {
           "name": "Adobe Inc.",
           "sector": "Technology / Software",
           "currency": "USD",
-          "price": 226.43,
-          "priceDate": "2026-11-30",
+          "price": 202.2,
+          "priceDate": "2026-12-31",
           "addedOn": "2026-10-05",
           "addedPrice": 237.69,
           "fairValue": 625.6,
@@ -469,10 +424,10 @@ window.STYLES = {
           "marginOfSafety": 0.1,
           "metrics": {
             "avgRoe": 0.4186794472009294,
-            "netMargin": 0.28048,
+            "netMargin": 0.27374,
             "debtEquity": 0.5719693710745934,
-            "pe": 13.000554,
-            "fcfYield": 0.10781320849430265,
+            "pe": 11.455938,
+            "fcfYield": 0.12094344661102191,
             "revCagr": 0.10522339932516123
           },
           "moat": "Photoshop, Illustrator, Acrobat and PDF are industry standards: creative professionals train on them for years, files and workflows depend on them, and switching is painful.",
@@ -482,7 +437,7 @@ window.STYLES = {
             "AI-first ARR passed $650M (+150% YoY) and monthly active users passed 1 billion, so AI is adding users rather than replacing Adobe so far.",
             "Very high returns on equity and assets with modest debt; the shares trade far below the estimated value of their free cash flow."
           ],
-          "watch": "Inversion: AI image and video tools could commoditise creative work and weaken pricing power. A CEO transition is set for December. This is the market's worry, and why the price is low.",
+          "watch": "Inversion: AI image and video tools could commoditise creative work and weaken pricing power. A CEO transition is set for December. This is the market's worry, and why the price is low. Review 1 Jan 2027: the fiscal 2027 outlook (December) guided ARR growth of only about 3% and flat Creativity subscription revenue, the first sign the AI threat is showing up in the numbers; if ARR growth turns negative, the idea goes.",
           "sources": [
             [
               "Investing.com – Adobe Q3 FY2026: AI revenue soars, stock falls on caution",
@@ -511,8 +466,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 7570.0,
-          "price": 7591.0,
-          "priceDate": "2026-11-30",
+          "price": 7195.0,
+          "priceDate": "2027-01-01",
           "fairValue": 5899.6,
           "buyBelow": 5899.6,
           "marginOfSafety": 0.0,
@@ -559,20 +514,20 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 10765.0,
-          "price": 10550.0,
-          "priceDate": "2026-11-30",
-          "fairValue": 9858.99,
-          "buyBelow": 9858.99,
+          "price": 10845.0,
+          "priceDate": "2027-01-01",
+          "fairValue": 9859.2,
+          "buyBelow": 9859.2,
           "marginOfSafety": 0.0,
           "metrics": {
             "avgRoe": 0.23934649239889885,
             "netMargin": 0.15996,
             "debtEquity": 0.5830205971931904,
-            "pe": 22.36609,
-            "fcfYield": 0.0065049390998906005,
-            "revCagr": 0.19494168990528205,
+            "pe": 22.152304,
+            "fcfYield": 0.0065675767251189955,
+            "revCagr": 0.1994289096993136,
             "profitCagr": 0.21030716644534309,
-            "peg": 1.0634963314867705,
+            "peg": 1.0533309147007686,
             "promoterHolding": 0.61091
           },
           "moat": "India's largest two- and three-wheeler exporter and the leader in three-wheelers, with premium motorcycle brands (Pulsar, KTM, Triumph) and a global distribution reach that peers lack.",
@@ -607,8 +562,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 5536.0,
-          "price": 5732.0,
-          "priceDate": "2026-11-30",
+          "price": 5260.0,
+          "priceDate": "2027-01-01",
           "fairValue": 8059.35,
           "buyBelow": 8059.35,
           "marginOfSafety": 0.0,
@@ -616,12 +571,12 @@ window.STYLES = {
             "avgRoe": 0.2182929333094143,
             "netMargin": 0.112040006,
             "debtEquity": 0.03602809470464144,
-            "pe": 19.02553,
-            "fcfYield": 0.06322300894018791,
-            "revCagr": 0.11723108913184443,
+            "pe": 17.453697,
+            "fcfYield": 0.06891670670699955,
+            "revCagr": 0.11547887367567844,
             "profitCagr": 0.2689588614144012,
-            "peg": 0.7073769534845783,
-            "promoterHolding": 0.37562
+            "peg": 0.6489355624207538,
+            "promoterHolding": 0.37561
           },
           "moat": "The world's largest two-wheeler maker by volume, with India's deepest rural dealer network: in commuter motorcycles its brand, low costs and service reach are very hard to match.",
           "thesis": "A debt-free market leader growing earnings faster than 15% a year, priced below PEG 1: the cheapest growth among the QGLP passers.",
@@ -630,7 +585,7 @@ window.STYLES = {
             "Net profit has compounded about 27% a year over four reported years, against a P/E near 19: a PEG of about 0.7.",
             "Industry leader with almost no debt (debt/equity about 0.04) and RoE above 17% every year."
           ],
-          "watch": "Reported Q2 profit (+41%) included a ₹397 cr one-time gain; standalone profit rose only 4.6%, so underlying growth is slower than it looks. Electric two-wheelers could erode the petrol commuter moat.",
+          "watch": "Reported Q2 profit (+41%) included a ₹397 cr one-time gain; standalone profit rose only 4.6%, so underlying growth is slower than it looks. Electric two-wheelers could erode the petrol commuter moat. Review 1 Jan 2027: the shares fell in December on weak November dispatches (-7.8%) and a draft rule (14 Dec) that would make ABS and two helmets mandatory on new two-wheelers from April 2028, raising entry-bike costs.",
           "sources": [
             [
               "Autocar Professional – Hero MotoCorp Q2 consolidated net profit rises 41% to Rs 1,861 crore",
@@ -655,8 +610,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 1170.35,
-          "price": 1343.4,
-          "priceDate": "2026-11-30",
+          "price": 1335.1,
+          "priceDate": "2027-01-01",
           "fairValue": 1287.9,
           "buyBelow": 1287.9,
           "marginOfSafety": 0.0,
@@ -664,11 +619,11 @@ window.STYLES = {
             "avgRoe": 0.228371439501303,
             "netMargin": 0.14372,
             "debtEquity": 0.003931092553226562,
-            "pe": 30.893314,
-            "fcfYield": 0.020522525197234666,
-            "revCagr": 0.14960127910833676,
+            "pe": 30.857208,
+            "fcfYield": 0.02054653947820804,
+            "revCagr": 0.14951448651683497,
             "profitCagr": 0.34238062841681427,
-            "peg": 0.902309051269994,
+            "peg": 0.901254493943928,
             "promoterHolding": 0.66830003
           },
           "moat": "India's market leader in mobile pick-and-carry cranes, with a low-cost, made-in-India product range and a dealer network that multinational rivals have not matched in this category.",
@@ -703,8 +658,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 2029.1,
-          "price": 2049.5,
-          "priceDate": "2026-11-30",
+          "price": 1987.8,
+          "priceDate": "2027-01-01",
           "fairValue": 1758.07,
           "buyBelow": 1758.07,
           "marginOfSafety": 0.0,
@@ -712,12 +667,12 @@ window.STYLES = {
             "avgRoe": 0.19110318063005774,
             "netMargin": 0.28882998,
             "debtEquity": 0.0012854043865470303,
-            "pe": 22.866152,
-            "fcfYield": 0.017509124627218764,
-            "revCagr": 0.1430758903520457,
+            "pe": 21.792034,
+            "fcfYield": 0.018372139052121046,
+            "revCagr": 0.14247168555280387,
             "profitCagr": 0.19447624747915748,
-            "peg": 1.175781222457546,
-            "promoterHolding": 0.73437
+            "peg": 1.120549901721829,
+            "promoterHolding": 0.7338
           },
           "moat": "A dominant supplier of branded generics to Latin America's under-served markets, with its own distribution there, plus a growing US injectables business: a niche few large pharma firms bother to serve.",
           "thesis": "Debt-free, high-margin (EBITDA ~39%) growth at 15–20% a year; slightly above the PEG-1 price, so a wait idea.",
@@ -755,21 +710,21 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 3565.5,
-          "price": 3701.9,
-          "priceDate": "2026-11-30",
-          "fairValue": 4287.15,
-          "buyBelow": 4287.15,
+          "price": 4063.5,
+          "priceDate": "2027-01-01",
+          "fairValue": 4379.4,
+          "buyBelow": 4379.4,
           "marginOfSafety": 0.0,
           "metrics": {
             "avgRoe": 0.13270711801154497,
             "netMargin": 0.13547,
             "debtEquity": 0.7230547289881023,
-            "pe": 38.114834,
-            "fcfYield": 0.016219494295864074,
-            "revCagr": 0.1655148370009476,
+            "pe": 42.23181,
+            "fcfYield": 0.014329982644850702,
+            "revCagr": 0.16826801090155086,
             "profitCagr": 1.4521071989417376,
-            "peg": 0.2624794782904266,
-            "promoterHolding": 0.58673
+            "peg": 0.2908312143261708,
+            "promoterHolding": 0.5875
           },
           "moat": "India's largest maker and exporter of aroma chemicals, with over 20% global share in ten products and the world's top fragrance houses as customers; backward integration into key raw materials keeps costs low.",
           "thesis": "S-M-I-L-E fits: a ₹14,000 cr company led by its founder for 40 years, aiming to more than double revenue by FY30, in a global fragrance market where it is still small.",
@@ -803,8 +758,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 1810.2,
-          "price": 1795.1,
-          "priceDate": "2026-11-30",
+          "price": 1565.4,
+          "priceDate": "2027-01-01",
           "fairValue": 2673.0,
           "buyBelow": 2673.0,
           "marginOfSafety": 0.0,
@@ -812,12 +767,12 @@ window.STYLES = {
             "avgRoe": 0.15818628953057862,
             "netMargin": 0.05623,
             "debtEquity": 0.13091509209583174,
-            "pe": 30.771044,
-            "fcfYield": 0.00020595523405960998,
-            "revCagr": 0.20080450807953576,
+            "pe": 26.127945,
+            "fcfYield": 0.00024255475056528334,
+            "revCagr": 0.20193741361324902,
             "profitCagr": 0.3737215826354907,
-            "peg": 0.8233681283002736,
-            "promoterHolding": 0.69991994
+            "peg": 0.6991286084080376,
+            "promoterHolding": 0.69383
           },
           "moat": "A top-five Indian wires and cables brand with a strong export business, competing on quality and electrician loyalty in a market that is still shifting from unorganised to branded players.",
           "thesis": "A ₹21,000 cr promoter-run challenger growing faster than the leader (Q2 revenue +52%) in a market with years of runway.",
@@ -851,8 +806,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 432.4,
-          "price": 407.3,
-          "priceDate": "2026-11-30",
+          "price": 412.25,
+          "priceDate": "2027-01-01",
           "fairValue": 448.39,
           "buyBelow": 448.39,
           "marginOfSafety": 0.0,
@@ -860,12 +815,12 @@ window.STYLES = {
             "avgRoe": 0.15436382268283128,
             "netMargin": 0.054229997,
             "debtEquity": 0.3561705094705128,
-            "pe": 22.263353,
-            "fcfYield": 0.03768162530152611,
-            "revCagr": 0.16467946845351267,
+            "pe": 21.721312,
+            "fcfYield": 0.038621945724879925,
+            "revCagr": 0.16425273178677702,
             "profitCagr": 0.1580813663910825,
-            "peg": 1.4083477077824584,
-            "promoterHolding": 0.61783004
+            "peg": 1.37405897329246,
+            "promoterHolding": 0.61772996
           },
           "moat": "Daawat and Royal are leading basmati brands in India, the Middle East, the US and the UK, built over decades with procurement scale that new brands cannot easily copy.",
           "thesis": "A ₹15,000 cr promoter-run food company turning a commodity into global brands, with an extra-large market (branded rice and ready-to-cook worldwide) and steady double-digit growth.",
@@ -899,8 +854,8 @@ window.STYLES = {
           "currency": "INR",
           "addedOn": "2026-11-23",
           "addedPrice": 4222.0,
-          "price": 4232.2,
-          "priceDate": "2026-11-30",
+          "price": 4716.7,
+          "priceDate": "2027-01-01",
           "fairValue": 4625.79,
           "buyBelow": 4625.79,
           "marginOfSafety": 0.0,
@@ -908,12 +863,12 @@ window.STYLES = {
             "avgRoe": 0.2060157906401654,
             "netMargin": 0.103870004,
             "debtEquity": 0.6785244513812673,
-            "pe": 31.041573,
-            "fcfYield": 0.022933972089683806,
-            "revCagr": 0.19797782993352064,
+            "pe": 34.642914,
+            "fcfYield": 0.020549846155622643,
+            "revCagr": 0.19553052949675842,
             "profitCagr": 0.23479963109527402,
-            "peg": 1.3220452202245727,
-            "promoterHolding": 0.61858004
+            "peg": 1.4754245497916916,
+            "promoterHolding": 0.63081
           },
           "moat": "India's leading maker of pistons, rings and engine valves (formerly Shriram Pistons & Rings), now diversifying into powertrain-neutral parts through acquisitions, with long OEM relationships that are slow to switch.",
           "thesis": "An ambitious ₹20,000 cr component maker reinventing itself for the EV era (35%+ of revenue now powertrain-agnostic) with fresh capital from a ₹1,000 cr QIP.",
@@ -937,66 +892,21 @@ window.STYLES = {
               "https://www.valueresearchonline.com/stories/54019/how-to-invest-like-vijay-kedia/"
             ]
           ]
-        },
-        {
-          "market": "IN",
-          "symbol": "FORCEMOT",
-          "yahoo": "FORCEMOT.NS",
-          "name": "Force Motors",
-          "sector": "Consumer Discretionary / Commercial vehicles",
-          "currency": "INR",
-          "addedOn": "2026-11-23",
-          "addedPrice": 20285.0,
-          "price": 21137.0,
-          "priceDate": "2026-11-30",
-          "fairValue": 40814.55,
-          "buyBelow": 40814.55,
-          "marginOfSafety": 0.0,
-          "metrics": {
-            "avgRoe": 0.19905214501275592,
-            "netMargin": 0.118990004,
-            "debtEquity": 0.0,
-            "pe": 22.248316,
-            "fcfYield": 0.028488761366630578,
-            "revCagr": 0.21707060741879713,
-            "profitCagr": 1.085184639270651,
-            "peg": 0.20501871474105107,
-            "promoterHolding": 0.63240004
-          },
-          "moat": "India's largest van maker (Traveller, Urbania) and an engine supplier to Mercedes-Benz and BMW in India: a niche where its engineering and long-standing OEM ties give it a lead.",
-          "thesis": "A debt-free, family-run vehicle maker whose sales are growing 40% a year as Urbania and exports scale up; priced well below PEG 1.5.",
-          "reasons": [
-            "Q2 FY27 (reported 28 Oct 2026): revenue +41% to ₹2,925 cr and operating profit +20% to ₹434 cr, on volumes up about 50%.",
-            "Profit fell 16% to ₹294 cr only because the year-ago quarter had a one-off tax benefit; the company stays debt-free.",
-            "Skin in the game: the promoter family holds about 63%; exports rose 77% in H1 FY26, showing large aspiration beyond India."
-          ],
-          "watch": "Reported profit is down this year (H1 −3%) on the tax base effect; demand for vans depends on tourism and fleet buyers. A history of lean years (RoE as low as about 7%) shows how cyclical the business can be.",
-          "sources": [
-            [
-              "Autocar Professional – Force Motors Q2 net profit drops 16.6% on normalised tax expenses (28 Oct 2026)",
-              "https://www.autocarpro.in/news/force-motors-q2-net-profit-drops-166-percent-to-rs-291-crore-on-normalised-tax-expenses-135535"
-            ],
-            [
-              "Truck Junction – Force Motors sees strong demand for Traveller N range and Urbania",
-              "https://trucks.tractorjunction.com/en/news/force-motors-q2-results-fy2027-revenue-up-41-percent"
-            ],
-            [
-              "Wikipedia – Vijay Kedia (SMILE, citing Economic Times and Business Standard)",
-              "https://en.wikipedia.org/wiki/Vijay_Kedia"
-            ]
-          ]
         }
       ]
     }
   },
   "notes": {
     "buffett": {
-      "IN": "India now uses Raamdeo Agrawal (QGLP) and Vijay Kedia (SMILE) styles instead (23 Nov 2026). Retired India ideas: HEROMOTOCO, ITC, INFY, COALINDIA."
+      "IN": "India now uses Raamdeo Agrawal (QGLP) and Vijay Kedia (SMILE) styles instead (23 Nov 2026). Retired India ideas: HEROMOTOCO, ITC, INFY, COALINDIA.",
+      "US": "TRV (Travelers) dropped 1 Jan 2027: it no longer passes the Buffett-style screen because the fundamentals data now shows no positive free-cash-flow history (insurer cash flows are not reported in the feed), and the hard filters require positive FCF every year. Price 380.27 vs buy-below 597.22."
     },
     "munger": {
       "IN": "India now uses Raamdeo Agrawal (QGLP) and Vijay Kedia (SMILE) styles instead (23 Nov 2026). Retired India ideas: EICHERMOT, BRITANNIA, HEROMOTOCO."
     },
     "agrawal": {},
-    "kedia": {}
+    "kedia": {
+      "IN": "FORCEMOT (Force Motors) dropped 1 Jan 2027: it outgrew the 'Small' part of SMILE (market cap about ₹34,950 cr, above the ₹30,000 cr limit), so it left the Kedia-style screen. It rose from ₹21,137 on 30 Nov to about ₹26,525."
+    }
   }
 };

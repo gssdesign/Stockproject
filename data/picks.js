@@ -4,6 +4,361 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2027-01-01-daily",
+      "horizon": "daily",
+      "date": "2027-01-01",
+      "horizonDays": 1,
+      "expires": "2027-01-01",
+      "criteriaVersion": "2026-09-30",
+      "auto": true,
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7265.61,
+          "closed": true,
+          "summary": "Risk-off: the S&P 500 closed at 7,265.61 on 2026-12-31 (-0.9%). The exchange is closed today for a holiday, so there is no list."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25309.9,
+          "summary": "Risk-on: the Nifty 50 closed at 25,309.90 on 2026-12-31 (+0.9%). This is an automatic Chart-only list (CRITERIA §10): no researched list was published today, so the free scheduled job lists the top 3 of the pullback ranking with no news check. They are the lowest-conviction picks on the site. NSE surveillance (ASM/GSM) and F&O-ban lists are not checked by the automatic run.",
+          "chartSkipped": {}
+        }
+      },
+      "picks": [
+        {
+          "market": "IN",
+          "symbol": "DIVISLAB",
+          "yahoo": "DIVISLAB.NS",
+          "name": "Divi's Laboratories Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 13080.0,
+          "refDate": "2026-12-31",
+          "buyLow": 12953.5,
+          "buyHigh": 13143.25,
+          "target": 13522.8,
+          "stop": 12732.1,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 26 pts more than the Nifty 50 over 3 months, 2% off its 52-week high, -1.6% yesterday (ranked #1 by the pullback score).",
+          "reasons": [
+            "Leader: +25.9 pts vs the Nifty 50 over 3 months, rising 50-day average (₹11,514.24), -1.6% from its 52-week high.",
+            "Pullback: closed -1.6% on 2026-12-31 at ₹13,080.00; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 0.7 ATR above its 20-day average (₹12,845.35), not stretched. Typical daily move 2.4%."
+          ],
+          "data": [
+            [
+              "Close (12/31)",
+              "₹13,080.00"
+            ],
+            [
+              "3-month vs index",
+              "+25.9 pts"
+            ],
+            [
+              "Yesterday",
+              "-1.6%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.7 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Divi's Laboratories Ltd. (DIVISLAB.NS) quote",
+              "https://finance.yahoo.com/quote/DIVISLAB.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 13080.0,
+            "date": "2026-12-31",
+            "researchPrice": 13080.0,
+            "researchDate": "2026-12-31",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹783 cr (min ₹100 cr), price ₹13,080.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹12845.35"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +10.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+131.6% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.7 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.42% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.42,
+            "sma20": 12845.35,
+            "sma50": 11514.24,
+            "sma200": 8492.48,
+            "rs1m": 10.05,
+            "rs3m": 25.86,
+            "fromHigh52": -1.64,
+            "fromLow52": 131.61,
+            "avgValue20": 7833747076,
+            "extAtr": 0.74
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "AUROPHARMA",
+          "yahoo": "AUROPHARMA.NS",
+          "name": "Aurobindo Pharma Ltd.",
+          "sector": "Healthcare",
+          "currency": "INR",
+          "refPrice": 1922.6,
+          "refDate": "2026-12-31",
+          "buyLow": 1906.5,
+          "buyHigh": 1930.65,
+          "target": 1979.05,
+          "stop": 1878.25,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 2 pts more than the Nifty 50 over 3 months, 3% off its 52-week high, -1.3% yesterday (ranked #2 by the pullback score).",
+          "reasons": [
+            "Leader: +2.2 pts vs the Nifty 50 over 3 months, rising 50-day average (₹1,813.12), -2.8% from its 52-week high.",
+            "Pullback: closed -1.3% on 2026-12-31 at ₹1,922.60; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 0.2 ATR above its 20-day average (₹1,915.82), not stretched. Typical daily move 2.1%."
+          ],
+          "data": [
+            [
+              "Close (12/31)",
+              "₹1,922.60"
+            ],
+            [
+              "3-month vs index",
+              "+2.2 pts"
+            ],
+            [
+              "Yesterday",
+              "-1.3%"
+            ],
+            [
+              "vs 20-day avg",
+              "+0.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Aurobindo Pharma Ltd. (AUROPHARMA.NS) quote",
+              "https://finance.yahoo.com/quote/AUROPHARMA.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 1922.6,
+            "date": "2026-12-31",
+            "researchPrice": 1922.6,
+            "researchDate": "2026-12-31",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹239 cr (min ₹100 cr), price ₹1,922.6"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹1915.82"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +6.1 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+73.8% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+0.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 2.1% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 2.1,
+            "sma20": 1915.82,
+            "sma50": 1813.12,
+            "sma200": 1596.15,
+            "rs1m": 6.06,
+            "rs3m": 2.16,
+            "fromHigh52": -2.8,
+            "fromLow52": 73.83,
+            "avgValue20": 2392838317,
+            "extAtr": 0.17
+          }
+        },
+        {
+          "market": "IN",
+          "symbol": "GROWW",
+          "yahoo": "GROWW.NS",
+          "name": "Billionbrains Garage Ventures Ltd.",
+          "sector": "Financial Services",
+          "currency": "INR",
+          "refPrice": 249.0,
+          "refDate": "2026-12-31",
+          "buyLow": 245.85,
+          "buyHigh": 250.55,
+          "target": 260.0,
+          "stop": 240.35,
+          "risk": "Medium",
+          "planB": true,
+          "planBBasis": "chart",
+          "thesis": "Chart-only: a leader on a pullback, up 25 pts more than the Nifty 50 over 3 months, 2% off its 52-week high, -1.9% yesterday (ranked #3 by the pullback score).",
+          "reasons": [
+            "Leader: +24.7 pts vs the Nifty 50 over 3 months, rising 50-day average (₹221.96), -1.9% from its 52-week high.",
+            "Pullback: closed -1.9% on 2026-12-31 at ₹249.00; after a down day, leaders have tended to bounce the next session (short-term reversal).",
+            "Position: 1.2 ATR above its 20-day average (₹239.23), stretched (the score penalises this). Typical daily move 3.2%."
+          ],
+          "data": [
+            [
+              "Close (12/31)",
+              "₹249.00"
+            ],
+            [
+              "3-month vs index",
+              "+24.7 pts"
+            ],
+            [
+              "Yesterday",
+              "-1.9%"
+            ],
+            [
+              "vs 20-day avg",
+              "+1.2 ATR"
+            ]
+          ],
+          "watch": "Chart-only, picked automatically: no news check was done, so look for company news before buying, and size it small. Skip if it opens outside the buy zone.",
+          "sources": [
+            [
+              "Yahoo Finance – Billionbrains Garage Ventures Ltd. (GROWW.NS) quote",
+              "https://finance.yahoo.com/quote/GROWW.NS/"
+            ]
+          ],
+          "verified": {
+            "source": "Yahoo Finance daily close",
+            "close": 249.0,
+            "date": "2026-12-31",
+            "researchPrice": 249.0,
+            "researchDate": "2026-12-31",
+            "diffPct": 0.0,
+            "status": "ok"
+          },
+          "checks": [
+            {
+              "name": "Liquidity",
+              "pass": true,
+              "detail": "20-day avg traded value ₹571 cr (min ₹100 cr), price ₹249.0"
+            },
+            {
+              "name": "Trend",
+              "pass": true,
+              "detail": "close above 20-day avg ₹239.23"
+            },
+            {
+              "name": "Relative strength",
+              "pass": true,
+              "detail": "1-month return vs index +12.6 pts (min +0.0)"
+            },
+            {
+              "name": "Not a falling knife",
+              "pass": true,
+              "detail": "+70.5% above 52-week low"
+            },
+            {
+              "name": "Not overextended",
+              "pass": true,
+              "detail": "+1.2 ATR from 20-day avg (max +3.0)"
+            },
+            {
+              "name": "Volatility fits horizon",
+              "pass": true,
+              "detail": "ATR 3.16% of price (max 4.0% for daily)"
+            },
+            {
+              "name": "Reward vs risk",
+              "pass": true,
+              "detail": "R:R 1.50 (min 1.5)"
+            }
+          ],
+          "metricsAtPick": {
+            "atrPct": 3.16,
+            "sma20": 239.23,
+            "sma50": 221.96,
+            "sma200": 199.77,
+            "rs1m": 12.58,
+            "rs3m": 24.68,
+            "fromHigh52": -1.92,
+            "fromLow52": 70.55,
+            "avgValue20": 5708461664,
+            "extAtr": 1.24
+          }
+        }
+      ],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ]
+      ]
+    },
+    {
       "id": "2026-12-31-daily",
       "horizon": "daily",
       "date": "2026-12-31",

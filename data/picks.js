@@ -4,6 +4,47 @@
 window.PICKS = {
   "batches": [
     {
+      "id": "2027-01-01-monthly",
+      "horizon": "monthly",
+      "date": "2027-01-01",
+      "horizonDays": 30,
+      "expires": "2027-01-31",
+      "criteriaVersion": "2026-09-30",
+      "context": {
+        "US": {
+          "benchmark": "^GSPC",
+          "benchmarkName": "S&P 500",
+          "benchmarkRef": 7265.61,
+          "summary": "Risk-off: the S&P 500 closed at 7,265.61 on 2026-12-31 (-0.9%), below its falling 50-day (7,378) and 200-day (7,405) averages, ending 2026 up about 6%. No picks this month: 40 stocks pass every monthly check, but none had a dated catalyst inside the 30-day window or within the last 21 days that we could confirm from three reputable, fresh sources (the analyst calls found were older, undated or from aggregator sites), and the list is never padded. The last monthly list (23 Nov) was stopped out on 4 of 5 picks, so the bar stays high. Q4 earnings season starts mid-January (Regeneron reports 29 Jan)."
+        },
+        "IN": {
+          "benchmark": "^NSEI",
+          "benchmarkName": "Nifty 50",
+          "benchmarkRef": 25309.9,
+          "summary": "Risk-on: the Nifty 50 closed at 25,309.90 on 2026-12-31 (+0.9%), above its rising 50-day (24,938) and 200-day (24,033) averages but below its 20-day (25,629). No picks this month: no stock that passes every monthly check had a fresh, dated catalyst confirmed by three reputable sources (Q3 FY27 results and bank business updates are not out yet), and the list is never padded. Analysts flag a cautious start to 2027 as Brent rises."
+        }
+      },
+      "picks": [],
+      "marketSources": [
+        [
+          "Yahoo Finance – S&P 500 (^GSPC) quote",
+          "https://finance.yahoo.com/quote/%5EGSPC/"
+        ],
+        [
+          "Yahoo Finance – Nifty 50 (^NSEI) quote",
+          "https://finance.yahoo.com/quote/%5ENSEI/"
+        ],
+        [
+          "Business Standard – Nifty50: analysts flag a cautious start to New Year 2027 as Brent soars",
+          "https://www.business-standard.com/markets/news/nifty50-analysts-flag-a-cautious-start-to-new-year-2027-as-brent-soars-127010100067_1.html"
+        ],
+        [
+          "CNN – Wall Street just had its worst year since 2022 (31 Dec 2026)",
+          "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026"
+        ]
+      ]
+    },
+    {
       "id": "2027-01-01-daily",
       "horizon": "daily",
       "date": "2027-01-01",
